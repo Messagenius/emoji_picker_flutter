@@ -1,5 +1,6 @@
 library;
 
+export 'package:emoji_picker_flutter/locales/default_emoji_set_locale.dart';
 export 'package:emoji_picker_flutter/locales/emoji_set.dart';
 export 'package:emoji_picker_flutter/src/bottom_action_bar/bottom_action_bar.dart';
 export 'package:emoji_picker_flutter/src/bottom_action_bar/bottom_action_bar_config.dart';
@@ -26,6 +27,7 @@ export 'package:emoji_picker_flutter/src/emoji_view/emoji_container.dart';
 export 'package:emoji_picker_flutter/src/emoji_view/emoji_picker_view.dart';
 export 'package:emoji_picker_flutter/src/emoji_view/emoji_view_config.dart';
 export 'package:emoji_picker_flutter/src/emoji_view_state.dart';
+export 'package:emoji_picker_flutter/src/hybrid_emoji_search.dart';
 export 'package:emoji_picker_flutter/src/recent_emoji.dart';
 export 'package:emoji_picker_flutter/src/search_view/default_search_view.dart';
 export 'package:emoji_picker_flutter/src/search_view/search_view.dart';

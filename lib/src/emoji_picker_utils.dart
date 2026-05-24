@@ -22,6 +22,8 @@ class EmojiPickerUtils {
   static final EmojiPickerUtils _singleton = EmojiPickerUtils._internal();
   final List<Emoji> _allAvailableEmojiEntities = [];
   RegExp? _emojiRegExp;
+  HybridEmojiSearchIndex? _hybridIndex;
+  List<CategoryEmoji>? _hybridActiveSet;
 
   /// Returns list of recently used emoji from cache
   Future<List<RecentEmoji>> getRecentEmojis() async {
@@ -183,5 +185,55 @@ class EmojiPickerUtils {
   /// Based on https://unicode.org/reports/tr51/
   RegExp getEmojiRegex() {
     return _emojiRegExp ?? RegExp(EmojiRegex, unicode: true);
+  }
+
+  /// Cross-language hybrid search.
+  ///
+  /// Searches [query] against emoji keywords from **all** supported locale
+  /// sets simultaneously, rather than only the currently active one.
+  ///
+  /// Results are ranked in three tiers:
+  /// 1. Matches in [activeEmojiSet] (the displayed locale) – highest priority.
+  /// 2. Matches in locales whose Unicode script matches the detected script of
+  ///    [query] (e.g., a Cyrillic query boosts Russian/Ukrainian results).
+  /// 3. All other cross-locale matches.
+  ///
+  /// [allLocaleSets] defaults to [getAllDefaultLocaleSets] (all 14 built-in
+  /// locales). Pass a custom map to restrict or extend the search scope.
+  ///
+  /// The internal index is built lazily on the first call and reused on
+  /// subsequent calls as long as [activeEmojiSet] is the same object. Pass a
+  /// new list reference or call [clearHybridIndex] to force a rebuild (e.g.,
+  /// after a locale change).
+  Future<List<Emoji>> searchEmojiHybrid(
+    String query,
+    List<CategoryEmoji> activeEmojiSet, {
+    Map<String, List<CategoryEmoji>>? allLocaleSets,
+    bool checkPlatformCompatibility = true,
+  }) async {
+    if (query.isEmpty) return [];
+
+    if (!identical(_hybridActiveSet, activeEmojiSet) || _hybridIndex == null) {
+      _hybridActiveSet = activeEmojiSet;
+      var active = [...activeEmojiSet]
+        ..removeWhere((e) => e.category == Category.RECENT);
+      if (checkPlatformCompatibility) {
+        active =
+            await EmojiPickerInternalUtils().filterUnsupported(active);
+      }
+      _hybridIndex = HybridEmojiSearchIndex()
+        ..build(active, allLocaleSets ?? getAllDefaultLocaleSets());
+    }
+
+    return _hybridIndex!.search(query);
+  }
+
+  /// Clears the cached hybrid search index.
+  ///
+  /// Call this when the active locale changes at runtime to ensure the next
+  /// [searchEmojiHybrid] call rebuilds the index against the new locale.
+  void clearHybridIndex() {
+    _hybridIndex = null;
+    _hybridActiveSet = null;
   }
 }
