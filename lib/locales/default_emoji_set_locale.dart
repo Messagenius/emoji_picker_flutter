@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 /// Default method for locale selection
 List<CategoryEmoji> getDefaultEmojiLocale(Locale locale) {
   switch (locale.languageCode) {
+    case 'ar':
+      return emojiSetArabic;
     case 'de':
       return emojiSetGerman;
     case 'en':
@@ -14,6 +16,8 @@ List<CategoryEmoji> getDefaultEmojiLocale(Locale locale) {
       return emojiSetFrance;
     case 'hi':
       return emojiSetHindi;
+    case 'id':
+      return emojiSetIndonesian;
     case 'it':
       return emojiSetItalian;
     case 'ja':
@@ -24,6 +28,8 @@ List<CategoryEmoji> getDefaultEmojiLocale(Locale locale) {
       return emojiSetPortuguese;
     case 'ru':
       return emojiSetRussian;
+    case 'uk':
+      return emojiSetUkrainian;
     case 'zh':
       return emojiSetChinese;
     default:

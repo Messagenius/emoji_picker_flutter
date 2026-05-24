@@ -231,7 +231,7 @@ Each component can also be completely customized individually:
 
 ## Localization
 
-The package currently supports following languages: en, de, es, fr, hi, it, ja, pt, ru, zh.
+The package currently supports following languages: ar, de, en, es, fr, hi, id, it, ja, nl, pt, ru, uk, zh.
 In order to let the EmojiPicker choose the right language you need to pass the locale to the config:
 
 ```dart
