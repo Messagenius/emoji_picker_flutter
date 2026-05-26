@@ -5,6 +5,7 @@ import 'package:test/test.dart';
 void main() {
   skinToneTests();
   emojiModelTests();
+  emojiSearchTests();
 }
 
 void skinToneTests() {
@@ -60,5 +61,25 @@ void emojiModelTests() {
     expect(result.name, 'name');
     expect(result.emoji, '🤣');
     expect(result.hasSkinTone, true);
+  });
+
+  test('keywords include country names for flags', () {
+    expect(
+        const Emoji('🇮🇳', 'Flag: India | India').keywords, contains('India'));
+  });
+}
+
+void emojiSearchTests() {
+  final utils = EmojiPickerUtils();
+
+  test('searchEmoji() matches flag country names', () async {
+    final results = await utils.searchEmoji(
+        'india',
+        const [
+          CategoryEmoji(Category.FLAGS, [Emoji('🇮🇳', 'Flag: India | India')]),
+        ],
+        checkPlatformCompatibility: false);
+
+    expect(results.map((e) => e.emoji), contains('🇮🇳'));
   });
 }
