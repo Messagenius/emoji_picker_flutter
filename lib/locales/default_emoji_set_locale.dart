@@ -1,5 +1,5 @@
 import 'package:emoji_picker_flutter/emoji_picker_flutter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Returns every built-in locale set keyed by its IETF language code.
 ///
@@ -23,8 +23,20 @@ Map<String, List<CategoryEmoji>> getAllDefaultLocaleSets() => {
       'zh': emojiSetChinese,
     };
 
-/// Default method for locale selection
-List<CategoryEmoji> getDefaultEmojiLocale(Locale locale) {
+/// Default value of [Config.emojiSet]: always returns [emojiSetEnglish].
+///
+/// Only the English set is referenced, so the other bundled locales are
+/// tree-shaken from release builds unless the app uses them elsewhere.
+List<CategoryEmoji> getEnglishEmojiSet(Locale locale) => emojiSetEnglish;
+
+/// Returns the emoji set matching [locale] from all locales bundled with the
+/// package, falling back to English.
+///
+/// Pass it as [Config.emojiSet] to opt in to automatic localization. This
+/// references every bundled locale, so all of them are compiled into the app.
+/// To ship only the languages you need, write a similar function that returns
+/// just those sets.
+List<CategoryEmoji> getEmojiSetFromAllLocales(Locale locale) {
   switch (locale.languageCode) {
     case 'ar':
       return emojiSetArabic;
@@ -58,3 +70,8 @@ List<CategoryEmoji> getDefaultEmojiLocale(Locale locale) {
       return emojiSetEnglish;
   }
 }
+
+/// Renamed to [getEmojiSetFromAllLocales].
+@Deprecated('Use getEmojiSetFromAllLocales instead.')
+List<CategoryEmoji> getDefaultEmojiLocale(Locale locale) =>
+    getEmojiSetFromAllLocales(locale);

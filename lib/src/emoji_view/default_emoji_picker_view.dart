@@ -1,11 +1,15 @@
 import 'package:emoji_picker_flutter/emoji_picker_flutter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Default EmojiPicker Implementation
 class DefaultEmojiPickerView extends EmojiPickerView {
   /// Constructor
-  const DefaultEmojiPickerView(super.config, super.state, super.showSearchBar,
-      {super.key});
+  const DefaultEmojiPickerView(
+    super.config,
+    super.state,
+    super.showSearchBar, {
+    super.key,
+  });
 
   @override
   State<DefaultEmojiPickerView> createState() => _DefaultEmojiPickerViewState();
@@ -16,39 +20,63 @@ class _DefaultEmojiPickerViewState extends State<DefaultEmojiPickerView>
   late TabController _tabController;
   late PageController _pageController;
   final _scrollController = ScrollController();
+  final _utils = EmojiPickerUtils();
+
+  /// Last remembered skin tone, applied to skin-tone-capable emoji for
+  /// display and selection when [SkinToneConfig.rememberSkinTone] is enabled.
+  String? _rememberedSkinTone;
 
   @override
   void initState() {
     // Use controller's current category if available,
     // otherwise use config's initCategory
-    final targetCategory = widget.state.currentCategory ??
+    final targetCategory =
+        widget.state.currentCategory ??
         widget.config.categoryViewConfig.initCategory;
 
-    var initCategory = widget.state.categoryEmoji
-        .indexWhere((element) => element.category == targetCategory);
+    var initCategory = widget.state.categoryEmoji.indexWhere(
+      (element) => element.category == targetCategory,
+    );
     if (initCategory == -1) {
       initCategory = 0;
     }
     _tabController = TabController(
-        initialIndex: initCategory,
-        length: widget.state.categoryEmoji.length,
-        vsync: this);
+      initialIndex: initCategory,
+      length: widget.state.categoryEmoji.length,
+      vsync: this,
+    );
     _pageController = PageController(initialPage: initCategory)
       ..addListener(closeSkinToneOverlay);
     _scrollController.addListener(closeSkinToneOverlay);
 
     // Listen to programmatic category changes from controller
-    widget.state.categoryNavigationNotifier
-        .addListener(_onCategoryNavigationChanged);
+    widget.state.categoryNavigationNotifier.addListener(
+      _onCategoryNavigationChanged,
+    );
+
+    _loadRememberedSkinTone();
 
     super.initState();
+  }
+
+  void _loadRememberedSkinTone() {
+    if (!widget.config.skinToneConfig.rememberSkinTone) {
+      return;
+    }
+    _utils.getRememberedSkinTone().then((tone) {
+      if (!mounted || tone == null) {
+        return;
+      }
+      setState(() => _rememberedSkinTone = tone);
+    });
   }
 
   void _onCategoryNavigationChanged() {
     final targetCategory = widget.state.categoryNavigationNotifier.value;
     if (targetCategory != null) {
-      final index = widget.state.categoryEmoji
-          .indexWhere((element) => element.category == targetCategory);
+      final index = widget.state.categoryEmoji.indexWhere(
+        (element) => element.category == targetCategory,
+      );
       if (index != -1) {
         final currentPage = _pageController.page?.round();
         if (index != currentPage) {
@@ -64,8 +92,9 @@ class _DefaultEmojiPickerViewState extends State<DefaultEmojiPickerView>
 
   @override
   void dispose() {
-    widget.state.categoryNavigationNotifier
-        .removeListener(_onCategoryNavigationChanged);
+    widget.state.categoryNavigationNotifier.removeListener(
+      _onCategoryNavigationChanged,
+    );
     closeSkinToneOverlay();
     _pageController.dispose();
     _scrollController.dispose();
@@ -76,33 +105,36 @@ class _DefaultEmojiPickerViewState extends State<DefaultEmojiPickerView>
   Widget build(BuildContext context) {
     return LayoutBuilder(
       builder: (context, constraints) {
-        final emojiSize =
-            widget.config.emojiViewConfig.getEmojiSize(constraints.maxWidth);
-        final emojiBoxSize =
-            widget.config.emojiViewConfig.getEmojiBoxSize(constraints.maxWidth);
+        final emojiSize = widget.config.emojiViewConfig.getEmojiSize(
+          constraints.maxWidth,
+        );
+        final emojiBoxSize = widget.config.emojiViewConfig.getEmojiBoxSize(
+          constraints.maxWidth,
+        );
         return EmojiContainer(
           color: widget.config.emojiViewConfig.backgroundColor,
           buttonMode: widget.config.emojiViewConfig.buttonMode,
-          child: Column(
-            children: [
-              widget.config.viewOrderConfig.top,
-              widget.config.viewOrderConfig.middle,
-              widget.config.viewOrderConfig.bottom,
-            ].map(
-              (item) {
-                switch (item) {
-                  case EmojiPickerItem.categoryBar:
-                    // Category view
-                    return _buildCategoryView();
-                  case EmojiPickerItem.emojiView:
-                    // Emoji view
-                    return _buildEmojiView(emojiSize, emojiBoxSize);
-                  case EmojiPickerItem.searchBar:
-                    // Search Bar
-                    return _buildBottomSearchBar();
-                }
-              },
-            ).toList(),
+          child: ClipRect(
+            child: Column(
+              children:
+                  [
+                    widget.config.viewOrderConfig.top,
+                    widget.config.viewOrderConfig.middle,
+                    widget.config.viewOrderConfig.bottom,
+                  ].map((item) {
+                    switch (item) {
+                      case EmojiPickerItem.categoryBar:
+                        // Category view
+                        return _buildCategoryView();
+                      case EmojiPickerItem.emojiView:
+                        // Emoji view
+                        return _buildEmojiView(emojiSize, emojiBoxSize);
+                      case EmojiPickerItem.searchBar:
+                        // Search Bar
+                        return _buildBottomSearchBar();
+                    }
+                  }).toList(),
+            ),
           ),
         );
       },
@@ -169,7 +201,10 @@ class _DefaultEmojiPickerViewState extends State<DefaultEmojiPickerView>
   }
 
   Widget _buildPage(
-      double emojiSize, double emojiBoxSize, CategoryEmoji categoryEmoji) {
+    double emojiSize,
+    double emojiBoxSize,
+    CategoryEmoji categoryEmoji,
+  ) {
     // Display notice if recent has no entries yet
     if (categoryEmoji.category == Category.RECENT &&
         categoryEmoji.emoji.isEmpty) {
@@ -190,12 +225,18 @@ class _DefaultEmojiPickerViewState extends State<DefaultEmojiPickerView>
       ),
       itemCount: categoryEmoji.emoji.length,
       itemBuilder: (context, index) {
+        // Apply a remembered/default skin tone for display and selection.
+        // Falls back to the base glyph when no tone is configured.
+        final displayEmoji = _utils.applyDisplaySkinTone(
+          categoryEmoji.emoji[index],
+          widget.config.skinToneConfig,
+          _rememberedSkinTone,
+        );
         return addSkinToneTargetIfAvailable(
-          hasSkinTone: categoryEmoji.emoji[index].hasSkinTone,
-          linkKey:
-              categoryEmoji.category.name + categoryEmoji.emoji[index].emoji,
+          hasSkinTone: displayEmoji.hasSkinTone,
+          linkKey: categoryEmoji.category.name + displayEmoji.emoji,
           child: EmojiCell.fromConfig(
-            emoji: categoryEmoji.emoji[index],
+            emoji: displayEmoji,
             emojiSize: emojiSize,
             emojiBoxSize: emojiBoxSize,
             categoryEmoji: categoryEmoji,
@@ -210,9 +251,7 @@ class _DefaultEmojiPickerViewState extends State<DefaultEmojiPickerView>
 
   /// Build Widget for when no recent emoji are available
   Widget _buildNoRecent() {
-    return Center(
-      child: widget.config.emojiViewConfig.noRecents,
-    );
+    return Center(child: widget.config.emojiViewConfig.noRecents);
   }
 
   void _openSkinToneDialog(
@@ -237,7 +276,23 @@ class _DefaultEmojiPickerViewState extends State<DefaultEmojiPickerView>
   }
 
   void _onSkinTonedEmojiSelected(Category? category, Emoji emoji) {
+    _rememberSkinToneIfEnabled(emoji);
     widget.state.onEmojiSelected(category, emoji);
     closeSkinToneOverlay();
+  }
+
+  /// Persists and re-applies the skin tone of the selected [emoji] when
+  /// [SkinToneConfig.rememberSkinTone] is enabled. Selecting a
+  /// skin-tone-capable base glyph (no modifier) clears the remembered tone.
+  void _rememberSkinToneIfEnabled(Emoji emoji) {
+    if (!widget.config.skinToneConfig.rememberSkinTone || !emoji.hasSkinTone) {
+      return;
+    }
+    final tone = _utils.extractSkinTone(emoji);
+    if (tone == _rememberedSkinTone) {
+      return;
+    }
+    _utils.setRememberedSkinTone(tone);
+    setState(() => _rememberedSkinTone = tone);
   }
 }

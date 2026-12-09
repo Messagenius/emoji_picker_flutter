@@ -1,7 +1,7 @@
 import 'dart:collection';
 
 import 'package:emoji_picker_flutter/emoji_picker_flutter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Skin tone overlay mixin
 mixin SkinToneOverlayStateMixin<T extends StatefulWidget> on State<T> {
@@ -19,10 +19,7 @@ mixin SkinToneOverlayStateMixin<T extends StatefulWidget> on State<T> {
   }) {
     if (hasSkinTone) {
       final link = links.putIfAbsent(linkKey, LayerLink.new);
-      return CompositedTransformTarget(
-        link: link,
-        child: child,
-      );
+      return CompositedTransformTarget(link: link, child: child);
     }
     return child;
   }
@@ -77,8 +74,12 @@ mixin SkinToneOverlayStateMixin<T extends StatefulWidget> on State<T> {
                 color: config.skinToneConfig.dialogBackgroundColor,
                 child: Row(
                   children: [
+                    // The first cell is always the neutral (no-tone) glyph so
+                    // it doubles as the "reset" option: selecting it clears any
+                    // remembered skin tone. When [emoji] carries a remembered
+                    // tone this strips it; otherwise it is already neutral.
                     EmojiCell.fromConfig(
-                      emoji: emoji,
+                      emoji: _utils.removeSkinTone(emoji),
                       emojiSize: emojiSize,
                       emojiBoxSize: emojiBoxSize,
                       categoryEmoji: categoryEmoji,
@@ -143,7 +144,7 @@ mixin SkinToneOverlayStateMixin<T extends StatefulWidget> on State<T> {
 
   @override
   void dispose() {
-    _overlay?.dispose();
+    closeSkinToneOverlay();
     super.dispose();
   }
 }

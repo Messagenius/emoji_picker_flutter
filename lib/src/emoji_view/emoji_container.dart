@@ -1,5 +1,5 @@
 import 'package:emoji_picker_flutter/src/emoji_picker.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A wrapper around a grid or list of emojis.
 /// If the button style is Cupertino or None, this is just wrapping the
@@ -35,17 +35,10 @@ class EmojiContainer extends StatelessWidget {
         color: color,
         child: padding == null
             ? child
-            : Padding(
-                padding: padding!,
-                child: child,
-              ),
+            : Padding(padding: padding!, child: child),
       );
     } else {
-      return Container(
-        color: color,
-        padding: padding,
-        child: child,
-      );
+      return Container(color: color, padding: padding, child: child);
     }
   }
 }

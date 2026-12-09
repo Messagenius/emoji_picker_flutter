@@ -1,4 +1,6 @@
-import 'package:emoji_picker_flutter/locales/default_emoji_set_locale.dart';
+import 'package:emoji_picker_flutter/locales/default_emoji_set_locale.dart'
+    show getEnglishEmojiSet;
+import 'package:emoji_picker_flutter/locales/emoji_set_en.dart';
 import 'package:emoji_picker_flutter/src/category_view/category_emoji.dart';
 import 'package:emoji_picker_flutter/src/category_view/recent_tab_behavior.dart';
 import 'package:emoji_picker_flutter/src/config.dart';
@@ -11,7 +13,7 @@ import 'package:emoji_picker_flutter/src/emoji_view_state.dart';
 import 'package:emoji_picker_flutter/src/recent_emoji.dart';
 import 'package:emoji_picker_flutter/src/search_view/default_search_view.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'core/io/io_helper.dart';
 
@@ -84,7 +86,7 @@ enum ButtonMode {
   MATERIAL,
 
   /// iOS button style - gives the button a fade out effect when pressed
-  CUPERTINO
+  CUPERTINO,
 }
 
 /// Callback function for when emoji is selected
@@ -95,8 +97,12 @@ enum ButtonMode {
 typedef OnEmojiSelected = void Function(Category? category, Emoji emoji);
 
 /// Callback from emoji cell to show a skin tone selection overlay
-typedef OnSkinToneDialogRequested = void Function(Offset emojiBoxPosition,
-    Emoji emoji, double emojiSize, CategoryEmoji? categoryEmoji);
+typedef OnSkinToneDialogRequested = void Function(
+  Offset emojiBoxPosition,
+  Emoji emoji,
+  double emojiSize,
+  CategoryEmoji? categoryEmoji,
+);
 
 /// Callback function for backspace button
 typedef OnBackspacePressed = void Function();
@@ -184,15 +190,29 @@ class EmojiPickerState extends State<EmojiPicker> {
   final _emojiPickerInternalUtils = EmojiPickerInternalUtils();
 
   /// Update recentEmoji list from outside using EmojiPickerUtils
-  void updateRecentEmoji(List<RecentEmoji> recentEmoji,
-      {bool refresh = false}) {
+  void updateRecentEmoji(
+    List<RecentEmoji> recentEmoji, {
+    bool refresh = false,
+  }) {
     _recentEmoji = recentEmoji;
-    final recentTabIndex = _categoryEmoji
-        .indexWhere((element) => element.category == Category.RECENT);
+    // Only mutate the displayed category data when we actually intend to
+    // refresh the UI. `_categoryEmoji` is shared by reference with `_state`,
+    // so mutating it here without a `setState()` would still surface the new
+    // recent list on the next unrelated rebuild triggered by a parent widget
+    // (e.g. the RECENT tab re-ordering under the user). The persisted store is
+    // already updated by the caller, so the change is not lost - it simply
+    // becomes visible on the next explicit refresh instead of leaking early.
+    if (!refresh) {
+      return;
+    }
+    final recentTabIndex = _categoryEmoji.indexWhere(
+      (element) => element.category == Category.RECENT,
+    );
     if (recentTabIndex != -1) {
-      _categoryEmoji[recentTabIndex] = _categoryEmoji[recentTabIndex]
-          .copyWith(emoji: _recentEmoji.map((e) => e.emoji).toList());
-      if (mounted && refresh) {
+      _categoryEmoji[recentTabIndex] = _categoryEmoji[recentTabIndex].copyWith(
+        emoji: _recentEmoji.map((e) => e.emoji).toList(),
+      );
+      if (mounted) {
         setState(() {});
       }
     }
@@ -217,6 +237,13 @@ class EmojiPickerState extends State<EmojiPicker> {
     if (oldWidget.controller != widget.controller) {
       oldWidget.controller?.removeListener(_onControllerChanged);
       widget.controller?.addListener(_onControllerChanged);
+    }
+    // Handle text editing controller changes
+    if (oldWidget.textEditingController != widget.textEditingController) {
+      oldWidget.textEditingController?.removeListener(
+        _scrollToCursorAfterTextChange,
+      );
+      widget.textEditingController?.addListener(_scrollToCursorAfterTextChange);
     }
     _resetStateWhenOffstage();
     super.didUpdateWidget(oldWidget);
@@ -262,8 +289,11 @@ class EmojiPickerState extends State<EmojiPicker> {
 
       if (cursorPosition >= 0) {
         final selection = controller.value.selection;
-        final newTextBeforeCursor =
-            selection.textBefore(text).characters.skipLast(1).toString();
+        final newTextBeforeCursor = selection
+            .textBefore(text)
+            .characters
+            .skipLast(1)
+            .toString();
 
         controller.value = controller.value.copyWith(
           text: newTextBeforeCursor + selection.textAfter(text),
@@ -336,24 +366,32 @@ class EmojiPickerState extends State<EmojiPicker> {
         RecentTabBehavior.POPULAR) {
       _emojiPickerInternalUtils
           .addEmojiToPopularUsed(emoji: emoji, config: widget.config)
-          .then((newRecentEmoji) => {
-                // we don't want to rebuild the widget if user is currently on
-                // the RECENT tab, it will make emojis jump since sorting
-                // is based on the use frequency
-                updateRecentEmoji(newRecentEmoji,
-                    refresh: category != Category.RECENT),
-              });
+          .then(
+            (newRecentEmoji) => {
+              // we don't want to rebuild the widget if user is currently on
+              // the RECENT tab, it will make emojis jump since sorting
+              // is based on the use frequency
+              updateRecentEmoji(
+                newRecentEmoji,
+                refresh: category != Category.RECENT,
+              ),
+            },
+          );
     } else if (widget.config.categoryViewConfig.recentTabBehavior ==
         RecentTabBehavior.RECENT) {
       _emojiPickerInternalUtils
           .addEmojiToRecentlyUsed(emoji: emoji, config: widget.config)
-          .then((newRecentEmoji) => {
-                // we don't want to rebuild the widget if user is currently on
-                // the RECENT tab, it will make emojis jump since sorting
-                // is based on the use frequency
-                updateRecentEmoji(newRecentEmoji,
-                    refresh: category != Category.RECENT),
-              });
+          .then(
+            (newRecentEmoji) => {
+              // we don't want to rebuild the widget if user is currently on
+              // the RECENT tab, it will make emojis jump since sorting
+              // is based on the use frequency
+              updateRecentEmoji(
+                newRecentEmoji,
+                refresh: category != Category.RECENT,
+              ),
+            },
+          );
     }
 
     if (widget.textEditingController != null) {
@@ -395,17 +433,45 @@ class EmojiPickerState extends State<EmojiPicker> {
   // Initialize emoji data
   Future<void> _updateEmojis() async {
     _categoryEmoji.clear();
-    if ([RecentTabBehavior.RECENT, RecentTabBehavior.POPULAR]
-        .contains(widget.config.categoryViewConfig.recentTabBehavior)) {
-      _recentEmoji = await _emojiPickerInternalUtils.getRecentEmojis();
+    if ([
+      RecentTabBehavior.RECENT,
+      RecentTabBehavior.POPULAR,
+    ].contains(widget.config.categoryViewConfig.recentTabBehavior)) {
+      final futureOrRecent = _emojiPickerInternalUtils.getRecentEmojis();
+      _recentEmoji = futureOrRecent is List<RecentEmoji>
+          ? futureOrRecent
+          : await futureOrRecent;
       final recentEmojiMap = _recentEmoji.map((e) => e.emoji).toList();
       _categoryEmoji.add(CategoryEmoji(Category.RECENT, recentEmojiMap));
     }
-    final data = widget.config.emojiSet?.call(widget.config.locale) ??
-        getDefaultEmojiLocale(widget.config.locale);
-    _categoryEmoji.addAll(widget.config.checkPlatformCompatibility
-        ? await _emojiPickerInternalUtils.filterUnsupported(data)
-        : data);
+    assert(() {
+      final emojiSet = widget.config.emojiSet;
+      if ((emojiSet == null || emojiSet == getEnglishEmojiSet) &&
+          widget.config.locale.languageCode != 'en') {
+        debugPrint(
+          'EmojiPicker: Config.locale is '
+          '"${widget.config.locale.languageCode}" but the default emojiSet '
+          'only provides English keywords. Pass '
+          '`emojiSet: getEmojiSetFromAllLocales` or your own function to use '
+          'localized emoji sets.',
+        );
+      }
+      return true;
+    }());
+    final data =
+        widget.config.emojiSet?.call(widget.config.locale) ?? emojiSetEnglish;
+    if (widget.config.checkPlatformCompatibility) {
+      final futureOrCategories = _emojiPickerInternalUtils.filterUnsupported(
+        data,
+      );
+      _categoryEmoji.addAll(
+        futureOrCategories is List<CategoryEmoji>
+            ? futureOrCategories
+            : await futureOrCategories,
+      );
+    } else {
+      _categoryEmoji.addAll(data);
+    }
     _state = EmojiViewState(
       _categoryEmoji,
       _onEmojiSelected,
@@ -424,11 +490,7 @@ class EmojiPickerState extends State<EmojiPicker> {
 
   Widget _buildSearchBar() {
     return widget.config.searchViewConfig.customSearchView == null
-        ? DefaultSearchView(
-            widget.config,
-            _state,
-            _hideSearchView,
-          )
+        ? DefaultSearchView(widget.config, _state, _hideSearchView)
         : widget.config.searchViewConfig.customSearchView!(
             widget.config,
             _state,
@@ -439,9 +501,8 @@ class EmojiPickerState extends State<EmojiPicker> {
   Widget _wrapScrollBehaviorForPlatforms(Widget child) {
     return !kIsWeb && Platform.isLinux
         ? ScrollConfiguration(
-            behavior: ScrollConfiguration.of(context).copyWith(
-              scrollbars: false,
-            ),
+            behavior: ScrollConfiguration.of(context)
+                .copyWith(scrollbars: false),
             child: child,
           )
         : child;
@@ -449,23 +510,12 @@ class EmojiPickerState extends State<EmojiPicker> {
 
   Widget _buildEmojiView() {
     final content = widget.customWidget == null
-        ? DefaultEmojiPickerView(
-            widget.config,
-            _state,
-            _showSearchView,
-          )
-        : widget.customWidget!(
-            widget.config,
-            _state,
-            _showSearchView,
-          );
+        ? DefaultEmojiPickerView(widget.config, _state, _showSearchView)
+        : widget.customWidget!(widget.config, _state, _showSearchView);
 
     return _wrapScrollBehaviorForPlatforms(
       widget.config.height != null
-          ? SizedBox(
-              height: widget.config.height,
-              child: content,
-            )
+          ? SizedBox(height: widget.config.height, child: content)
           : content,
     );
   }
@@ -521,6 +571,9 @@ class EmojiPickerState extends State<EmojiPicker> {
   @override
   void dispose() {
     widget.controller?.removeListener(_onControllerChanged);
+    widget.textEditingController?.removeListener(
+      _scrollToCursorAfterTextChange,
+    );
     super.dispose();
   }
 }

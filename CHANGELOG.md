@@ -1,3 +1,45 @@
+## 5.0.0 (unreleased)
+
+- **Breaking:** `Config.emojiSet` now defaults to `getEnglishEmojiSet`, which always returns `emojiSetEnglish`. Previously the default picked the set matching `Config.locale`, which referenced every bundled locale and kept all of them (about 2 MB) in every app, even apps that provided their own `emojiSet`. Unused locales are now tree-shaken from release builds.
+  - To keep the previous behavior, pass `emojiSet: getEmojiSetFromAllLocales`. It is now exported from `package:emoji_picker_flutter/emoji_picker_flutter.dart`.
+  - `getDefaultEmojiLocale` is renamed to `getEmojiSetFromAllLocales` to make clear it bundles every language. The old name still works through `package:emoji_picker_flutter/locales/default_emoji_set_locale.dart` but is deprecated.
+  - In debug builds, a message is printed when `Config.locale` is not English but the default English-only `emojiSet` is used.
+  - Setting `emojiSet` to `null` now falls back to `emojiSetEnglish`.
+- Add optional English keyword matching alongside the selected locale; search always uses the current emoji dataset after locale/custom-set changes.
+- Android: migrate the plugin build to Kotlin DSL and Built-in Kotlin (AGP 9). The Kotlin Gradle Plugin is only applied on AGP < 9 or when `android.builtInKotlin=false`, and Flutter no longer warns that this plugin applies KGP ([#277](https://github.com/Fintasys/emoji_picker_flutter/issues/277), [#284](https://github.com/Fintasys/emoji_picker_flutter/issues/284))
+- iOS/macOS: add the `FlutterFramework` dependency to the Swift Package Manager manifests, which future Flutter versions require ([#279](https://github.com/Fintasys/emoji_picker_flutter/issues/279))
+- **Breaking:** Bump minimum Flutter version to `3.47.0` (Dart `3.13.0`). The `material_ui` and `cupertino_ui` dependencies require it; older Flutter versions previously failed during `flutter pub get` with a dependency resolution error instead of a clear SDK constraint.
+
+## 4.5.4
+
+- Fix `applySkinTone` inserting the skin tone modifier around the emoji presentation selector (U+FE0F), which produced invalid sequences for 13 of the 200 skin tone capable emoji. Emoji with a BMP base such as ✌️, ☝️, ✍️ and ⛹️ rendered as two glyphs (`270C FE0F 1F3FD` instead of `270C 1F3FD`); emoji such as 🖐️, 🕵️, 🕴️, 🏌️ and 🏋️ kept a stray selector after the modifier ([#272](https://github.com/Fintasys/emoji_picker_flutter/issues/272))
+- `removeSkinTone` now restores U+FE0F for bases that default to text presentation, so recents and the skin tone overlay keep showing ✌️ rather than ✌
+
+## 4.5.3
+
+- Fix Android build failure (`Could not find method kotlin()`) on AGP 9 when `android.builtInKotlin=false`, the default written by Flutter's AGP 9 migrator. The Kotlin Gradle Plugin (KGP) is now applied whenever Built-in Kotlin is disabled, not just on AGP versions prior to 9 ([#270](https://github.com/Fintasys/emoji_picker_flutter/issues/270))
+- Minor lint fixes
+
+## 4.5.2
+
+- Fix README
+
+## 4.5.1
+
+- Fix README
+
+## 4.5.0
+
+- Bump minimum Flutter version to `3.41.8` (Dart `3.11.5`)
+- Fix recent-emoji list changing on an unrelated parent rebuild; updates with `refresh: false` no longer mutate the displayed list until the next explicit refresh ([#238](https://github.com/Fintasys/emoji_picker_flutter/pull/238))
+- Cache platform-supported and recent emojis so a rebuilt `EmojiPicker` skips redundant native `getSupportedEmojis` calls and `SharedPreferences` reads. Support is cached per glyph, so results stay correct across locale switches and custom emoji sets; the public `EmojiPickerUtils` API is unchanged. (based on #252)
+- Fix memory leaks, race conditions, and regex recompilation
+- Clip picker overflow so it renders cleanly when constrained to a smaller height (#256)
+- Add `rememberSkinTone` to `SkinToneConfig` to persist the last selected skin tone and re-apply it as the default in the grid, recents and search
+- Fix `applySkinTone` producing invalid double-modifier sequences when applied to an already toned glyph (existing tone is now stripped first)
+- Skin tone long-press picker now always applies the new tone to the base glyph
+- Migrate Android plugin to Flutter's Built-in Kotlin. The Kotlin Gradle Plugin (KGP) is now only applied on Android Gradle Plugin (AGP) versions prior to 9, preventing future build failures when Flutter removes its KGP compatibility shim while remaining backward compatible with older Flutter/AGP versions ([#260](https://github.com/Fintasys/emoji_picker_flutter/issues/260))
+
 ## 4.4.0
 
 - Add Dutch language support (Thx to @mark-sdb)

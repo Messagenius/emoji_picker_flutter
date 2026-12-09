@@ -1,11 +1,15 @@
 import 'package:emoji_picker_flutter/emoji_picker_flutter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Default Bottom Action Bar implementation
 class DefaultBottomActionBar extends BottomActionBar {
   /// Constructor
-  const DefaultBottomActionBar(super.config, super.state, super.showSearchView,
-      {super.key});
+  const DefaultBottomActionBar(
+    super.config,
+    super.state,
+    super.showSearchView, {
+    super.key,
+  });
 
   @override
   State<StatefulWidget> createState() => _DefaultBottomActionBarState();
@@ -18,10 +22,7 @@ class _DefaultBottomActionBarState extends State<DefaultBottomActionBar> {
       color: widget.config.bottomActionBarConfig.backgroundColor,
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        children: [
-          _buildSearchViewButton(),
-          _buildBackspaceButton(),
-        ],
+        children: [_buildSearchViewButton(), _buildBackspaceButton()],
       ),
     );
   }

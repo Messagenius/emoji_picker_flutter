@@ -1,6 +1,6 @@
 import 'package:emoji_picker_flutter/emoji_picker_flutter.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   group('EmojiTextEditingController', () {
@@ -26,8 +26,10 @@ void main() {
             expect(span.children?[0].style?.color, Colors.black);
             // Emoji
             expect(span.children?[1].style?.color, Colors.red);
-            expect(span.children?[1].style?.fontFamilyFallback,
-                DefaultEmojiTextStyle.fontFamilyFallback);
+            expect(
+              span.children?[1].style?.fontFamilyFallback,
+              DefaultEmojiTextStyle.fontFamilyFallback,
+            );
             // World
             expect(span.children?[2].style?.color, Colors.black);
 

@@ -4,7 +4,7 @@ import 'package:emoji_picker_flutter/emoji_picker_flutter.dart';
 
 /// List of categories of emojis
 const List<CategoryEmoji> emojiSetFrance = [
-// ======================================================= Category.SMILEYS
+  // ======================================================= Category.SMILEYS
   CategoryEmoji(Category.SMILEYS, [
     Emoji(
       '😀',
@@ -16,7 +16,7 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '😄',
-      'content | émoticône | grand sourire | heureux | joyeux | lol | mdr | rire | sourire | sourire mignon | visage | visage avec la bouche ouverte et les yeux souriants | visage très souriant aux yeux rieurs',
+      'content | émoticône | grand sourire | heureux | joyeux | lol | mdr | rire | sourire | sourire mignon | visage avec la bouche ouverte et les yeux souriants | visage très souriant aux yeux rieurs',
     ),
     Emoji(
       '😁',
@@ -56,11 +56,11 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '😇',
-      'ange | angélique | auréole | béni | Bible | émoticône | heureux | innocent | paix | sourire | spirituel | visage | visage souriant avec auréole | visage souriant avec une auréole',
+      'ange | angélique | auréole | béni | Bible | émoticône | heureux | innocent | paix | sourire | spirituel | visage souriant avec auréole',
     ),
     Emoji(
       '🥰',
-      'adorer | aimer | amour | amoureuse | amoureux | béguin | coeur | coeurs | cœurs | j’adore | Je t’aime | romance | smiley avec 3 coeurs | sourire | visage souriant avec cœurs',
+      'adorer | aimer | amour | béguin | coeur | cœurs | j’adore | Je t’aime | smiley avec 3 coeurs | sourire | visage souriant avec cœurs',
     ),
     Emoji(
       '😍',
@@ -72,7 +72,7 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '😘',
-      'amour | baiser | bise | bisou | bisou et cœur | bonjour | bonne nuit | cœur | embrasser | émoticône | je t’aime | visage envoyant un bisou | visage qui fait une bise avec un cœur',
+      'amour | baiser | bise | bisou et cœur | bonjour | bonne nuit | cœur | embrasser | émoticône | je t’aime | visage envoyant un bisou | visage qui fait une bise avec un cœur',
     ),
     Emoji(
       '😗',
@@ -108,7 +108,7 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '😝',
-      'dégoûtant | émoticône | goût | horrible | langue | œil | omd | on ne vit qu’une fois | peu importe | visage | visage qui tire la langue et ferme les yeux | visage qui tire la langue les yeux plissés | yeux fermés',
+      'dégoûtant | émoticône | goût | horrible | langue | œil | omd | on ne vit qu’une fois | peu importe | visage qui tire la langue et ferme les yeux | visage qui tire la langue les yeux plissés | yeux fermés',
     ),
     Emoji(
       '🤑',
@@ -168,7 +168,7 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '😶',
-      'émoticône | muet | ne rien dire | neutre | sans commentaires | sans expression | sans voix | se taire | secret | silence | sourdine | visage | visage sans bouche',
+      'émoticône | muet | ne rien dire | neutre | sans commentaires | sans expression | sans voix | se taire | secret | silence | sourdine | visage sans bouche',
     ),
     Emoji(
       '🫥',
@@ -240,11 +240,11 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '🤧',
-      'à tes souhaits | atchoum | émoticône | éternuement | éternuer | fièvre | grippe | malade | mouchoir | rhume | se moucher | visage | visage qui éternue',
+      'à tes souhaits | atchoum | émoticône | éternuement | éternuer | fièvre | grippe | malade | mouchoir | rhume | se moucher | visage qui éternue',
     ),
     Emoji(
       '🥵',
-      'chaleur | chaud | coup de chaleur | coup de chaud | fièvre | sue | suer | toute rouge | transpiration | trop chaud | visage | visage rouge et chaud | visage tout rouge',
+      'chaleur | chaud | coup de chaleur | coup de chaud | fièvre | sue | suer | toute rouge | transpiration | trop chaud | visage rouge et chaud | visage tout rouge',
     ),
     Emoji(
       '🥶',
@@ -266,13 +266,10 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🤯',
       'choc | choqué | surpris | surprise | tête choquée | tête qui explose',
     ),
-    Emoji(
-      '🤠',
-      'chapeau | cowboy | visage | visage avec chapeau de cowboy',
-    ),
+    Emoji('🤠', 'chapeau | cowboy | visage | visage avec chapeau de cowboy'),
     Emoji(
       '🥳',
-      'anniversaire | célébration | chapeau | chapeau pointu | émoticône | fête | heureux | hourra | joyeux anniversaire | sifflet | visage de fête | visage festif | youpi',
+      'anniversaire | célébration | chapeau pointu | émoticône | fête | heureux | hourra | joyeux anniversaire | sifflet | visage de fête | visage festif | youpi',
     ),
     Emoji(
       '😎',
@@ -280,7 +277,7 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '🤓',
-      'doué | futé | geek | idiot | intelligent | lunettes | personne | premier de la classe | ringard | surdoué | tronche | visage | visage de geek',
+      'doué | futé | geek | idiot | intelligent | lunettes | personne | premier de la classe | ringard | surdoué | tronche | visage de geek',
     ),
     Emoji(
       '🧐',
@@ -298,10 +295,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🙁',
       'émoticône | mécontent | triste | visage | visage légèrement mécontent',
     ),
-    Emoji(
-      '☹️',
-      'émoticône | malheureux | mécontent | triste | visage ',
-    ),
+    Emoji('☹️', 'émoticône | malheureux | mécontent | triste | visage '),
     Emoji(
       '😮',
       'bouche bée | bouche ouverte | choqué | émoticône | épaté | incroyable | omd | oubli | surpris | visage avec bouche ouverte | visage avec la bouche ouverte | visage étonné',
@@ -316,7 +310,7 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '😳',
-      'chaud | comment | ébahi | émoticône | étonné | gêné | hébété | impressionné | incrédule | incroyable | quoi | rouge | rougissant | stupéfait | visage | visage qui rougit',
+      'chaud | comment | ébahi | émoticône | étonné | gêné | impressionné | incrédule | incroyable | quoi | rouge | visage qui rougit',
     ),
     Emoji(
       '🥺',
@@ -328,7 +322,7 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '😧',
-      'angoisse | comment | émoticône | hein | mécontent | oubli | peur | quoi | stressé | surpris | terrifié | visage | visage angoissé',
+      'angoisse | comment | émoticône | hein | mécontent | oubli | peur | quoi | stressé | surpris | terrifié | visage angoissé',
     ),
     Emoji(
       '😨',
@@ -336,7 +330,7 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '😰',
-      'aah | bleu | bouche | bouche bée | effrayé | émoticône | froid | mince | nerveux | peur | peur bleue | sueur | sueurs froides | terrifié | visage | visage anxieux avec goutte de sueur | visage en sueur bouche ouverte',
+      'aah | bleu | bouche bée | effrayé | émoticône | froid | mince | nerveux | peur bleue | sueurs froides | terrifié | visage anxieux avec goutte de sueur | visage en sueur bouche ouverte',
     ),
     Emoji(
       '😥',
@@ -384,7 +378,7 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '😡',
-      'colère | émoticône | énervé | exaspéré | fâché | furieux | mécontent | rageur | rouge | rouge de colère | sourcils froncés | visage | visage boudeur',
+      'colère | émoticône | énervé | exaspéré | fâché | furieux | mécontent | rageur | rouge | rouge de colère | sourcils froncés | visage boudeur',
     ),
     Emoji(
       '😠',
@@ -406,18 +400,12 @@ const List<CategoryEmoji> emojiSetFrance = [
       '💀',
       'corps | crâne | dead | fantastique | je suis mort | mort | squelette | tête de mort | visage | yolo',
     ),
-    Emoji(
-      '☠️',
-      'crâne | mort | os | tête | tête de mort ',
-    ),
+    Emoji('☠️', 'crâne | mort | os | tête | tête de mort '),
     Emoji(
       '💩',
       'bande dessinée | BD | caca | crotte | dessin | excrément | odeur | popo | puer | sentir mauvais | tas de crotte | visage',
     ),
-    Emoji(
-      '🤡',
-      'clown | émoticône | maquillage | visage | visage de clown',
-    ),
+    Emoji('🤡', 'clown | émoticône | maquillage | visage | visage de clown'),
     Emoji(
       '👹',
       'créature | effrayant | fantastique | japonais | masque | monstre | ogre',
@@ -442,10 +430,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🤖',
       'androïde | automate | machine | monstre | robot | visage | visage de robot',
     ),
-    Emoji(
-      '🎃',
-      'citrouille | halloween | Halloween | lanterne',
-    ),
+    Emoji('🎃', 'citrouille | halloween | Halloween | lanterne'),
     Emoji(
       '😺',
       'animal | bouche ouverte | chat | chat qui sourit | sourire | visage',
@@ -483,137 +468,218 @@ const List<CategoryEmoji> emojiSetFrance = [
       'animal | bouder | chat | chat en colère | chat qui boude | colère | désaccord | ennui | tête de chat | visage',
     ),
     Emoji('🫶', 'amour | cœur | mains qui forment un cœur', hasSkinTone: true),
-    Emoji('👋',
-        'à bientôt | à plus tard | au revoir | bonjour | bye | coucou | hello | il y a quelqu’un ? | main | main qui salue | salut | signe | signe de la main',
-        hasSkinTone: true),
+    Emoji(
+      '👋',
+      'à bientôt | à plus tard | au revoir | bonjour | bye | coucou | hello | il y a quelqu’un ? | main | main qui salue | salut | signe | signe de la main',
+      hasSkinTone: true,
+    ),
     Emoji('🤚', 'dos de main levée | levée | main', hasSkinTone: true),
-    Emoji('🖐️', 'doigts | main | main levée doigts écartés | paume | stop ',
-        hasSkinTone: true),
     Emoji(
-        '✋', 'feuille | main | main levée | paume de la main | stop | tope là',
-        hasSkinTone: true),
-    Emoji('🖖', 'doigts | main | salut vulcain | Spock | Star Trek | vulcain',
-        hasSkinTone: true),
-    Emoji('👌',
-        'compris | d’accord | geste | main | nickel | ok | OK | parfait | super | tout va bien',
-        hasSkinTone: true),
-    Emoji('🤌',
-        'agacement | argumentation | bout des doigts joints | doigts | geste | interrogation | main | parler avec les mains | patience | silence !',
-        hasSkinTone: true),
-    Emoji('🤏',
-        'à deux doigts | petit | petite | petite quantité | petite somme | peu | pouce et index rapprochés | un peu',
-        hasSkinTone: true),
-    Emoji('🫳',
-        'chasser | choisir | faire partir | laisser tomber | main paume vers le bas | ouste | rejeter',
-        hasSkinTone: true),
-    Emoji('🫴',
-        'appeler de la main | attirer | faire venir | main paume vers le haut | offre',
-        hasSkinTone: true),
-    Emoji('✌️',
-        'ciseaux | doigts | main | paix et amour | peace and love | V de la victoire | victoire ',
-        hasSkinTone: true),
-    Emoji('🫰',
-        'amour | argent | cher | claquer des doigts | cœur | main avec index et pouce croisés',
-        hasSkinTone: true),
-    Emoji('🤞', 'bonne chance | chance | croisés | doigts | main',
-        hasSkinTone: true),
-    Emoji('🤟',
-        'amour | geste pour je t’aime | ILY | je t’aime | main | signe je t’aime | trois doigts',
-        hasSkinTone: true),
-    Emoji('🤘',
-        'cornes | cornes avec les doigts | cornes du diable | doigts | main | rock | rock’n roll | yeah',
-        hasSkinTone: true),
-    Emoji('🤙',
-        'appel | main | signe | signe appel téléphonique avec les doigts | téléphone',
-        hasSkinTone: true),
-    Emoji('👈',
-        'doigt | gauche | index | index pointé vers la gauche | main | main avec index pointant à gauche',
-        hasSkinTone: true),
-    Emoji('👉',
-        'doigt | droite | index | index pointé vers la droite | main | main avec index pointant à droite',
-        hasSkinTone: true),
-    Emoji('👆',
-        'doigt | haut | index | index vers le haut | main | main avec index pointant vers le haut | montrer',
-        hasSkinTone: true),
+      '🖐️',
+      'doigts | main | main levée doigts écartés | paume | stop ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '✋',
+      'feuille | main | main levée | paume de la main | stop | tope là',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🖖',
+      'doigts | main | salut vulcain | Spock | Star Trek | vulcain',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👌',
+      'compris | d’accord | geste | main | nickel | ok | OK | parfait | super | tout va bien',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤌',
+      'agacement | argumentation | bout des doigts joints | doigts | geste | interrogation | main | parler avec les mains | patience | silence !',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤏',
+      'à deux doigts | petit | petite | petite quantité | petite somme | peu | pouce et index rapprochés | un peu',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🫳',
+      'chasser | choisir | faire partir | laisser tomber | main paume vers le bas | ouste | rejeter',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🫴',
+      'appeler de la main | attirer | faire venir | main paume vers le haut | offre',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '✌️',
+      'ciseaux | doigts | main | paix et amour | peace and love | V de la victoire | victoire ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🫰',
+      'amour | argent | cher | claquer des doigts | cœur | main avec index et pouce croisés',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤞',
+      'bonne chance | chance | croisés | doigts | main',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤟',
+      'amour | geste pour je t’aime | ILY | je t’aime | main | signe je t’aime | trois doigts',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤘',
+      'cornes | cornes avec les doigts | cornes du diable | doigts | main | rock | rock’n roll | yeah',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤙',
+      'appel | main | signe | signe appel téléphonique avec les doigts | téléphone',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👈',
+      'doigt | gauche | index | index pointé vers la gauche | main | main avec index pointant à gauche',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👉',
+      'doigt | droite | index | index pointé vers la droite | main | main avec index pointant à droite',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👆',
+      'doigt | haut | index | index vers le haut | main | main avec index pointant vers le haut | montrer',
+      hasSkinTone: true,
+    ),
     Emoji('🖕', 'doigt | doigt d’honneur | main | majeur', hasSkinTone: true),
-    Emoji('👇',
-        'bas | doigt | index | index vers le bas | main | main avec index pointant vers le bas | montrer',
-        hasSkinTone: true),
-    Emoji('☝️',
-        'doigt | haut | index | index pointant vers le haut | index pointé vers le haut | main | moi ',
-        hasSkinTone: true),
-    Emoji('👍',
-        'bien | compris | d’accord | génial | haut | main | moi aussi | OK | oui | pouce levé | pouce vers le haut | super | top',
-        hasSkinTone: true),
-    Emoji('👎',
-        'bas | main | mauvais | non | nul | pouce | pouce baissé | pouce vers le bas',
-        hasSkinTone: true),
-    Emoji('✊', 'main | pierre | poing | poing levé | poing serré | solidarité',
-        hasSkinTone: true),
-    Emoji('👊',
-        'absolument | battre | boum | correct | coup de poing | d’accord | main | mon pote | poing | poing de face | serrer',
-        hasSkinTone: true),
-    Emoji('🤛', 'fistbump | gauche | main | poing | poing à gauche',
-        hasSkinTone: true),
+    Emoji(
+      '👇',
+      'bas | doigt | index | index vers le bas | main | main avec index pointant vers le bas | montrer',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '☝️',
+      'doigt | haut | index | index pointant vers le haut | index pointé vers le haut | main | moi ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👍',
+      '+1 | bien | compris | d’accord | génial | haut | OK | oui | super',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👎',
+      'bas | main | mauvais | non | nul | pouce | pouce baissé | pouce vers le bas',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '✊',
+      'main | pierre | poing | poing levé | poing serré | solidarité',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👊',
+      'absolument | battre | boum | correct | coup de poing | d’accord | main | mon pote | poing | poing de face | serrer',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤛',
+      'fistbump | gauche | main | poing | poing à gauche',
+      hasSkinTone: true,
+    ),
     Emoji('🤜', 'droite | main | poing | poing à droite', hasSkinTone: true),
-    Emoji('🫲',
-        'gauche | main vers la gauche | serrer la main | tenir la main | vers la gauche',
-        hasSkinTone: true),
-    Emoji('🫱',
-        'droite | main vers la droite | serrer la main | tenir la main | vers la droite',
-        hasSkinTone: true),
-    Emoji('👏',
-        'applaudissements | bien joué | bon travail | bravo | félicitations | formidable | geste | mains | mains qui applaudissent | super',
-        hasSkinTone: true),
-    Emoji('🙌',
-        'air | geste | hourra | mains | mains en l’air | mains levées | youpi',
-        hasSkinTone: true),
-    Emoji('👐', 'main | mains écartées | mains ouvertes | ouvert',
-        hasSkinTone: true),
-    Emoji('🤲',
-        'espérer | mains | paume contre paume doigts vers le haut | paumes des mains ensemble | prier | prière',
-        hasSkinTone: true),
-    Emoji('🤝',
-        'd’accord | main | mains | marché conclu | poignée | poignée de main | présentation | rencontre | serrer la main',
-        hasSkinTone: true),
-    Emoji('🙏',
-        'demander | félicitations | mains | mains en prière | mains l’une contre l’autre | merci | prier | prière | s’il te plaît | s’il vous plaît | salut | se taper dans la main | tope là',
-        hasSkinTone: true),
-    Emoji('🫵', 'index pointant vers l’utilisateur | pointer | toi',
-        hasSkinTone: true),
+    Emoji(
+      '🫲',
+      'gauche | main vers la gauche | serrer la main | tenir la main | vers la gauche',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🫱',
+      'droite | main vers la droite | serrer la main | tenir la main | vers la droite',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👏',
+      'applaudissements | bien joué | bon travail | bravo | félicitations | formidable | geste | mains | mains qui applaudissent | super',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙌',
+      'air | geste | hourra | mains | mains en l’air | mains levées | youpi',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👐',
+      'main | mains écartées | mains ouvertes | ouvert',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤲',
+      'espérer | mains | paume contre paume doigts vers le haut | paumes des mains ensemble | prier | prière',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤝',
+      'd’accord | main | mains | marché conclu | poignée | poignée de main | présentation | rencontre | serrer la main',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙏',
+      'demander | félicitations | mains | mains en prière | mains l’une contre l’autre | merci | prier | prière | s’il te plaît | s’il vous plaît | salut | se taper dans la main | tope là',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🫵',
+      'index pointant vers l’utilisateur | pointer | toi',
+      hasSkinTone: true,
+    ),
     Emoji('✍️', 'écrire | main | main qui écrit ', hasSkinTone: true),
-    Emoji('💅',
-        'cosmétiques | manucure | maquillage | peu importe | s’ennuyer | vernis à ongles',
-        hasSkinTone: true),
-    Emoji('🤳', 'appareil photo | photo | selfie | téléphone',
-        hasSkinTone: true),
-    Emoji('💪',
-        'bande dessinée | BD | biceps | bodybuilding | contracté | corps | culturisme | entraînement | exercice | force | haltérophilie | muscle | muscles | soulever',
-        hasSkinTone: true),
-    Emoji('🦵',
-        'coup de pied | cuisse | genou | genou fléchi | genoux | jambe | membre | pied',
-        hasSkinTone: true),
-    Emoji('🦶', 'cheville | coup de pied | pas lourd | pied',
-        hasSkinTone: true),
-    Emoji('👂', 'corps | écouter | entendre | oreille | ouïe | son',
-        hasSkinTone: true),
+    Emoji(
+      '💅',
+      'cosmétiques | manucure | maquillage | peu importe | s’ennuyer | vernis à ongles',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤳',
+      'appareil photo | photo | selfie | téléphone',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '💪',
+      'bande dessinée | BD | biceps | bodybuilding | contracté | corps | culturisme | entraînement | exercice | force | haltérophilie | muscle | muscles | soulever',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🦵',
+      'coup de pied | cuisse | genou | genou fléchi | genoux | jambe | membre | pied',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🦶',
+      'cheville | coup de pied | pas lourd | pied',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👂',
+      'corps | écouter | entendre | oreille | ouïe | son',
+      hasSkinTone: true,
+    ),
     Emoji('👃', 'corps | narines | nez | odeur | sentir', hasSkinTone: true),
-    Emoji(
-      '🧠',
-      'cerveau | intelligent | intelligente',
-    ),
-    Emoji(
-      '🦴',
-      'chien | halloween | os | squelette',
-    ),
+    Emoji('🧠', 'cerveau | intelligent | intelligente'),
+    Emoji('🦴', 'chien | halloween | os | squelette'),
     Emoji(
       '👀',
       'chercher | corps | coup d’œil | œil | regarder | visage | voir | yeux',
     ),
-    Emoji(
-      '👁️',
-      'corps | œil ',
-    ),
+    Emoji('👁️', 'corps | œil '),
     Emoji(
       '💋',
       'baiser | bise | bisou | bouche | embrasser | lèvres | rendez-vous | rouge | sexy | trace de rouge à lèvres',
@@ -626,303 +692,502 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🫦',
       'anxieux | flirt | inquiet | lèvre mordue | lèvres qui se mordent | mal à l’aise | nerveux',
     ),
+    Emoji('🦷', 'carie | dent | dentiste | émail diamant'),
+    Emoji('👅', 'corps | langue | lécher'),
     Emoji(
-      '🦷',
-      'carie | dent | dentiste | émail diamant',
+      '👶',
+      'bébé | émoticône | enceinte | enfant | nouveau-né | petit',
+      hasSkinTone: true,
     ),
-    Emoji(
-      '👅',
-      'corps | langue | lécher',
-    ),
-    Emoji('👶', 'bébé | émoticône | enceinte | enfant | nouveau-né | petit',
-        hasSkinTone: true),
     Emoji('🧒', 'enfant | genre neutre | jeune | non-genré', hasSkinTone: true),
-    Emoji('👦', 'émoticône | enfant | garçon | jeune | personne',
-        hasSkinTone: true),
-    Emoji('👧',
-        'couettes | émoticône | enfant | fille | grands yeux | jeune | nattes | personne | petite fille | tresses | vierge | visage | zodiaque',
-        hasSkinTone: true),
+    Emoji(
+      '👦',
+      'émoticône | enfant | garçon | jeune | personne',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👧',
+      'couettes | émoticône | enfant | fille | grands yeux | jeune | nattes | personne | petite fille | tresses | vierge | visage | zodiaque',
+      hasSkinTone: true,
+    ),
     Emoji('🧑', 'adulte | genre neutre | non-genré', hasSkinTone: true),
-    Emoji('👨', 'ami | garçon | homme | personne | petit ami | pote',
-        hasSkinTone: true),
-    Emoji('🧔', 'barbe | barbu | personne avec une barbe | personne barbue',
-        hasSkinTone: true),
-    Emoji('👱',
-        'blond | cheveux | garçon | homme | humain | personne blonde | tête | visage',
-        hasSkinTone: true),
-    Emoji('👨‍🦰',
-        'ami | garçon | homme | personne | petit ami | pote cheveux roux | rouquin | rouquine ',
-        hasSkinTone: true),
-    Emoji('👨‍🦱',
-        'ami | garçon | homme | personne | petit ami | pote afro | boucles | bouclés | cheveux bouclés ',
-        hasSkinTone: true),
-    Emoji('👨‍🦳',
-        'ami | garçon | homme | personne | petit ami | pote blancs | cheveux | gris | vieux ',
-        hasSkinTone: true),
-    Emoji('👨‍🦲',
-        'ami | garçon | homme | personne | petit ami | pote chauve | chimiothérapie | imberbe | rasé | sans cheveux ',
-        hasSkinTone: true),
-    Emoji('👩', 'blonde | coupe de cheveux | femme | personne',
-        hasSkinTone: true),
-    Emoji('👱‍♀️',
-        'blond | cheveux | garçon | homme | humain | personne blonde | tête | visage femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('👩‍🦰',
-        'blonde | coupe de cheveux | femme | personne cheveux roux | rouquin | rouquine ',
-        hasSkinTone: true),
-    Emoji('👩‍🦱',
-        'blonde | coupe de cheveux | femme | personne afro | boucles | bouclés | cheveux bouclés ',
-        hasSkinTone: true),
-    Emoji('👩‍🦳',
-        'blonde | coupe de cheveux | femme | personne blancs | cheveux | gris | vieux ',
-        hasSkinTone: true),
-    Emoji('👩‍🦲',
-        'blonde | coupe de cheveux | femme | personne chauve | chimiothérapie | imberbe | rasé | sans cheveux ',
-        hasSkinTone: true),
-    Emoji('🧓', 'adulte | âgé | genre neutre | non-genré | personne âgée',
-        hasSkinTone: true),
-    Emoji('👴',
-        'âgé | chauve | émoticône | grand-père | homme | papi | personne | personne âgée | sage | vieux monsieur',
-        hasSkinTone: true),
-    Emoji('👵',
-        'âgée | blonde | dame | émoticône | femme | grand-mère | mamie | personne | sage',
-        hasSkinTone: true),
-    Emoji('🙍‍♂️',
-        'contrariée | déçue | embêtée | femme | froncer | gênée | geste | mécontente | pas contente | personne | personne fronçant les sourcils | sourcils | triste homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🙍‍♀️',
-        'contrariée | déçue | embêtée | femme | froncer | gênée | geste | mécontente | pas contente | personne | personne fronçant les sourcils | sourcils | triste femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🙎‍♂️',
-        'bouder | déçue | énervée | expression | fâchée | faire la tête | femme | froncer les sourcils | geste | inquiète | moue | personne | personne qui boude homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🙎‍♀️',
-        'bouder | déçue | énervée | expression | fâchée | faire la tête | femme | froncer les sourcils | geste | inquiète | moue | personne | personne qui boude femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🙅‍♂️',
-        'aucune chance | bloquer | femme | geste | impossible | interdit | main | niet | non | pas possible | personne faisant un geste d’interdiction | stop homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🙅‍♀️',
-        'aucune chance | bloquer | femme | geste | impossible | interdit | main | niet | non | pas possible | personne faisant un geste d’interdiction | stop femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🙆‍♂️',
-        'd’accord | danser | exercice | femme | geste | grandir | lever les bras | main | OK | personne | personne faisant un geste d’acceptation homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🙆‍♀️',
-        'd’accord | danser | exercice | femme | geste | grandir | lever les bras | main | OK | personne | personne faisant un geste d’acceptation femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('💁‍♂️',
-        'aide | diva | femme | information | insouciante | main | personne | personne paume vers le haut | peu importe | potins | prétentieuse | sarcastique | sophistiqué homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('💁‍♀️',
-        'aide | diva | femme | information | insouciante | main | personne | personne paume vers le haut | peu importe | potins | prétentieuse | sarcastique | sophistiqué femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🙋‍♂️',
-        'compte sur moi | content | femme qui lève la main | geste | ici | je sais | levée | main | moi | participer | personne qui lève la main | présente homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🙋‍♀️',
-        'compte sur moi | content | femme qui lève la main | geste | ici | je sais | levée | main | moi | participer | personne qui lève la main | présente femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🙇‍♂️',
-        'confus | désolé | excuses | geste | gronder | incliné | j’ai compris | OK | pardon | personne inclinée | personne qui s’incline homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🙇‍♀️',
-        'confus | désolé | excuses | geste | gronder | incliné | j’ai compris | OK | pardon | personne inclinée | personne qui s’incline femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🤦‍♂️',
-        'drame | exaspération | femme avec paume sur visage | geste | incrédulité | incroyable | j’en peux plus | main | pas possible | paume de main | personne | personne avec la paume sur le visage | visage homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🤦‍♀️',
-        'drame | exaspération | femme avec paume sur visage | geste | incrédulité | incroyable | j’en peux plus | main | pas possible | paume de main | personne | personne avec la paume sur le visage | visage femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🤷‍♂️',
-        'aucune idée | c’est comme ça | doute | femme qui hausse les épaules | haussement d’épaules | ignorance | indifférence | je ne sais pas | personne | personne qui hausse les épaules | peut-être | que faire | qui sait homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🤷‍♀️',
-        'aucune idée | c’est comme ça | doute | femme qui hausse les épaules | haussement d’épaules | ignorance | indifférence | je ne sais pas | personne | personne qui hausse les épaules | peut-être | que faire | qui sait femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('👨‍⚕️',
-        'ami | garçon | homme | personne | petit ami | pote caducée | docteur | Esculape | médecine | personnel ',
-        hasSkinTone: true),
-    Emoji('👩‍⚕️',
-        'blonde | coupe de cheveux | femme | personne caducée | docteur | Esculape | médecine | personnel ',
-        hasSkinTone: true),
+    Emoji(
+      '👨',
+      'ami | garçon | homme | personne | petit ami | pote',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧔',
+      'barbe | barbu | personne avec une barbe | personne barbue',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👱',
+      'blond | cheveux | garçon | homme | humain | personne blonde | tête | visage',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🦰',
+      'ami | garçon | homme | personne | petit ami | pote cheveux roux | rouquin | rouquine ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🦱',
+      'ami | garçon | homme | personne | petit ami | pote afro | boucles | bouclés | cheveux bouclés ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🦳',
+      'ami | garçon | homme | personne | petit ami | pote blancs | cheveux | gris | vieux ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🦲',
+      'ami | garçon | homme | personne | petit ami | pote chauve | chimiothérapie | imberbe | rasé | sans cheveux ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩',
+      'blonde | coupe de cheveux | femme | personne',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👱‍♀️',
+      'blond | cheveux | garçon | homme | humain | personne blonde | tête | visage femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🦰',
+      'blonde | coupe de cheveux | femme | personne cheveux roux | rouquin | rouquine ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🦱',
+      'blonde | coupe de cheveux | femme | personne afro | boucles | bouclés | cheveux bouclés ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🦳',
+      'blonde | coupe de cheveux | femme | personne blancs | cheveux | gris | vieux ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🦲',
+      'blonde | coupe de cheveux | femme | personne chauve | chimiothérapie | imberbe | rasé | sans cheveux ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧓',
+      'adulte | âgé | genre neutre | non-genré | personne âgée',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👴',
+      'âgé | chauve | émoticône | grand-père | homme | papi | personne | personne âgée | sage | vieux monsieur',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👵',
+      'âgée | blonde | dame | émoticône | femme | grand-mère | mamie | personne | sage',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙍‍♂️',
+      'contrariée | déçue | embêtée | femme | froncer | gênée | geste | mécontente | pas contente | personne | personne fronçant les sourcils | sourcils | triste homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙍‍♀️',
+      'contrariée | déçue | embêtée | femme | froncer | gênée | geste | mécontente | pas contente | personne | personne fronçant les sourcils | sourcils | triste femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙎‍♂️',
+      'bouder | déçue | énervée | expression | fâchée | faire la tête | femme | froncer les sourcils | geste | inquiète | moue | personne | personne qui boude homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙎‍♀️',
+      'bouder | déçue | énervée | expression | fâchée | faire la tête | femme | froncer les sourcils | geste | inquiète | moue | personne | personne qui boude femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙅‍♂️',
+      'aucune chance | bloquer | femme | geste | impossible | interdit | main | niet | non | pas possible | personne faisant un geste d’interdiction | stop homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙅‍♀️',
+      'aucune chance | bloquer | femme | geste | impossible | interdit | main | niet | non | pas possible | personne faisant un geste d’interdiction | stop femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙆‍♂️',
+      'd’accord | danser | exercice | femme | geste | grandir | lever les bras | main | OK | personne | personne faisant un geste d’acceptation homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙆‍♀️',
+      'd’accord | danser | exercice | femme | geste | grandir | lever les bras | main | OK | personne | personne faisant un geste d’acceptation femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '💁‍♂️',
+      'aide | diva | femme | information | insouciante | main | personne | personne paume vers le haut | peu importe | potins | prétentieuse | sarcastique | sophistiqué homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '💁‍♀️',
+      'aide | diva | femme | information | insouciante | main | personne | personne paume vers le haut | peu importe | potins | prétentieuse | sarcastique | sophistiqué femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙋‍♂️',
+      'compte sur moi | content | femme qui lève la main | geste | ici | je sais | levée | main | moi | participer | personne qui lève la main | présente homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙋‍♀️',
+      'compte sur moi | content | femme qui lève la main | geste | ici | je sais | levée | main | moi | participer | personne qui lève la main | présente femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙇‍♂️',
+      'confus | désolé | excuses | geste | gronder | incliné | j’ai compris | OK | pardon | personne inclinée | personne qui s’incline homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🙇‍♀️',
+      'confus | désolé | excuses | geste | gronder | incliné | j’ai compris | OK | pardon | personne inclinée | personne qui s’incline femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤦‍♂️',
+      'drame | exaspération | femme avec paume sur visage | geste | incrédulité | incroyable | j’en peux plus | main | pas possible | paume de main | personne | personne avec la paume sur le visage | visage homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤦‍♀️',
+      'drame | exaspération | femme avec paume sur visage | geste | incrédulité | incroyable | j’en peux plus | main | pas possible | paume de main | personne | personne avec la paume sur le visage | visage femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤷‍♂️',
+      'aucune idée | c’est comme ça | doute | femme qui hausse les épaules | haussement d’épaules | ignorance | indifférence | je ne sais pas | personne | personne qui hausse les épaules | peut-être | que faire | qui sait homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤷‍♀️',
+      'aucune idée | c’est comme ça | doute | femme qui hausse les épaules | haussement d’épaules | ignorance | indifférence | je ne sais pas | personne | personne qui hausse les épaules | peut-être | que faire | qui sait femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍⚕️',
+      'ami | garçon | homme | personne | petit ami | pote caducée | docteur | Esculape | médecine | personnel ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍⚕️',
+      'blonde | coupe de cheveux | femme | personne caducée | docteur | Esculape | médecine | personnel ',
+      hasSkinTone: true,
+    ),
     Emoji('👨‍🎓', 'diplômé | étudiant | homme', hasSkinTone: true),
     Emoji('👩‍🎓', 'diplômée | étudiante | femme', hasSkinTone: true),
-    Emoji('👨‍🏫',
-        'enseignant | homme | instituteur | instructeur | métier | professeur',
-        hasSkinTone: true),
-    Emoji('👩‍🏫',
-        'enseignante | femme | institutrice | instructrice | professeure',
-        hasSkinTone: true),
-    Emoji('👨‍⚖️',
-        'ami | garçon | homme | personne | petit ami | pote astrologie | balance | balance à poids | horoscope | justice | poids | zodiaque ',
-        hasSkinTone: true),
-    Emoji('👩‍⚖️',
-        'blonde | coupe de cheveux | femme | personne astrologie | balance | balance à poids | horoscope | justice | poids | zodiaque ',
-        hasSkinTone: true),
-    Emoji('👨‍🌾', 'agriculteur | fermier | homme | jardinier | métier',
-        hasSkinTone: true),
-    Emoji('👩‍🌾', 'agricultrice | femme | fermière | jardinière | métier',
-        hasSkinTone: true),
+    Emoji(
+      '👨‍🏫',
+      'enseignant | homme | instituteur | instructeur | métier | professeur',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🏫',
+      'enseignante | femme | institutrice | instructrice | professeure',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍⚖️',
+      'ami | garçon | homme | personne | petit ami | pote astrologie | balance | balance à poids | horoscope | justice | poids | zodiaque ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍⚖️',
+      'blonde | coupe de cheveux | femme | personne astrologie | balance | balance à poids | horoscope | justice | poids | zodiaque ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🌾',
+      'agriculteur | fermier | homme | jardinier | métier',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🌾',
+      'agricultrice | femme | fermière | jardinière | métier',
+      hasSkinTone: true,
+    ),
     Emoji('👨‍🍳', 'chef | cuisinier | homme | métier', hasSkinTone: true),
     Emoji('👩‍🍳', 'chef | cuisinière | femme | métier', hasSkinTone: true),
-    Emoji('👨‍🔧',
-        'électricien | homme | mécanicien | mécanique | métier | ouvrier | plombier',
-        hasSkinTone: true),
-    Emoji('👩‍🔧',
-        'électricienne | femme | mécanicienne | mécanique | métier | ouvrière | plombier',
-        hasSkinTone: true),
-    Emoji('👨‍🏭',
-        'assemblage | homme | industrie | métier | montage | ouvrier | usine',
-        hasSkinTone: true),
-    Emoji('👩‍🏭',
-        'assemblage | femme | industrie | métier | montage | ouvrière | usine',
-        hasSkinTone: true),
-    Emoji('👨‍💼',
-        'affaires | architecte | bureau | cadre | directeur | employé de bureau | homme | métier',
-        hasSkinTone: true),
-    Emoji('👩‍💼',
-        'affaires | architecte | bureau | cadre | directrice | employée de bureau | femme | métier',
-        hasSkinTone: true),
-    Emoji('👨‍🔬',
-        'biologiste | chimiste | homme | ingénieur | mathématicien | métier | physicien | scientifique',
-        hasSkinTone: true),
-    Emoji('👩‍🔬',
-        'biologiste | chimiste | femme | ingénieure | mathématicienne | métier | physicienne | scientifique',
-        hasSkinTone: true),
-    Emoji('👨‍💻',
-        'codeur | développeur | homme | informaticien | inventeur | logiciels | métier | technologie',
-        hasSkinTone: true),
-    Emoji('👩‍💻',
-        'codeuse | développeuse | femme | informaticienne | inventrice | logiciels | métier | technologie',
-        hasSkinTone: true),
-    Emoji('👨‍🎤',
-        'acteur | artiste | chanteur | homme | métier | rock | rockeur | star',
-        hasSkinTone: true),
-    Emoji('👩‍🎤',
-        'actrice | artiste | chanteuse | femme | métier | rock | rockeuse | star',
-        hasSkinTone: true),
-    Emoji('👨‍🎨', 'artiste | homme | métier | palette | peintre',
-        hasSkinTone: true),
-    Emoji('👩‍🎨', 'artiste | femme | métier | palette | peintre',
-        hasSkinTone: true),
-    Emoji('👨‍✈️',
-        'ami | garçon | homme | personne | petit ami | pote avion | avion en vol | jet | moyen de transport | véhicule | vol | voyage ',
-        hasSkinTone: true),
-    Emoji('👩‍✈️',
-        'blonde | coupe de cheveux | femme | personne avion | avion en vol | jet | moyen de transport | véhicule | vol | voyage ',
-        hasSkinTone: true),
-    Emoji('👨‍🚀',
-        'astronaute | casque | cosmonaute | espace | fusée | homme | métier | spationaute',
-        hasSkinTone: true),
-    Emoji('👩‍🚀',
-        'astronaute | casque | cosmonaute | espace | femme | fusée | métier | spationaute',
-        hasSkinTone: true),
-    Emoji('👨‍🚒',
-        'camion de pompiers | casque | casque de pompier | homme | métier | pompier',
-        hasSkinTone: true),
-    Emoji('👩‍🚒', 'camion de pompiers | casque | femme | métier | pompier',
-        hasSkinTone: true),
-    Emoji('👮‍♂️',
-        'autorité | flic | homme | loi | métier | officier | officier de police | personne | police | policier | tenue | uniforme homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('👮‍♀️',
-        'autorité | flic | homme | loi | métier | officier | officier de police | personne | police | policier | tenue | uniforme femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🕵️‍♂️',
-        'détective | enquêteur | espion | homme homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🕵️‍♀️',
-        'détective | enquêteur | espion | homme femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('💂‍♂️',
-        'Buckingham Palace | casque | garde | garde homme | Londres homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('💂‍♀️',
-        'Buckingham Palace | casque | garde | garde homme | Londres femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('👷‍♂️',
-        'bâtiment | BTP | casque | chantier | construction | homme | métier | ouvrier | personne | personnel du bâtiment | réparer homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('👷‍♀️',
-        'bâtiment | BTP | casque | chantier | construction | homme | métier | ouvrier | personne | personnel du bâtiment | réparer femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🤴', 'couronne | prince | royal | royauté', hasSkinTone: true),
-    Emoji('👸',
-        'conte de fées | couronne | fantastique | personne | princesse | reine',
-        hasSkinTone: true),
-    Emoji('👳‍♂️',
-        'homme avec turban | oriental | personne avec turban | personne en turban | turban | visage homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('👳‍♀️',
-        'homme avec turban | oriental | personne avec turban | personne en turban | turban | visage femme | symbole de la femme ',
-        hasSkinTone: true),
     Emoji(
-        '👲', 'casquette mao | chapeau | homme | homme avec casquette chinoise',
-        hasSkinTone: true),
-    Emoji('🧕',
-        'bandana | femme avec foulard | femme avec un voile | foulard | hijab | mantilla | tichel | voile',
-        hasSkinTone: true),
-    Emoji('🤵',
-        'élégant | homme | marié | personne en smoking | personne mariée | smoking',
-        hasSkinTone: true),
-    Emoji('👰',
-        'mariage | mariée | mariée avec voile | personne mariée avec voile | voile',
-        hasSkinTone: true),
+      '👨‍🔧',
+      'électricien | homme | mécanicien | mécanique | métier | ouvrier | plombier',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🔧',
+      'électricienne | femme | mécanicienne | mécanique | métier | ouvrière | plombier',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🏭',
+      'assemblage | homme | industrie | métier | montage | ouvrier | usine',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🏭',
+      'assemblage | femme | industrie | métier | montage | ouvrière | usine',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍💼',
+      'affaires | architecte | bureau | cadre | directeur | employé de bureau | homme | métier',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍💼',
+      'affaires | architecte | bureau | cadre | directrice | employée de bureau | femme | métier',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🔬',
+      'biologiste | chimiste | homme | ingénieur | mathématicien | métier | physicien | scientifique',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🔬',
+      'biologiste | chimiste | femme | ingénieure | mathématicienne | métier | physicienne | scientifique',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍💻',
+      'codeur | développeur | homme | informaticien | inventeur | logiciels | métier | technologie',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍💻',
+      'codeuse | développeuse | femme | informaticienne | inventrice | logiciels | métier | technologie',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🎤',
+      'acteur | artiste | chanteur | homme | métier | rock | rockeur | star',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🎤',
+      'actrice | artiste | chanteuse | femme | métier | rock | rockeuse | star',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🎨',
+      'artiste | homme | métier | palette | peintre',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🎨',
+      'artiste | femme | métier | palette | peintre',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍✈️',
+      'ami | garçon | homme | personne | petit ami | pote avion | avion en vol | jet | moyen de transport | véhicule | vol | voyage ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍✈️',
+      'blonde | coupe de cheveux | femme | personne avion | avion en vol | jet | moyen de transport | véhicule | vol | voyage ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🚀',
+      'astronaute | casque | cosmonaute | espace | fusée | homme | métier | spationaute',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🚀',
+      'astronaute | casque | cosmonaute | espace | femme | fusée | métier | spationaute',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🚒',
+      'camion de pompiers | casque | casque de pompier | homme | métier | pompier',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🚒',
+      'camion de pompiers | casque | femme | métier | pompier',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👮‍♂️',
+      'autorité | flic | homme | loi | métier | officier | officier de police | personne | police | policier | tenue | uniforme homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👮‍♀️',
+      'autorité | flic | homme | loi | métier | officier | officier de police | personne | police | policier | tenue | uniforme femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🕵️‍♂️',
+      'détective | enquêteur | espion | homme homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🕵️‍♀️',
+      'détective | enquêteur | espion | homme femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '💂‍♂️',
+      'Buckingham Palace | casque | garde | garde homme | Londres homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '💂‍♀️',
+      'Buckingham Palace | casque | garde | garde homme | Londres femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👷‍♂️',
+      'bâtiment | BTP | casque | chantier | construction | homme | métier | ouvrier | personne | personnel du bâtiment | réparer homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👷‍♀️',
+      'bâtiment | BTP | casque | chantier | construction | homme | métier | ouvrier | personne | personnel du bâtiment | réparer femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji('🤴', 'couronne | prince | royal | royauté', hasSkinTone: true),
+    Emoji(
+      '👸',
+      'conte de fées | couronne | fantastique | personne | princesse | reine',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👳‍♂️',
+      'homme avec turban | oriental | personne avec turban | personne en turban | turban | visage homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👳‍♀️',
+      'homme avec turban | oriental | personne avec turban | personne en turban | turban | visage femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👲',
+      'casquette mao | chapeau | homme | homme avec casquette chinoise',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧕',
+      'bandana | femme avec foulard | femme avec un voile | foulard | hijab | mantilla | tichel | voile',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤵',
+      'élégant | homme | marié | personne en smoking | personne mariée | smoking',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👰',
+      'mariage | mariée | mariée avec voile | personne mariée avec voile | voile',
+      hasSkinTone: true,
+    ),
     Emoji('🤰', 'enceinte | femme', hasSkinTone: true),
-    Emoji('🤱',
-        'allaitement | bébé | maman | nourrice | nourrir le bébé | sein | soins',
-        hasSkinTone: true),
-    Emoji('👼',
-        'ailes | ange | auréole | bébé | église | émoticône | fantastique | visage',
-        hasSkinTone: true),
-    Emoji('🎅',
-        'bonnet | fêtes | magie | noël | Noël | père | Santa Claus | tradition',
-        hasSkinTone: true),
+    Emoji(
+      '🤱',
+      'allaitement | bébé | maman | nourrice | nourrir le bébé | sein | soins',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👼',
+      'ailes | ange | auréole | bébé | église | émoticône | fantastique | visage',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🎅',
+      'bonnet | fêtes | magie | noël | Noël | père | Santa Claus | tradition',
+      hasSkinTone: true,
+    ),
     Emoji('🤶', 'bonnet | fêtes | mère | Noël | Santa', hasSkinTone: true),
-    Emoji('🦸‍♂️',
-        'bien | cape | force | heroïne | héroïne | héros | personnage | sauver le monde | super pouvoir | super-héros | super-pouvoir | superhéros | superman | vengeur | voler homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🦸‍♀️',
-        'bien | cape | force | heroïne | héroïne | héros | personnage | sauver le monde | super pouvoir | super-héros | super-pouvoir | superhéros | superman | vengeur | voler femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🦹‍♂️',
-        'cape | criminel | déguisement | diabolique | mal | mauvais | méchant | personnage | super pouvoir | super vilain | super-pouvoir | super-vilain homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🦹‍♀️',
-        'cape | criminel | déguisement | diabolique | mal | mauvais | méchant | personnage | super pouvoir | super vilain | super-pouvoir | super-vilain femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🧙‍♂️',
-        'chapeau | enchantement | ensorceleur | envoûtement | jeu de rôle | mage | magicien | personnage | sorcier | sorcière | sortilège homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🧙‍♀️',
-        'chapeau | enchantement | ensorceleur | envoûtement | jeu de rôle | mage | magicien | personnage | sorcier | sorcière | sortilège femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🧚‍♂️',
-        'ailes | déguisement | fée | Fée clochette | féerie | magie | Obéron | personnage féérique | Puck | Titania | voler homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🧚‍♀️',
-        'ailes | déguisement | fée | Fée clochette | féerie | magie | Obéron | personnage féérique | Puck | Titania | voler femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🧛‍♂️',
-        'canines | cape | conte | déguisement | dents | dracula | Dracula | halloween | mort-vivant | personnage | sang | vampire homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🧛‍♀️',
-        'canines | cape | conte | déguisement | dents | dracula | Dracula | halloween | mort-vivant | personnage | sang | vampire femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🧜‍♂️',
-        'ariel | créature aquatique | folklore | mer | océan | personnage | petite sirène | queue de poisson | sirène | trident | triton homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🧜‍♀️',
-        'ariel | créature aquatique | folklore | mer | océan | personnage | petite sirène | queue de poisson | sirène | trident | triton femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🧝‍♂️',
-        'conte | elf | elfe | le seigneur des anneaux | legolas | magique | oreilles | personnage homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🧝‍♀️',
-        'conte | elf | elfe | le seigneur des anneaux | legolas | magique | oreilles | personnage femme | symbole de la femme ',
-        hasSkinTone: true),
+    Emoji(
+      '🦸‍♂️',
+      'bien | cape | force | heroïne | héroïne | héros | personnage | sauver le monde | super pouvoir | super-héros | super-pouvoir | superhéros | superman | vengeur | voler homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🦸‍♀️',
+      'bien | cape | force | heroïne | héroïne | héros | personnage | sauver le monde | super pouvoir | super-héros | super-pouvoir | superhéros | superman | vengeur | voler femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🦹‍♂️',
+      'cape | criminel | déguisement | diabolique | mal | mauvais | méchant | personnage | super pouvoir | super vilain | super-pouvoir | super-vilain homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🦹‍♀️',
+      'cape | criminel | déguisement | diabolique | mal | mauvais | méchant | personnage | super pouvoir | super vilain | super-pouvoir | super-vilain femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧙‍♂️',
+      'chapeau | enchantement | ensorceleur | envoûtement | jeu de rôle | mage | magicien | personnage | sorcier | sorcière | sortilège homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧙‍♀️',
+      'chapeau | enchantement | ensorceleur | envoûtement | jeu de rôle | mage | magicien | personnage | sorcier | sorcière | sortilège femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧚‍♂️',
+      'ailes | déguisement | fée | Fée clochette | féerie | magie | Obéron | personnage féérique | Puck | Titania | voler homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧚‍♀️',
+      'ailes | déguisement | fée | Fée clochette | féerie | magie | Obéron | personnage féérique | Puck | Titania | voler femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧛‍♂️',
+      'canines | cape | conte | déguisement | dents | dracula | Dracula | halloween | mort-vivant | personnage | sang | vampire homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧛‍♀️',
+      'canines | cape | conte | déguisement | dents | dracula | Dracula | halloween | mort-vivant | personnage | sang | vampire femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧜‍♂️',
+      'ariel | créature aquatique | folklore | mer | océan | personnage | petite sirène | queue de poisson | sirène | trident | triton homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧜‍♀️',
+      'ariel | créature aquatique | folklore | mer | océan | personnage | petite sirène | queue de poisson | sirène | trident | triton femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧝‍♂️',
+      'conte | elf | elfe | le seigneur des anneaux | legolas | magique | oreilles | personnage homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧝‍♀️',
+      'conte | elf | elfe | le seigneur des anneaux | legolas | magique | oreilles | personnage femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
     Emoji(
       '🧞‍♂️',
       'aladin | djinn | génie | homme génie | lampe magique | magie | personnage | souhait | voeu | vœu homme | symbole de l’homme ',
@@ -939,38 +1204,61 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🧟‍♀️',
       'effrayant | flippant | halloween | horreur | mort vivant | mort-vivant | personnage | peur | zombie femme | symbole de la femme ',
     ),
-    Emoji('💆‍♂️',
-        'détente | femme qui se fait masser | fermer les yeux | massage | personne qui se fait masser | relaxation | repos | salon | tête | thérapie | visage | zen homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('💆‍♀️',
-        'détente | femme qui se fait masser | fermer les yeux | massage | personne qui se fait masser | relaxation | repos | salon | tête | thérapie | visage | zen femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('💇‍♂️',
-        'barbier | beauté | cheveux | ciseaux | coiffure | coupe de cheveux | couper | femme qui se fait couper les cheveux | personne | personne qui se fait couper les cheveux | salon | style homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('💇‍♀️',
-        'barbier | beauté | cheveux | ciseaux | coiffure | coupe de cheveux | couper | femme qui se fait couper les cheveux | personne | personne qui se fait couper les cheveux | salon | style femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🚶‍♂️',
-        'balade | en route | flâner | homme | marche | marcher | nonchalant | personne | personne qui marche | piéton | promenade | se balader homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🚶‍♀️',
-        'balade | en route | flâner | homme | marche | marcher | nonchalant | personne | personne qui marche | piéton | promenade | se balader femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🏃‍♂️',
-        'arriver | coureur | courir | course à pied | homme qui court | jogging | marathon | marathonien | personne qui court | pressé | rapide | sportif | vite homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🏃‍♀️',
-        'arriver | coureur | courir | course à pied | homme qui court | jogging | marathon | marathonien | personne qui court | pressé | rapide | sportif | vite femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🕺',
-        'danse | danseur | femme | fête | flamenco | homme | homme qui danse | rythme | salsa',
-        hasSkinTone: true),
-    Emoji('💃',
-        'danse | danseuse | femme | femme qui danse | fête | flamenco | rythme | salsa | sortir danser | tango',
-        hasSkinTone: true),
-    Emoji('🕴️', 'affaires | costume | homme | homme d’affaires en lévitation ',
-        hasSkinTone: true),
+    Emoji(
+      '💆‍♂️',
+      'détente | femme qui se fait masser | fermer les yeux | massage | personne qui se fait masser | relaxation | repos | salon | tête | thérapie | visage | zen homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '💆‍♀️',
+      'détente | femme qui se fait masser | fermer les yeux | massage | personne qui se fait masser | relaxation | repos | salon | tête | thérapie | visage | zen femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '💇‍♂️',
+      'barbier | beauté | cheveux | ciseaux | coiffure | coupe de cheveux | couper | femme qui se fait couper les cheveux | personne | personne qui se fait couper les cheveux | salon | style homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '💇‍♀️',
+      'barbier | beauté | cheveux | ciseaux | coiffure | coupe de cheveux | couper | femme qui se fait couper les cheveux | personne | personne qui se fait couper les cheveux | salon | style femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🚶‍♂️',
+      'balade | en route | flâner | homme | marche | marcher | nonchalant | personne | personne qui marche | piéton | promenade | se balader homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🚶‍♀️',
+      'balade | en route | flâner | homme | marche | marcher | nonchalant | personne | personne qui marche | piéton | promenade | se balader femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🏃‍♂️',
+      'arriver | coureur | courir | course à pied | homme qui court | jogging | marathon | marathonien | personne qui court | pressé | rapide | sportif | vite homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🏃‍♀️',
+      'arriver | coureur | courir | course à pied | homme qui court | jogging | marathon | marathonien | personne qui court | pressé | rapide | sportif | vite femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🕺',
+      'danse | danseur | femme | fête | flamenco | homme | homme qui danse | rythme | salsa',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '💃',
+      'danse | danseuse | femme | femme qui danse | fête | flamenco | rythme | salsa | sortir danser | tango',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🕴️',
+      'affaires | costume | homme | homme d’affaires en lévitation ',
+      hasSkinTone: true,
+    ),
     Emoji(
       '👯‍♂️',
       'amies | bunny | danseuse | déguisement | double | femme | femmes | fête | fille | filles | jumelles | oreilles de lapin | personnes avec des oreilles de lapin | synchro homme | symbole de l’homme ',
@@ -979,24 +1267,36 @@ const List<CategoryEmoji> emojiSetFrance = [
       '👯‍♀️',
       'amies | bunny | danseuse | déguisement | double | femme | femmes | fête | fille | filles | jumelles | oreilles de lapin | personnes avec des oreilles de lapin | synchro femme | symbole de la femme ',
     ),
-    Emoji('🧖‍♂️',
-        'bien-être | chaud | détente | hammam | personne au hammam | personne dans un sauna | relaxation | sauna | spa | vapeur homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🧖‍♀️',
-        'bien-être | chaud | détente | hammam | personne au hammam | personne dans un sauna | relaxation | sauna | spa | vapeur femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🧘',
-        'détendu | femme | lotus | méditation | personne assise en position du lotus | personne dans la posture du lotus | position du lotus | relax | relaxation | tailleur | yoga | zen',
-        hasSkinTone: true),
-    Emoji('👭',
-        'amies | amitié | amoureuses | couple | deux femmes se donnant la main | deux femmes se tenant la main | femmes | filles | gay | homosexuelles | jumelles | lesbiennes | LGBT | LGBTQ | LGBTQIA | main dans la main | meilleures amies | petite amie | rendez-vous | sœurs',
-        hasSkinTone: true),
-    Emoji('👫',
-        'amis | amoureux | couple | femme | femme et homme se tenant la main | homme | homme et femme se donnant la main | main dans la main | petit ami | petite amie | rendez-vous',
-        hasSkinTone: true),
-    Emoji('👬',
-        'amis | amitié | amoureux | couple | deux hommes se donnant la main | deux hommes se tenant la main | fils | frères | gay | Gémeaux | hommes | homosexuels | jumeaux | LGBT | main dans la main | meilleurs amis | petit ami | rendez-vous | zodiaque',
-        hasSkinTone: true),
+    Emoji(
+      '🧖‍♂️',
+      'bien-être | chaud | détente | hammam | personne au hammam | personne dans un sauna | relaxation | sauna | spa | vapeur homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧖‍♀️',
+      'bien-être | chaud | détente | hammam | personne au hammam | personne dans un sauna | relaxation | sauna | spa | vapeur femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧘',
+      'détendu | femme | lotus | méditation | personne assise en position du lotus | personne dans la posture du lotus | position du lotus | relax | relaxation | tailleur | yoga | zen',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👭',
+      'amies | amitié | amoureuses | couple | deux femmes se donnant la main | deux femmes se tenant la main | femmes | filles | gay | homosexuelles | jumelles | lesbiennes | LGBT | LGBTQ | LGBTQIA | main dans la main | meilleures amies | petite amie | rendez-vous | sœurs',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👫',
+      'amis | amoureux | couple | femme | femme et homme se tenant la main | homme | homme et femme se donnant la main | main dans la main | petit ami | petite amie | rendez-vous',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👬',
+      'amis | amitié | amoureux | couple | deux hommes se donnant la main | deux hommes se tenant la main | fils | frères | gay | Gémeaux | hommes | homosexuels | jumeaux | LGBT | main dans la main | meilleurs amis | petit ami | rendez-vous | zodiaque',
+      hasSkinTone: true,
+    ),
     Emoji(
       '💏',
       'amour | anniversaire | baiser | bisou | couple | femme | homme',
@@ -1125,14 +1425,8 @@ const List<CategoryEmoji> emojiSetFrance = [
       '👩‍👧‍👧',
       'blonde | coupe de cheveux | femme | personne couettes | émoticône | enfant | fille | grands yeux | jeune | nattes | personne | petite fille | tresses | vierge | visage | zodiaque couettes | émoticône | enfant | fille | grands yeux | jeune | nattes | personne | petite fille | tresses | vierge | visage | zodiaque ',
     ),
-    Emoji(
-      '🗣️',
-      'parler | silhouette | tête qui parle ',
-    ),
-    Emoji(
-      '👤',
-      'buste | mystère | ombre | silhouette de buste',
-    ),
+    Emoji('🗣️', 'parler | silhouette | tête qui parle '),
+    Emoji('👤', 'buste | mystère | ombre | silhouette de buste'),
     Emoji(
       '👥',
       'amis | bff | bustes | gens | meilleur ami | meilleure amie | meilleures amies | meilleurs amis | personnes | silhouettes | silhouettes de bustes | tout le monde',
@@ -1141,38 +1435,20 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🫂',
       'accolade | amitié | au revoir | bonjour | câlin | embrassades | étreinte | gratitude | merci | personne',
     ),
-    Emoji(
-      '👣',
-      'empreintes | pied | pieds | pieds nus | traces de pas',
-    ),
-    Emoji(
-      '🧳',
-      'bagage | valise | voyage',
-    ),
-    Emoji(
-      '🌂',
-      'météo | parapluie | parapluie fermé | pluie',
-    ),
-    Emoji(
-      '☂️',
-      'parapluie | parapluie ouvert | pluie ',
-    ),
+    Emoji('👣', 'empreintes | pied | pieds | pieds nus | traces de pas'),
+    Emoji('🧳', 'bagage | valise | voyage'),
+    Emoji('🌂', 'météo | parapluie | parapluie fermé | pluie'),
+    Emoji('☂️', 'parapluie | parapluie ouvert | pluie '),
     Emoji(
       '🧵',
       'aiguille | bobine | bobine de fil | coudre | couture | ficelle | fil',
     ),
-    Emoji(
-      '🧶',
-      'boule | crochet | fil | laine | pelote | tricot',
-    ),
+    Emoji('🧶', 'boule | crochet | fil | laine | pelote | tricot'),
     Emoji(
       '👓',
       'accessoire | lunettes | lunettes de vue | œil | vêtements | yeux',
     ),
-    Emoji(
-      '🕶️',
-      'lunettes | lunettes de soleil | lunettes noires | soleil ',
-    ),
+    Emoji('🕶️', 'lunettes | lunettes de soleil | lunettes noires | soleil '),
     Emoji(
       '🥽',
       'lunettes | lunettes de chimiste | lunettes de labo | lunettes de piscine | lunettes de protection | lunettes de soudage | lunettes de soudure | masque | natation | protection des yeux | soudage',
@@ -1181,10 +1457,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🥼',
       'blouse | blouse blanche | docteur | expérience | expérimentation | labo | laboratoire | manteau blanc | médecin | scientifique | vêtements',
     ),
-    Emoji(
-      '👔',
-      'chemise | cravate | travail | vêtements',
-    ),
+    Emoji('👔', 'chemise | cravate | travail | vêtements'),
     Emoji(
       '👕',
       'bleu | chemise | courses | décontracté | polo | shopping | T-shirt | tee-shirt | vêtements | week-end',
@@ -1193,30 +1466,12 @@ const List<CategoryEmoji> emojiSetFrance = [
       '👖',
       'bleu | courses | denim | jean | pantalon | shopping | vêtements | week-end',
     ),
-    Emoji(
-      '🧣',
-      'cou | écharpe | foulard | froid | glagla | vêtements',
-    ),
-    Emoji(
-      '🧤',
-      'gant | gants | main | vêtements',
-    ),
-    Emoji(
-      '🧥',
-      'froid | glagla | manteau | veste | vêtements',
-    ),
-    Emoji(
-      '🧦',
-      'chaussettes | pieds | vêtements',
-    ),
-    Emoji(
-      '👗',
-      'courses | élégante | jolie | robe | shopping | vêtements',
-    ),
-    Emoji(
-      '👘',
-      'kimono | vêtements',
-    ),
+    Emoji('🧣', 'cou | écharpe | foulard | froid | glagla | vêtements'),
+    Emoji('🧤', 'gant | gants | main | vêtements'),
+    Emoji('🧥', 'froid | glagla | manteau | veste | vêtements'),
+    Emoji('🧦', 'chaussettes | pieds | vêtements'),
+    Emoji('👗', 'courses | élégante | jolie | robe | shopping | vêtements'),
+    Emoji('👘', 'kimono | vêtements'),
     Emoji(
       '👙',
       'bikini | maillot de bain | nager | piscine | plage | vêtements',
@@ -1237,10 +1492,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '👝',
       'accessoire | pochette | sac | sac à main | trousse | vêtements',
     ),
-    Emoji(
-      '🎒',
-      'cartable | école | sac | sac à dos',
-    ),
+    Emoji('🎒', 'cartable | école | sac | sac à dos'),
     Emoji(
       '👞',
       'accessoire | chaussure | chaussure d’homme | coup de pied | courses | homme | marron | pied | shopping | vêtements',
@@ -1251,7 +1503,7 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '🥾',
-      'camping | chaussure | chaussure de marche | chaussure de randonnée | chaussures de chantier | chaussures de montagne | chaussures de sécurité | chaussures marron | marche | rando | randonnée | timberland | vêtements',
+      'camping | chaussure de marche | chaussure de randonnée | chaussures de chantier | chaussures de montagne | chaussures de sécurité | chaussures marron | marche | rando | randonnée | timberland | vêtements',
     ),
     Emoji(
       '🥿',
@@ -1273,10 +1525,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '👑',
       'accessoire | couronne | famille royale | monarchie | monarque | reine | roi | royauté | succès | vêtements',
     ),
-    Emoji(
-      '👒',
-      'chapeau | chapeau de femme | femme | vêtements',
-    ),
+    Emoji('👒', 'chapeau | chapeau de femme | femme | vêtements'),
     Emoji(
       '🎩',
       'accessoire | chapeau | élégant | haut de forme | haut-de-forme | magie | vêtements',
@@ -1293,82 +1542,325 @@ const List<CategoryEmoji> emojiSetFrance = [
       '⛑️',
       'assistance | casque | casque croix blanche | casque de sauveteur | casque de secouriste | croix | secours ',
     ),
-    Emoji(
-      '💄',
-      'cosmétiques | maquillage | rendez-vous | rouge à lèvres',
-    ),
+    Emoji('💄', 'cosmétiques | maquillage | rendez-vous | rouge à lèvres'),
     Emoji(
       '💍',
       'alliance | amour | bague | brillant | diamant | étincelant | fiançailles | mariage | solitaire',
     ),
+    Emoji('💼', 'accessoire | bureau | cartable | porte-documents'),
     Emoji(
-      '💼',
-      'accessoire | bureau | cartable | porte-documents',
+      '🥲',
+      'ému | fier | heureux | larme | reconnaissant | smiley | soulagé | souriant | touché | visage souriant avec une larme',
+    ),
+    Emoji(
+      '😶‍🌫️',
+      'émoticône | muet | ne rien dire | neutre | sans commentaires | sans expression | sans voix | se taire | secret | silence | sourdine | visage sans bouche brouillard | brume | fog | météo | nuage ',
+    ),
+    Emoji(
+      '😮‍💨',
+      'chuchoter | découragé | déçu | expiration | exténué | fatigué | siffler | souffler | soulagement | soupir | sursaut | visage expirant',
+    ),
+    Emoji(
+      '🫨',
+      'choc | étourdi | fou | omg | ouah | panique | secoué | surprenant | tremblement | tremblement de terre | vibration | visage secoué',
+    ),
+    Emoji(
+      '🙂‍↔️',
+      'content | émoticône | heureux | léger sourire | sourire | visage avec un léger sourire | visage souriant flèche | flèche gauche droite ',
+    ),
+    Emoji(
+      '🙂‍↕️',
+      'content | émoticône | heureux | léger sourire | sourire | visage avec un léger sourire | visage souriant flèche | flèche dans les deux sens | flèche haut bas ',
+    ),
+    Emoji(
+      '🫩',
+      'ensommeilé | épuisé | fatigué | sommeil | visage avec des valises sous les yeux',
+    ),
+    Emoji(
+      '🥸',
+      'déguisement | espion | faux nez | grimer | incognito | lunettes | moustache | postiche | smiley | sourcils ébouriffés | visage déguisé',
+    ),
+    Emoji(
+      '🫪',
+      'anxiété | bouffi | choc | gonflé | panique | surprise | vulnérabilité',
+    ),
+    Emoji(
+      '🥱',
+      'bâille | bâiller | dormir | émoticône | ennui | fatigant | fatigue | sieste | visage bâillant',
+    ),
+    Emoji(
+      '🫷',
+      'arrêter | attendre | bloquer | gauche | halte | high five | main | main qui pousse vers la gauche | pousser | refuser | stop | tape m’en cinq | top là',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🫸',
+      'arrêter | attendre | bloquer | droite | halte | high five | main | main qui pousse vers la droite | pousser | refuser | stop | tape m’en cinq | top là',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🦾',
+      'accessibilité | bras | bras mécanique | bras robot | handicap | prothèse | prothèse de bras',
+    ),
+    Emoji(
+      '🦿',
+      'accessibilité | handicap | jambe artificielle | jambe mécanique | jambe robot | prothèse | prothèse de jambe',
+    ),
+    Emoji(
+      '🦻',
+      'accessibilité | handicap | malentendant | oreille appareillée | prothèse auditive | sonotone | sourd | surdité',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🫀',
+      'anatomie | battement de coeur | battements | cardiologie | cœur | organe | pouls | pulsation',
+    ),
+    Emoji(
+      '🫁',
+      'anatomie | expiration | inspiration | organe | poumons | respiration | respirer | souffle',
+    ),
+    Emoji(
+      '🧔‍♀️',
+      'barbe | barbu | personne avec une barbe | personne barbue femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧏‍♂️',
+      'accessibilité | entendre | malentendant | oreille | personne sourde | sourd | surdité homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧏‍♀️',
+      'accessibilité | entendre | malentendant | oreille | personne sourde | sourd | surdité femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🥷',
+      'assassin | combat | furtif | guerrier | masqué | ninja | personne | sabre | secret | soldat',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🫅',
+      'monarque | noble | personne avec une couronne | royal | royauté',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤵‍♀️',
+      'élégant | homme | marié | personne en smoking | personne mariée | smoking femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👰‍♂️',
+      'mariage | mariée | mariée avec voile | personne mariée avec voile | voile homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🫃',
+      'enceinte | grossesse | homme enceint | homme enceinte | personne enceinte | trop mangé | ventre',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🍼',
+      'allaitement | bébé | biberon | femme | femme allaitant un bébé | maman | mère | nounou | nouveau-né | personne',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🍼',
+      'allaitement | bébé | biberon | homme | homme allaitant un bébé | nouveau-né | papa | père | personne',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🫈',
+      'bigfoot | cryptide | forêt | géant | homme sauvage | poilu | sasquatch | yéti',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🚶‍♀️‍➡️',
+      'balade | en route | flâner | homme | marche | marcher | nonchalant | personne | personne qui marche | piéton | promenade | se balader femme | symbole de la femme direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🚶‍♂️‍➡️',
+      'balade | en route | flâner | homme | marche | marcher | nonchalant | personne | personne qui marche | piéton | promenade | se balader homme | symbole de l’homme direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧍‍♂️',
+      'debout | personne debout homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧍‍♀️',
+      'debout | personne debout femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧎‍♂️',
+      'à genoux | personne à genoux | prière | religion homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧎‍♀️',
+      'à genoux | personne à genoux | prière | religion femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧎‍♀️‍➡️',
+      'à genoux | personne à genoux | prière | religion femme | symbole de la femme direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧎‍♂️‍➡️',
+      'à genoux | personne à genoux | prière | religion homme | symbole de l’homme direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🦯',
+      'accessibilité | aveugle | déficient visuel | handicap | handicap visuel | homme | homme avec canne blanche | malvoyant',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🦯‍➡️',
+      'ami | garçon | homme | personne | petit ami | pote accessibilité | aveugle | canne blanche | déficient visuel | malvoyant direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🦯',
+      'accessibilité | aveugle | déficiente visuelle | femme | femme avec canne blanche | handicap | malvoyante',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🦯‍➡️',
+      'blonde | coupe de cheveux | femme | personne accessibilité | aveugle | canne blanche | déficient visuel | malvoyant direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🦼',
+      'accessibilité | fauteuil roulant | handicap | homme | homme en fauteuil motorisé',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🦼‍➡️',
+      'ami | garçon | homme | personne | petit ami | pote accessibilité | fauteuil motorisé | fauteuil roulant | fauteuil roulant motorisé | handicap direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🦼',
+      'accessibilité | fauteuil roulant | femme | femme en fauteuil motorisé | handicap',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🦼‍➡️',
+      'blonde | coupe de cheveux | femme | personne accessibilité | fauteuil motorisé | fauteuil roulant | fauteuil roulant motorisé | handicap direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🦽',
+      'accessibilité | fauteuil roulant | handicap | homme | homme en fauteuil roulant manuel',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👨‍🦽‍➡️',
+      'ami | garçon | homme | personne | petit ami | pote accessibilité | fauteuil roulant | fauteuil roulant manuel | handicap direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🦽',
+      'accessibilité | fauteuil roulant | femme | femme en fauteuil roulant manuel | handicap',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '👩‍🦽‍➡️',
+      'blonde | coupe de cheveux | femme | personne accessibilité | fauteuil roulant | fauteuil roulant manuel | handicap direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🏃‍♀️‍➡️',
+      'arriver | coureur | courir | course à pied | homme qui court | jogging | marathon | marathonien | personne qui court | pressé | rapide | sportif | vite femme | symbole de la femme direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🏃‍♂️‍➡️',
+      'arriver | coureur | courir | course à pied | homme qui court | jogging | marathon | marathonien | personne qui court | pressé | rapide | sportif | vite homme | symbole de l’homme direction | droite | est | flèche | sens ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧑‍🩰',
+      'ballerine | ballet | danse classique | danseuse',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🫆',
+      'dermatoglyphe | données biométriques | empreinte digitale | identité | sécurité',
+    ),
+    Emoji(
+      '🦺',
+      'chantier | fluo | gilet de sécurité | gilet jaune | gilet orange | sécurité | sûreté | visibilité',
+    ),
+    Emoji('🥻', 'inde | mode | robe | sari | traditionnel | vêtement'),
+    Emoji(
+      '🩱',
+      'maillot | maillot de bain | maillot de bain une pièce | maillot une pièce',
+    ),
+    Emoji(
+      '🩲',
+      'maillot de bain | slip | slip de bain | sous-vêtement | une pièce',
+    ),
+    Emoji(
+      '🩳',
+      'baignade | caleçon | maillot de bain | piscine | plage | short | short de bain | sous-vêtement',
+    ),
+    Emoji(
+      '🪭',
+      'agiter | chaleur | charmer | chaud | danse | danser | éventail | éventer | rafraîchir | timide',
+    ),
+    Emoji(
+      '🩴',
+      'claquettes | été | mer | plage | sandales | sandales de plage | tatanes | tong | tongs',
+    ),
+    Emoji(
+      '🩰',
+      'ballerines | ballet | chaussons de danse | chaussures | classique | danse',
+    ),
+    Emoji('🪮', 'afro | cheveux | démêler | démêloir | peigne | peigner'),
+    Emoji(
+      '🪖',
+      'armée | casque | équipement | guerre | guerrier | militaire | protection | soldat',
     ),
   ]),
 
-// ======================================================= Category.ANIMALS
+  // ======================================================= Category.ANIMALS
   CategoryEmoji(Category.ANIMALS, [
     Emoji(
       '🐶',
       'animal | animal domestique | chien | chiot | tête de chien | visage',
     ),
-    Emoji(
-      '🐱',
-      'animal | chat | chaton | miaou | minou | tête de chat',
-    ),
-    Emoji(
-      '🐭',
-      'animal | souris | tête de souris | visage',
-    ),
+    Emoji('🐱', 'animal | chat | chaton | miaou | minou | tête de chat'),
+    Emoji('🐭', 'animal | souris | tête de souris | visage'),
     Emoji(
       '🐹',
       'animal | animal domestique | hamster | tête | tête de hamster | visage',
     ),
-    Emoji(
-      '🐰',
-      'animal | animal domestique | dents | lapin | tête de lapin',
-    ),
-    Emoji(
-      '🦊',
-      'animal | nature | renard | tête | visage',
-    ),
+    Emoji('🐰', 'animal | animal domestique | dents | lapin | tête de lapin'),
+    Emoji('🦊', 'animal | nature | renard | tête | visage'),
     Emoji(
       '🐻',
       'animal | miel | nounours | ours | ours brun | teddy | tête | visage',
     ),
-    Emoji(
-      '🐼',
-      'animal | panda | tête | tête de panda | visage',
-    ),
-    Emoji(
-      '🐨',
-      'animal | Australie | koala',
-    ),
-    Emoji(
-      '🐯',
-      'animal | félin | prédateur | tête de tigre | tigre | visage',
-    ),
+    Emoji('🐼', 'animal | panda | tête | tête de panda | visage'),
+    Emoji('🐨', 'animal | Australie | koala'),
+    Emoji('🐯', 'animal | félin | prédateur | tête de tigre | tigre | visage'),
     Emoji(
       '🦁',
       'animal | astrologie | crinière | fort | horoscope | lion | roi | rugissement | safari | savane | tête de lion | visage | zodiaque',
     ),
-    Emoji(
-      '🐮',
-      'animal | lait | meuh | tête de vache | vache | visage',
-    ),
-    Emoji(
-      '🐷',
-      'animal | cochon | ferme | porc | tête de cochon | visage',
-    ),
+    Emoji('🐮', 'animal | lait | meuh | tête de vache | vache | visage'),
+    Emoji('🐷', 'animal | cochon | ferme | porc | tête de cochon | visage'),
     Emoji(
       '🐽',
       'animal | cochon | ferme | flair | groin | museau | porc | sentir | tête de cochon',
     ),
-    Emoji(
-      '🐸',
-      'animal | crapaud | grenouille | tête | tête de grenouille',
-    ),
+    Emoji('🐸', 'animal | crapaud | grenouille | tête | tête de grenouille'),
     Emoji(
       '🐵',
       'animal | Georges le petit curieux | singe | sourire | tête de singe | visage',
@@ -1385,10 +1877,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🙊',
       'animal | bouche cousue | chut | geste | interdit | motus | muet | non | parler | se taire | secret | silence | singe | singe ne rien dire | visage',
     ),
-    Emoji(
-      '🐒',
-      'animal | primate | singe',
-    ),
+    Emoji('🐒', 'animal | primate | singe'),
     Emoji(
       '💥',
       'bande dessinée | BD | bombe | boum | collision | détonation | étincelles | explosion',
@@ -1405,74 +1894,29 @@ const List<CategoryEmoji> emojiSetFrance = [
       '💨',
       'bande dessinée | BD | décamper | déguerpir | détaler | filer | fumée | nuage | partir en courant | pet | vent | vite',
     ),
-    Emoji(
-      '🦍',
-      'animal | gorille | primate',
-    ),
-    Emoji(
-      '🐕',
-      'aboyer | animal | animal domestique | chien',
-    ),
-    Emoji(
-      '🐩',
-      'animal | caniche | chien',
-    ),
-    Emoji(
-      '🐺',
-      'animal | loup | louve | tête | tête de loup',
-    ),
-    Emoji(
-      '🦝',
-      'animal | curieux | raton laveur | sournois',
-    ),
-    Emoji(
-      '🐈',
-      'animal | animal domestique | chat | chaton | miaou | miauler',
-    ),
-    Emoji(
-      '🐅',
-      'animal | félin | prédateur | tigre | tigresse | zoo',
-    ),
-    Emoji(
-      '🐆',
-      'animal | félin | léopard | prédateur | zoo',
-    ),
+    Emoji('🦍', 'animal | gorille | primate'),
+    Emoji('🐕', 'aboyer | animal | animal domestique | chien'),
+    Emoji('🐩', 'animal | caniche | chien'),
+    Emoji('🐺', 'animal | loup | louve | tête | tête de loup'),
+    Emoji('🦝', 'animal | curieux | raton laveur | sournois'),
+    Emoji('🐈', 'animal | animal domestique | chat | chaton | miaou | miauler'),
+    Emoji('🐅', 'animal | félin | prédateur | tigre | tigresse | zoo'),
+    Emoji('🐆', 'animal | félin | léopard | prédateur | zoo'),
     Emoji(
       '🐴',
       'animal | cheval | dressage | équitation | ferme | jument | tête de cheval',
     ),
-    Emoji(
-      '🐎',
-      'animal | cheval | course hippique | hippodrome | tiercé',
-    ),
-    Emoji(
-      '🦄',
-      'animal | licorne | licrone | tête | tête de licorne',
-    ),
-    Emoji(
-      '🦓',
-      'animal | noir et blanc | rayure | rayures | zèbre | zébrure',
-    ),
+    Emoji('🐎', 'animal | cheval | course hippique | hippodrome | tiercé'),
+    Emoji('🦄', 'animal | licorne | licrone | tête | tête de licorne'),
+    Emoji('🦓', 'animal | noir et blanc | rayure | rayures | zèbre | zébrure'),
     Emoji(
       '🐂',
       'animal | astrologie | bœuf | ferme | horoscope | taureau | zodiaque',
     ),
-    Emoji(
-      '🐃',
-      'animal | buffle | corne | zoo',
-    ),
-    Emoji(
-      '🐄',
-      'animal | ferme | lait | meuh | vache',
-    ),
-    Emoji(
-      '🐖',
-      'animal | cochon | ferme | gros | jambon | porc | truie',
-    ),
-    Emoji(
-      '🐗',
-      'animal | Game of Thrones | sanglier',
-    ),
+    Emoji('🐃', 'animal | buffle | corne | zoo'),
+    Emoji('🐄', 'animal | ferme | lait | meuh | vache'),
+    Emoji('🐖', 'animal | cochon | ferme | gros | jambon | porc | truie'),
+    Emoji('🐗', 'animal | Game of Thrones | sanglier'),
     Emoji(
       '🐏',
       'animal | astrologie | bélier | corne | ferme | horoscope | mouton | zodiaque',
@@ -1485,10 +1929,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🐐',
       'animal | astrologie | Capricorne | chèvre | ferme | fromage | horoscope | lait | zodiaque',
     ),
-    Emoji(
-      '🐪',
-      'animal | bosse | désert | dromadaire | une bosse',
-    ),
+    Emoji('🐪', 'animal | bosse | désert | dromadaire | une bosse'),
     Emoji(
       '🐫',
       'animal | bosse | chameau | chameau à deux bosses | désert | deux bosses',
@@ -1497,54 +1938,21 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🦙',
       'alpaca | alpaga | animal | guanaco | laine | lama | llama | pérou | vicuña | vigogne',
     ),
-    Emoji(
-      '🦒',
-      'animal | cou | girafe | taches',
-    ),
-    Emoji(
-      '🐘',
-      'animal | éléphant | pachyderme | trompe',
-    ),
-    Emoji(
-      '🦏',
-      'animal | corne | rhinocéros',
-    ),
-    Emoji(
-      '🦛',
-      'animal | hippo | hippopotame',
-    ),
-    Emoji(
-      '🐁',
-      'animal | souris',
-    ),
-    Emoji(
-      '🐀',
-      'animal | rat',
-    ),
-    Emoji(
-      '🐇',
-      'animal | animal domestique | lapin',
-    ),
-    Emoji(
-      '🐿️',
-      'animal | écureuil | noisettes ',
-    ),
-    Emoji(
-      '🦔',
-      'animal | épines | épineux | hérisson | piquant | porc-épic',
-    ),
-    Emoji(
-      '🦇',
-      'animal | chauve-souris | vampire',
-    ),
+    Emoji('🦒', 'animal | cou | girafe | taches'),
+    Emoji('🐘', 'animal | éléphant | pachyderme | trompe'),
+    Emoji('🦏', 'animal | corne | rhinocéros'),
+    Emoji('🦛', 'animal | hippo | hippopotame'),
+    Emoji('🐁', 'animal | souris'),
+    Emoji('🐀', 'animal | rat'),
+    Emoji('🐇', 'animal | animal domestique | lapin'),
+    Emoji('🐿️', 'animal | écureuil | noisettes '),
+    Emoji('🦔', 'animal | épines | épineux | hérisson | piquant | porc-épic'),
+    Emoji('🦇', 'animal | chauve-souris | vampire'),
     Emoji(
       '🦘',
       'austalie | joey | kangoo | kangourou | marsupial | marsupiaux | saut',
     ),
-    Emoji(
-      '🦡',
-      'animal | blaireau | ratel',
-    ),
+    Emoji('🦡', 'animal | blaireau | ratel'),
     Emoji(
       '🐾',
       'empreintes | empreintes d’animaux | empreintes de pattes | pattes',
@@ -1553,82 +1961,37 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🦃',
       'action de grâces | animal | dinde | dindon | oiseau | thanksgiving | volaille',
     ),
-    Emoji(
-      '🐔',
-      'animal | coq | ferme | oiseau | poule | poulet | volaille',
-    ),
-    Emoji(
-      '🐓',
-      'animal | coq | oiseau | volaille',
-    ),
+    Emoji('🐔', 'animal | coq | ferme | oiseau | poule | poulet | volaille'),
+    Emoji('🐓', 'animal | coq | oiseau | volaille'),
     Emoji(
       '🐣',
       'animal | bébé | éclosion | naissance | naître | nouveau-né | œuf | oiseau | poussin | poussin qui éclôt',
     ),
-    Emoji(
-      '🐤',
-      'animal | oiseau | poussin | tête de poussin',
-    ),
+    Emoji('🐤', 'animal | oiseau | poussin | tête de poussin'),
     Emoji(
       '🐥',
       'animal | bébé | nouveau-né | oiseau | poussin | poussin de face',
     ),
-    Emoji(
-      '🐦',
-      'animal | oiseau | ornithologie',
-    ),
+    Emoji('🐦', 'animal | oiseau | ornithologie'),
     Emoji(
       '🐧',
       'animal | Antarctique | banquise | manchot | oiseau | pingouin',
     ),
-    Emoji(
-      '🕊️',
-      'animal | colombe | oiseau | paix | rameau | voler ',
-    ),
-    Emoji(
-      '🦅',
-      'aigle | animal | oiseau | rapace',
-    ),
-    Emoji(
-      '🦆',
-      'animal | canard | coin-coin | oiseau',
-    ),
-    Emoji(
-      '🦢',
-      'animal | cygne | jeune cygne | oiseau | vilain petit canard',
-    ),
-    Emoji(
-      '🦉',
-      'animal | chouette | hibou | oiseau | sage',
-    ),
+    Emoji('🕊️', 'animal | colombe | oiseau | paix | rameau | voler '),
+    Emoji('🦅', 'aigle | animal | oiseau | rapace'),
+    Emoji('🦆', 'animal | canard | coin-coin | oiseau'),
+    Emoji('🦢', 'animal | cygne | jeune cygne | oiseau | vilain petit canard'),
+    Emoji('🦉', 'animal | chouette | hibou | oiseau | sage'),
     Emoji(
       '🦚',
       'animal | bel oiseau | coloré | fier | fière | oiseau | paon | paonne | prétentieux',
     ),
-    Emoji(
-      '🦜',
-      'animal | oiseau | parle | perroquet | pirate | répète',
-    ),
-    Emoji(
-      '🐊',
-      'alligator | animal | caïman | crocodile | reptile | zoo',
-    ),
-    Emoji(
-      '🐢',
-      'animal | carapace | lentement | reptile | tortue',
-    ),
-    Emoji(
-      '🦎',
-      'animal | lézard | reptile',
-    ),
-    Emoji(
-      '🐍',
-      'animal | reptile | serpent | serpent à sonnette | venin',
-    ),
-    Emoji(
-      '🐲',
-      'animal | dragon | mythe | tête de dragon | tradition',
-    ),
+    Emoji('🦜', 'animal | oiseau | parle | perroquet | pirate | répète'),
+    Emoji('🐊', 'alligator | animal | caïman | crocodile | reptile | zoo'),
+    Emoji('🐢', 'animal | carapace | lentement | reptile | tortue'),
+    Emoji('🦎', 'animal | lézard | reptile'),
+    Emoji('🐍', 'animal | reptile | serpent | serpent à sonnette | venin'),
+    Emoji('🐲', 'animal | dragon | mythe | tête de dragon | tradition'),
     Emoji(
       '🐉',
       'animal | Chine | chinois | dragon | Game of Thrones | mythe | tradition',
@@ -1641,94 +2004,43 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🦖',
       'animal | dinosaure | T-Rex | T. rex | tyrannosaure | Tyrannosaurus rex | Tyrannosaurus Rex',
     ),
-    Emoji(
-      '🧌',
-      'conte de fées | légende | monstre | mythe | troll | troller',
-    ),
+    Emoji('🧌', 'conte de fées | légende | monstre | mythe | troll | troller'),
     Emoji(
       '🐳',
       'animal | baleine | baleine avec évent | baleine soufflant par son évent | mer | océan | plage | souffle',
     ),
-    Emoji(
-      '🐋',
-      'animal | baleine | mer | océan | plage',
-    ),
-    Emoji(
-      '🐬',
-      'animal | dauphin | Flipper | mer | océan | plage',
-    ),
+    Emoji('🐋', 'animal | baleine | mer | océan | plage'),
+    Emoji('🐬', 'animal | dauphin | Flipper | mer | océan | plage'),
     Emoji(
       '🐟',
       'alimentation | animal | astrologie | horoscope | manger | nourriture | poisson | poissons | Poissons | repas | zodiaque',
     ),
-    Emoji(
-      '🐠',
-      'animal | poisson | poisson tropical',
-    ),
-    Emoji(
-      '🐡',
-      'animal | poisson | poisson-lune',
-    ),
-    Emoji(
-      '🦈',
-      'animal | Dents de la mer | poisson | requin',
-    ),
+    Emoji('🐠', 'animal | poisson | poisson tropical'),
+    Emoji('🐡', 'animal | poisson | poisson-lune'),
+    Emoji('🦈', 'animal | Dents de la mer | poisson | requin'),
     Emoji(
       '🐙',
       'animal | créature | mer | mollusque | océan | pieuvre | poulpe',
     ),
-    Emoji(
-      '🪹',
-      'branches | faire son nid | maison | nid | nid vide',
-    ),
-    Emoji(
-      '🪺',
-      'branches | faire son nid | nid | nid avec œufs | oiseau',
-    ),
+    Emoji('🪹', 'branches | faire son nid | maison | nid | nid vide'),
+    Emoji('🪺', 'branches | faire son nid | nid | nid avec œufs | oiseau'),
     Emoji(
       '🐚',
       'animal | conque | coquillage | coquille | coquille en spirale | mer | plage | spirale',
     ),
-    Emoji(
-      '🪸',
-      'corail | océan | réchauffement climatique | récif',
-    ),
-    Emoji(
-      '🐌',
-      'animal | escargot | jardin | lentement | nature',
-    ),
-    Emoji(
-      '🦋',
-      'animal | insecte | mignon | papillon | printemps',
-    ),
-    Emoji(
-      '🐛',
-      'animal | chenille | insecte | jardin',
-    ),
-    Emoji(
-      '🐜',
-      'animal | fourmi | insecte | jardin',
-    ),
+    Emoji('🪸', 'corail | océan | réchauffement climatique | récif'),
+    Emoji('🐌', 'animal | escargot | jardin | lentement | nature'),
+    Emoji('🦋', 'animal | insecte | mignon | papillon | printemps'),
+    Emoji('🐛', 'animal | chenille | insecte | jardin'),
+    Emoji('🐜', 'animal | fourmi | insecte | jardin'),
     Emoji(
       '🐝',
       'abeille | animal | bourdon | guêpe | insecte | miel | nature | printemps',
     ),
-    Emoji(
-      '🐞',
-      'animal | bête | coccinelle | insecte | jardin | nature',
-    ),
-    Emoji(
-      '🦗',
-      'animal | criquet | insecte | sauterelle',
-    ),
-    Emoji(
-      '🕷️',
-      'animal | araignée | insecte ',
-    ),
-    Emoji(
-      '🕸️',
-      'araignée | toile | toile d’araignée ',
-    ),
+    Emoji('🐞', 'animal | bête | coccinelle | insecte | jardin | nature'),
+    Emoji('🦗', 'animal | criquet | insecte | sauterelle'),
+    Emoji('🕷️', 'animal | araignée | insecte '),
+    Emoji('🕸️', 'araignée | toile | toile d’araignée '),
     Emoji(
       '🦂',
       'animal | astrologie | désert | horoscope | scorpion | zodiaque',
@@ -1745,18 +2057,9 @@ const List<CategoryEmoji> emojiSetFrance = [
       '💐',
       'amoureux | anniversaire | bouquet | fleur | fleurs | plante | rendez-vous | roses',
     ),
-    Emoji(
-      '🌸',
-      'bourgeon | fleur | fleur de cerisier | plante | printemps',
-    ),
-    Emoji(
-      '💮',
-      'fleur | fleur blanche',
-    ),
-    Emoji(
-      '🏵️',
-      'plante | rosette ',
-    ),
+    Emoji('🌸', 'bourgeon | fleur | fleur de cerisier | plante | printemps'),
+    Emoji('💮', 'fleur | fleur blanche'),
+    Emoji('🏵️', 'plante | rosette '),
     Emoji(
       '🪷',
       'beauté | bouddhisme | calme | fleur | hindouisme | lotus | pureté | sérénité',
@@ -1765,26 +2068,14 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🌹',
       'amour | beauté | fleur | plante | rose | rouge | Saint-Valentin',
     ),
-    Emoji(
-      '🥀',
-      'fanée | fleur | mort | rose',
-    ),
-    Emoji(
-      '🌺',
-      'fleur | hibiscus | plante',
-    ),
-    Emoji(
-      '🌻',
-      'champs | fleur | plante | soleil | tournesol',
-    ),
+    Emoji('🥀', 'fanée | fleur | mort | rose'),
+    Emoji('🌺', 'fleur | hibiscus | plante'),
+    Emoji('🌻', 'champs | fleur | plante | soleil | tournesol'),
     Emoji(
       '🌼',
       'bourgeon | bouton d’or | dent-de-lion | fleur | pissenlit | plante | printemps',
     ),
-    Emoji(
-      '🌷',
-      'bourgeon | fleur | plante | printemps | tulipe',
-    ),
+    Emoji('🌷', 'bourgeon | fleur | plante | printemps | tulipe'),
     Emoji(
       '🌱',
       'germe | jeune plant | jeune pousse | plante | plantule | pousser | printemps | semis',
@@ -1805,18 +2096,9 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🌵',
       'cactus | désert | épines | nature | piquant | plante | sécheresse',
     ),
-    Emoji(
-      '🌾',
-      'grain | plant de riz | plante | riz',
-    ),
-    Emoji(
-      '🌿',
-      'arbre | feuille | feuilles | plante',
-    ),
-    Emoji(
-      '☘️',
-      'Irlande | plante | trèfle ',
-    ),
+    Emoji('🌾', 'grain | plant de riz | plante | riz'),
+    Emoji('🌿', 'arbre | feuille | feuilles | plante'),
+    Emoji('☘️', 'Irlande | plante | trèfle '),
     Emoji(
       '🍀',
       '4 | chance | feuilles | Irlande | plante | porte-bonheur | quatre | trèfle | trèfle à quatre feuilles',
@@ -1825,22 +2107,13 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🍁',
       'automne | érable | feuille | feuille d’érable | feuille morte | tomber',
     ),
-    Emoji(
-      '🍂',
-      'automne | feuille | feuille morte | feuilles mortes | tomber',
-    ),
+    Emoji('🍂', 'automne | feuille | feuille morte | feuilles mortes | tomber'),
     Emoji(
       '🍃',
       'bourrasque | feuille | feuille virevoltante | souffle | tourbillon de feuilles | vent | virevolter',
     ),
-    Emoji(
-      '🍄',
-      'champignon | champignon vénéneux | Mario | plante',
-    ),
-    Emoji(
-      '🌰',
-      'châtaigne | marron | nourriture | plante',
-    ),
+    Emoji('🍄', 'champignon | champignon vénéneux | Mario | plante'),
+    Emoji('🌰', 'châtaigne | marron | nourriture | plante'),
     Emoji(
       '🦀',
       'animal | astrologie | Cancer | crabe | horoscope | mer | pinces | plage | zodiaque',
@@ -1849,10 +2122,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🦞',
       'animal | bisque | fruit de mer | fruits de mer | homard | pinces',
     ),
-    Emoji(
-      '🦐',
-      'aliment | crevette | crustacé | fruits de mer | nourriture',
-    ),
+    Emoji('🦐', 'aliment | crevette | crustacé | fruits de mer | nourriture'),
     Emoji(
       '🦑',
       'aliment | animal | calamar | encornet | mollusque | nourriture',
@@ -1873,14 +2143,8 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🌐',
       'globe avec méridiens | globe terrestre | Internet | méridiens | monde | net | toile',
     ),
-    Emoji(
-      '🌑',
-      'espace | lune | nouvelle lune | sombre',
-    ),
-    Emoji(
-      '🌒',
-      'espace | lune | lune croissante | nuit',
-    ),
+    Emoji('🌑', 'espace | lune | nouvelle lune | sombre'),
+    Emoji('🌒', 'espace | lune | lune croissante | nuit'),
     Emoji(
       '🌓',
       'espace | lune | nuit | premier quartier | premier quartier de lune | quartier',
@@ -1889,10 +2153,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🌔',
       'croissant | espace | gibbeux | lune | lune gibbeuse croissante | nuit',
     ),
-    Emoji(
-      '🌕',
-      'espace | lune | nuit | pleine lune',
-    ),
+    Emoji('🌕', 'espace | lune | nuit | pleine lune'),
     Emoji(
       '🌖',
       'décroissant | espace | gibbeux | lune | lune gibbeuse décroissante | nuit',
@@ -1931,24 +2192,15 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '🌞',
-      'chaleur | chaud | éclat | éclatant | ensoleillé | jour | lumière | météo | plage | rayon de soleil | soleil | soleil à visage | soleil avec visage',
+      'chaleur | chaud | éclatant | ensoleillé | jour | lumière | météo | plage | rayon de soleil | soleil | soleil à visage | soleil avec visage',
     ),
-    Emoji(
-      '⭐',
-      'astronomie | étoile | nuit',
-    ),
+    Emoji('⭐', 'astronomie | étoile | nuit'),
     Emoji(
       '🌟',
       'éclat | étincelant | étincelle | étoile | étoile brillante | nuit | nuit étoilée | succès',
     ),
-    Emoji(
-      '🌠',
-      'espace | étoile | étoile filante | nuit',
-    ),
-    Emoji(
-      '☁️',
-      'gris | météo | nuage ',
-    ),
+    Emoji('🌠', 'espace | étoile | étoile filante | nuit'),
+    Emoji('☁️', 'gris | météo | nuage '),
     Emoji(
       '⛅',
       'caché | météo | nuage | nuageux | soleil | soleil derrière les nuages | soleil derrière nuages',
@@ -1981,26 +2233,17 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🌩️',
       'éclair | nuage | nuage avec éclair | nuage avec un éclair | orage | orageux | temps ',
     ),
-    Emoji(
-      '🌪️',
-      'cyclone | météo | nuage | tornade | tourbillon ',
-    ),
-    Emoji(
-      '🌫️',
-      'brouillard | brume | fog | météo | nuage ',
-    ),
+    Emoji('🌪️', 'cyclone | météo | nuage | tornade | tourbillon '),
+    Emoji('🌫️', 'brouillard | brume | fog | météo | nuage '),
     Emoji(
       '🌬️',
       'météo | nuage | souffle | vent | vent avec visage | visage | visage du vent ',
     ),
     Emoji(
       '🌈',
-      'arc-en-ciel | bisexuel | bisexuelle | gay | Gay Pride | homosexuel | homosexuelle | lesbienne | LGBT | LGBTQ | LGBTQIA | météo | nature | orgueil | pluie | trans | transgenre',
+      'arc-en-ciel | bisexuelle | Gay Pride | homosexuelle | lesbienne | LGBTQIA | météo | nature | pluie | transgenre',
     ),
-    Emoji(
-      '☂️',
-      'parapluie | parapluie ouvert | pluie ',
-    ),
+    Emoji('☂️', 'parapluie | parapluie ouvert | pluie '),
     Emoji(
       '☔',
       'gouttes | météo | parapluie | parapluie avec gouttes | parapluie avec gouttes de pluie | pluie',
@@ -2009,10 +2252,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '⚡',
       'courant | danger | éclair | électricité | haute tension | nature | orage | symbole haute tension | tension | vitesse',
     ),
-    Emoji(
-      '❄️',
-      'flocon | flocon de neige | froid | météo | neige ',
-    ),
+    Emoji('❄️', 'flocon | flocon de neige | froid | météo | neige '),
     Emoji(
       '☃️',
       'bonhomme de neige | bonhomme de neige avec flocons | flocons | neige ',
@@ -2021,22 +2261,16 @@ const List<CategoryEmoji> emojiSetFrance = [
       '⛄',
       'bonhomme de neige | bonhomme de neige sans flocons | bonhomme de neige sans neige | froid | neige',
     ),
-    Emoji(
-      '☄️',
-      'comète | espace | météore ',
-    ),
+    Emoji('☄️', 'comète | espace | météore '),
     Emoji(
       '🔥',
       'allumer | brûler | chaud | feu | flamme | fournaise | incendie',
     ),
     Emoji(
       '💧',
-      'bande dessinée | BD | eau | froid | goutte | goutte d’eau | larme | météo | nature | pluie | sueur | sueurs froides | tristesse',
+      'BD | eau | froid | goutte | goutte d’eau | larme | météo | nature | pluie | sueurs froides | tristesse',
     ),
-    Emoji(
-      '🫧',
-      'bulle | bulles | propre | savon | sous l’eau',
-    ),
+    Emoji('🫧', 'bulle | bulles | propre | savon | sous l’eau'),
     Emoji(
       '🌊',
       'eau | Kanagawa | lame | large | marée | mer | nature | océan | remous | rouleau | surf | vague',
@@ -2053,166 +2287,154 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🎋',
       'arbre | arbre à vœux | fête | Japon | prières | Tanabata | vœux',
     ),
+    Emoji('🎍', 'bambou | bambou décoratif | fête | japonais | plante'),
     Emoji(
-      '🎍',
-      'bambou | bambou décoratif | fête | japonais | plante',
+      '🫯',
+      'bagarre | combat | désaccord | discussion | dispute | grabuge | lutte',
     ),
+    Emoji('🦧', 'animal | orang-outan | primate | singe'),
+    Emoji(
+      '🦮',
+      'accessibilité | animal | aveugle | chien guide | guide | malvoyant | non-voyant',
+    ),
+    Emoji(
+      '🐕‍🦺',
+      'accessibilité | aide | animal | assistance | chien d’assistance | chien-guide | handicap',
+    ),
+    Emoji(
+      '🐈‍⬛',
+      'animal | chat | chaton | félin | halloween | malchanceux | matou | miaou | noir | superstition',
+    ),
+    Emoji(
+      '🫎',
+      'animal | bois | cervidé | élan | mammifère | orignal | ramure',
+    ),
+    Emoji('🫏', 'âne | animal | bourricot | mammifère | mule | têtu'),
+    Emoji('🦌', 'animal | bois | cerf'),
+    Emoji(
+      '🦬',
+      'animal | bison | buffle | cornes | herbivore | nature | troupeau',
+    ),
+    Emoji(
+      '🦣',
+      'animal | défenses | extinction | géant | grand | laineux | mammouth',
+    ),
+    Emoji('🦫', 'animal | barrage | castor | dents | rongeur'),
+    Emoji(
+      '🐻‍❄️',
+      'animal | miel | nounours | ours | ours brun | teddy | tête | visage flocon | flocon de neige | froid | météo | neige ',
+    ),
+    Emoji('🦥', 'aï | animal | endormi | lent | paresseux'),
+    Emoji('🦦', 'animal | joueur | loutre | mignon | pêcheur'),
+    Emoji('🦨', 'animal | mouffette | odeur | puer | putois'),
+    Emoji(
+      '🦤',
+      'animal | dodo | Dronte | espèce éteinte | extinction | grand | Maurice | oiseau',
+    ),
+    Emoji('🪶', 'écrire | écrivain | léger | oiseau | plumage | plume | voler'),
+    Emoji('🦩', 'animal | flamant | oiseau | rose | tropical'),
+    Emoji(
+      '🪽',
+      'aile | angélique | aviation | céleste | mythologie | oiseau | s’élever | s’envoler | voler',
+    ),
+    Emoji(
+      '🐦‍⬛',
+      'animal | bec | corbeau | corneille | corvidé | croasser | merle | noir | oiseau',
+    ),
+    Emoji(
+      '🪿',
+      'animal | bête | cacarder | canard | jars | oie | oiseau | troupeau | volaille | volée',
+    ),
+    Emoji(
+      '🐦‍🔥',
+      'ailes | cendres | feu | gloire | immortel | mythologie | oiseau | phénix | renaissance | renaître | revivre | transformation',
+    ),
+    Emoji('🫍', 'baleine | marin | océan'),
+    Emoji('🦭', 'animal | lion de mer | océan | otarie | phoque'),
+    Emoji(
+      '🪼',
+      'aïe | animal | aquarium | brûlure | gélatineux | invertébré | marin | méduse | mer | mou | océan | piqûre | plancton | tentacules | vie marine',
+    ),
+    Emoji('🦪', 'coquillage | coquille | huître | mollusque | perle'),
+    Emoji('🪲', 'animal | insecte | scarabée'),
+    Emoji('🪳', 'animal | blatte | cafard | coquerelle | insecte | nuisible'),
+    Emoji(
+      '🪰',
+      'animal | asticot | insecte | maladie | mouche | nuisible | pourrissement | puanteur | putréfaction | tsé-tsé',
+    ),
+    Emoji(
+      '🪱',
+      'animal | annélide | insecte | lombric | parasite | ver | ver de terre',
+    ),
+    Emoji(
+      '🪻',
+      'fleur | fleurir | indigo | jacinthe | lavande | lilas | lupin | mauve | muflier | plante | printemps | violet',
+    ),
+    Emoji(
+      '🪴',
+      'décoration | ennuyeux | faire pousser | intérieur | nature | plante | plante en pot | pousser | prendre soin',
+    ),
+    Emoji('🪾', 'arbre sans feuille | aride | hiver | sécheresse'),
   ]),
 
-// ======================================================= Category.FOODS
+  // ======================================================= Category.FOODS
   CategoryEmoji(Category.FOODS, [
-    Emoji(
-      '🍇',
-      'fruit | nourriture | raisin',
-    ),
-    Emoji(
-      '🍈',
-      'fruit | melon',
-    ),
-    Emoji(
-      '🍉',
-      'fruit | pastèque',
-    ),
+    Emoji('🍇', 'fruit | nourriture | raisin'),
+    Emoji('🍈', 'fruit | melon'),
+    Emoji('🍉', 'fruit | pastèque'),
     Emoji(
       '🍊',
       'agrume | clémentine | fruit | mandarine | nourriture | orange | vitamine C',
     ),
-    Emoji(
-      '🍋',
-      'acide | agrume | citron | fruit | nourriture | zeste',
-    ),
-    Emoji(
-      '🍌',
-      'banane | fruit | nourriture | potassium',
-    ),
-    Emoji(
-      '🍍',
-      'ananas | fruit | nourriture | tropical',
-    ),
-    Emoji(
-      '🥭',
-      'fruit | mangue | nourriture | tropical | tropique',
-    ),
-    Emoji(
-      '🍎',
-      'fruit | nourriture | pomme | pomme rouge',
-    ),
-    Emoji(
-      '🍏',
-      'fruit | nourriture | pomme | pomme verte',
-    ),
-    Emoji(
-      '🍐',
-      'fruit | nourriture | poire',
-    ),
-    Emoji(
-      '🍑',
-      'fruit | nourriture | pêche',
-    ),
-    Emoji(
-      '🍒',
-      'cerise | cerises | fruit | nourriture',
-    ),
-    Emoji(
-      '🍓',
-      'fraise | fruit | nourriture',
-    ),
-    Emoji(
-      '🥝',
-      'fruit | kiwi | nourriture',
-    ),
-    Emoji(
-      '🍅',
-      'fruit | légume | nourriture | plante | tomate',
-    ),
+    Emoji('🍋', 'acide | agrume | citron | fruit | nourriture | zeste'),
+    Emoji('🍌', 'banane | fruit | nourriture | potassium'),
+    Emoji('🍍', 'ananas | fruit | nourriture | tropical'),
+    Emoji('🥭', 'fruit | mangue | nourriture | tropical | tropique'),
+    Emoji('🍎', 'fruit | nourriture | pomme | pomme rouge'),
+    Emoji('🍏', 'fruit | nourriture | pomme | pomme verte'),
+    Emoji('🍐', 'fruit | nourriture | poire'),
+    Emoji('🍑', 'fruit | nourriture | pêche'),
+    Emoji('🍒', 'cerise | cerises | fruit | nourriture'),
+    Emoji('🍓', 'fraise | fruit | nourriture'),
+    Emoji('🥝', 'fruit | kiwi | nourriture'),
+    Emoji('🍅', 'fruit | légume | nourriture | plante | tomate'),
     Emoji(
       '🥥',
       'coco | fruit | noix de coco | nourriture | palmier | piña colada',
     ),
-    Emoji(
-      '🥑',
-      'avocat | fruit | nourriture',
-    ),
-    Emoji(
-      '🍆',
-      'aubergine | légume | nourriture',
-    ),
-    Emoji(
-      '🥔',
-      'légume | nourriture | patate | pomme de terre | purée',
-    ),
-    Emoji(
-      '🥕',
-      'carotte | légume | nourriture',
-    ),
-    Emoji(
-      '🌽',
-      'épi | épi de maïs | ferme | maïs | nourriture',
-    ),
-    Emoji(
-      '🌶️',
-      'nourriture | piment | piment rouge | piquant ',
-    ),
-    Emoji(
-      '🥒',
-      'concombre | cornichon | légume | nourriture',
-    ),
+    Emoji('🥑', 'avocat | fruit | nourriture'),
+    Emoji('🍆', 'aubergine | légume | nourriture'),
+    Emoji('🥔', 'légume | nourriture | patate | pomme de terre | purée'),
+    Emoji('🥕', 'carotte | légume | nourriture'),
+    Emoji('🌽', 'épi | épi de maïs | ferme | maïs | nourriture'),
+    Emoji('🌶️', 'nourriture | piment | piment rouge | piquant '),
+    Emoji('🥒', 'concombre | cornichon | légume | nourriture'),
     Emoji(
       '🥬',
       'bok choy | chou | chou chinois | chou frisé | chou pommé | kale | laitue | légume à feuilles vertes | salade',
     ),
-    Emoji(
-      '🥦',
-      'broccoli | brocoli | chou | chou sauvage | légume',
-    ),
-    Emoji(
-      '🍄',
-      'champignon | champignon vénéneux | Mario | plante',
-    ),
-    Emoji(
-      '🥜',
-      'arachide | cacahuète | cacahuètes | noisette | nourriture',
-    ),
+    Emoji('🥦', 'broccoli | brocoli | chou | chou sauvage | légume'),
+    Emoji('🍄', 'champignon | champignon vénéneux | Mario | plante'),
+    Emoji('🥜', 'arachide | cacahuète | cacahuètes | noisette | nourriture'),
     Emoji(
       '🫘',
       'haricot rouge | haricots | légume | légumineuse | nourriture | petit | rognon',
     ),
-    Emoji(
-      '🌰',
-      'châtaigne | marron | nourriture | plante',
-    ),
-    Emoji(
-      '🍞',
-      'miche | nourriture | pain | pain de mie',
-    ),
+    Emoji('🌰', 'châtaigne | marron | nourriture | plante'),
+    Emoji('🍞', 'miche | nourriture | pain | pain de mie'),
     Emoji(
       '🥐',
       'croissant | nourriture | pain | petit-déjeuner | viennoiserie',
     ),
-    Emoji(
-      '🥖',
-      'baguette | nourriture | pain',
-    ),
-    Emoji(
-      '🥨',
-      'bretzel | nourriture | torsade',
-    ),
-    Emoji(
-      '🥯',
-      'bagel | boulangerie | petit-déjeuner | sandwich | schmear',
-    ),
+    Emoji('🥖', 'baguette | nourriture | pain'),
+    Emoji('🥨', 'bretzel | nourriture | torsade'),
+    Emoji('🥯', 'bagel | boulangerie | petit-déjeuner | sandwich | schmear'),
     Emoji(
       '🥞',
       'crêpe | goûter | nourriture | pancake | pancakes | petit-déjeuner',
     ),
-    Emoji(
-      '🧀',
-      'fromage | nourriture | part de fromage',
-    ),
-    Emoji(
-      '🍖',
-      'nourriture | os | viande | viande sur un os',
-    ),
+    Emoji('🧀', 'fromage | nourriture | part de fromage'),
+    Emoji('🍖', 'nourriture | os | viande | viande sur un os'),
     Emoji(
       '🍗',
       'cuisse | cuisse de poulet | dinde | nourriture | os | poulet | volaille',
@@ -2221,42 +2443,15 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🥩',
       'côtelette | côtelette d’agneau | côtelette de porc | morceau de viande | nourriture | steak | viande | viande rouge',
     ),
-    Emoji(
-      '🥓',
-      'bacon | lard | nourriture | porc | viande',
-    ),
-    Emoji(
-      '🍔',
-      'burger | cheeseburger | fast food | hamburger | nourriture',
-    ),
-    Emoji(
-      '🍟',
-      'fast food | frites | potatoes | potatœs',
-    ),
-    Emoji(
-      '🍕',
-      'fromage | nourriture | part | pepperoni | pizza | tranche',
-    ),
-    Emoji(
-      '🌭',
-      'hot dog | nourriture | saucisse | saucisse de Francfort',
-    ),
-    Emoji(
-      '🥪',
-      'nourriture | pain | pain de mie | pique-nique | sandwich',
-    ),
-    Emoji(
-      '🌮',
-      'mexicain | nourriture | taco',
-    ),
-    Emoji(
-      '🌯',
-      'burrito | kebab | mexicain | wrap',
-    ),
-    Emoji(
-      '🥙',
-      'falafel | kebab | nourriture | pain pita',
-    ),
+    Emoji('🥓', 'bacon | lard | nourriture | porc | viande'),
+    Emoji('🍔', 'burger | cheeseburger | fast food | hamburger | nourriture'),
+    Emoji('🍟', 'fast food | frites | potatoes | potatœs'),
+    Emoji('🍕', 'fromage | nourriture | part | pepperoni | pizza | tranche'),
+    Emoji('🌭', 'hot dog | nourriture | saucisse | saucisse de Francfort'),
+    Emoji('🥪', 'nourriture | pain | pain de mie | pique-nique | sandwich'),
+    Emoji('🌮', 'mexicain | nourriture | taco'),
+    Emoji('🌯', 'burrito | kebab | mexicain | wrap'),
+    Emoji('🥙', 'falafel | kebab | nourriture | pain pita'),
     Emoji(
       '🍳',
       'cuisine | friture | nourriture | œuf | œuf au plat | petit-déjeuner | poêle | poêle à frire | se faire cuire un œuf',
@@ -2265,26 +2460,14 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🥘',
       'casserole | Espagne | paella | plat | plat mitonné | poêle | riz',
     ),
-    Emoji(
-      '🍲',
-      'marmite | nourriture | ragoût',
-    ),
+    Emoji('🍲', 'marmite | nourriture | ragoût'),
     Emoji(
       '🥣',
       'bol avec cuillère | bol avec une cuillère | céréales | congee | déjeuner | petit déjeuner | soupe',
     ),
-    Emoji(
-      '🥗',
-      'nourriture | salade | verte',
-    ),
-    Emoji(
-      '🍿',
-      'cinéma | nourriture | pop-corn',
-    ),
-    Emoji(
-      '🧂',
-      'condiment | salé | salière | saveur | sel',
-    ),
+    Emoji('🥗', 'nourriture | salade | verte'),
+    Emoji('🍿', 'cinéma | nourriture | pop-corn'),
+    Emoji('🧂', 'condiment | salé | salière | saveur | sel'),
     Emoji(
       '🥫',
       'aliments en conserve | boîte de conserve | conserve | nourriture',
@@ -2293,70 +2476,40 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🫙',
       'bocal | condiments | conserver | pot | récipient | rien | sauce | vide',
     ),
-    Emoji(
-      '🍱',
-      'bento | boîte | déjeuner | nourriture',
-    ),
-    Emoji(
-      '🍘',
-      'cracker | galette de riz | nourriture | riz',
-    ),
+    Emoji('🍱', 'bento | boîte | déjeuner | nourriture'),
+    Emoji('🍘', 'cracker | galette de riz | nourriture | riz'),
     Emoji(
       '🍙',
       'boulette de riz | japonais | nourriture | onigiri | plat | riz',
     ),
-    Emoji(
-      '🍚',
-      'bol de riz | nourriture | riz',
-    ),
-    Emoji(
-      '🍛',
-      'curry | nourriture | riz | riz au curry',
-    ),
-    Emoji(
-      '🍜',
-      'bol | bol fumant | nouilles | nourriture | ramen | vapeur',
-    ),
+    Emoji('🍚', 'bol de riz | nourriture | riz'),
+    Emoji('🍛', 'curry | nourriture | riz | riz au curry'),
+    Emoji('🍜', 'bol | bol fumant | nouilles | nourriture | ramen | vapeur'),
     Emoji(
       '🍝',
       'italien | nourriture | pâtes | restaurant | sauce bolognaise | spaghetti',
     ),
-    Emoji(
-      '🍠',
-      'nourriture | patate | patate douce | patate douce au four',
-    ),
+    Emoji('🍠', 'nourriture | patate | patate douce | patate douce au four'),
     Emoji(
       '🍢',
       'brochette | brochette de poisson | fruits de mer | nourriture | restaurant',
     ),
-    Emoji(
-      '🍣',
-      'japonais | nourriture | poisson | riz | sushi',
-    ),
-    Emoji(
-      '🍤',
-      'beignet de crevette | crevette',
-    ),
+    Emoji('🍣', 'japonais | nourriture | poisson | riz | sushi'),
+    Emoji('🍤', 'beignet de crevette | crevette'),
     Emoji(
       '🍥',
       'croquette de poisson | gâteau | narutomaki | nourriture | poisson | restaurant | surimi',
     ),
-    Emoji(
-      '🥮',
-      'automne | festival | gâteau de lune | moon cake | yuèbǐng',
-    ),
+    Emoji('🥮', 'automne | festival | gâteau de lune | moon cake | yuèbǐng'),
     Emoji(
       '🍡',
       'bonbons | brochette de bonbons | dango | dessert | japonais | nourriture',
     ),
     Emoji(
       '🥟',
-      'boulette de pâte | dumpling | empanada | gyoza | gyōza | jiaozi | pierogi | potsticker | ravioli',
+      'boulette de pâte | dumpling | empanada | gyoza | jiaozi | pierogi | potsticker | ravioli',
     ),
-    Emoji(
-      '🥠',
-      'biscuit chinois | nourriture | prophétie',
-    ),
+    Emoji('🥠', 'biscuit chinois | nourriture | prophétie'),
     Emoji(
       '🥡',
       'baguettes | boîte à emporter | carton | chinois | nourriture à emporter',
@@ -2389,10 +2542,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🍰',
       'dessert | gâteau | gâteau sablé | goûter | nourriture | pâtisserie | sucré',
     ),
-    Emoji(
-      '🧁',
-      'cupcake | dessert | muffin | pâtisserie | sucre | sucrerie',
-    ),
+    Emoji('🧁', 'cupcake | dessert | muffin | pâtisserie | sucre | sucrerie'),
     Emoji(
       '🥧',
       'décoration | garniture | gâteau | nourriture | pâte à tarte | pâtisserie | tarte | tarte aux fruits | tourte',
@@ -2401,46 +2551,25 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🍫',
       'barre | barre chocolatée | chocolat | dessert | goûter | nourriture | sucré',
     ),
-    Emoji(
-      '🍬',
-      'bonbon | dessert | goûter | nourriture | sucré | sucrerie',
-    ),
-    Emoji(
-      '🍭',
-      'dessert | goûter | nourriture | sucette | sucré | sucrerie',
-    ),
+    Emoji('🍬', 'bonbon | dessert | goûter | nourriture | sucré | sucrerie'),
+    Emoji('🍭', 'dessert | goûter | nourriture | sucette | sucré | sucrerie'),
     Emoji(
       '🍮',
       'crème renversée | dessert | flan | nourriture | pudding | sucré',
     ),
-    Emoji(
-      '🍯',
-      'miel | nourriture | ours | pot | pot de miel | sucré',
-    ),
+    Emoji('🍯', 'miel | nourriture | ours | pot | pot de miel | sucré'),
     Emoji(
       '🍼',
       'bébé | biberon | boisson | lait | naissance | nouveau-né | tétine',
     ),
-    Emoji(
-      '🥛',
-      'boisson | lait | verre | verre de lait',
-    ),
+    Emoji('🥛', 'boisson | lait | verre | verre de lait'),
     Emoji(
       '🫗',
       'accident | boisson | eau | oups | renverser | verre | verser | verser un liquide | vider',
     ),
-    Emoji(
-      '☕',
-      'boisson | boisson chaude | café | caféine | matin | thé',
-    ),
-    Emoji(
-      '🍵',
-      'boisson | tasse | tasse de thé sans anse | thé',
-    ),
-    Emoji(
-      '🧉',
-      'boisson | maté',
-    ),
+    Emoji('☕', 'boisson | boisson chaude | café | caféine | matin | thé'),
+    Emoji('🍵', 'boisson | tasse | tasse de thé sans anse | thé'),
+    Emoji('🧉', 'boisson | maté'),
     Emoji(
       '🍶',
       'boisson | bouteille | bouteille et verre | restaurant | saké | verre',
@@ -2473,18 +2602,12 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🥂',
       'alcool | célébrer | champagne | fêter | santé | tchin | trinquer | verre | verres',
     ),
-    Emoji(
-      '🥃',
-      'alcool | liqueur | tumbler | verre | whisky',
-    ),
+    Emoji('🥃', 'alcool | liqueur | tumbler | verre | whisky'),
     Emoji(
       '🥤',
       'boisson | eau | gobelet avec paille | jus de fruit | jus de fruits | soda | verre avec une paille',
     ),
-    Emoji(
-      '🥢',
-      'baguettes | hashi',
-    ),
+    Emoji('🥢', 'baguettes | hashi'),
     Emoji(
       '🍽️',
       'assiette | assiette et couverts | couteau | cuisine | fourchette | fourchette et couteau avec assiette | restaurant | table ',
@@ -2493,74 +2616,92 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🍴',
       'couteau et fourchette | couverts | faim | fourchette et couteau | manger | nourriture | repas | restaurant',
     ),
+    Emoji('🥄', 'couvert | cuillère | manger'),
     Emoji(
-      '🥄',
-      'couvert | cuillère | manger',
+      '🍋‍🟩',
+      'acide | agrume | citron | fruit | lime | mojito | tropical | vert | zeste',
     ),
+    Emoji(
+      '🫐',
+      'airelles | baies | bleu | bleuets | fruit | myrtilles | nourriture | violet',
+    ),
+    Emoji(
+      '🫒',
+      'aliment | apéritif | apéro | nourriture | olive | olivier | rameau',
+    ),
+    Emoji('🫑', 'légume | piment | poivron | poivron rouge | poivron vert'),
+    Emoji(
+      '🧄',
+      'ail | aromate | assaisonnement | condiment | légume | vampire',
+    ),
+    Emoji('🧅', 'assaisonnement | condiment | légume | ognon | oignon'),
+    Emoji(
+      '🫚',
+      'bière | épice | gingembre | naturel | racine | racine de gingembre | santé',
+    ),
+    Emoji(
+      '🫛',
+      'cosse | cosse de petits pois | edamame | fève | haricot | légume | légumineuse | pois | soja',
+    ),
+    Emoji(
+      '🍄‍🟫',
+      'automne | brun | cèpe | champignon | fongus | marron | nature | nourriture',
+    ),
+    Emoji('🫜', 'betterave | jardin | légume | navet | racine'),
+    Emoji(
+      '🫓',
+      'arepa | galette | gordita | lavash | naan | nourriture | pain plat | pita',
+    ),
+    Emoji(
+      '🧇',
+      'brunch | gaufre | gourmandise | goûter | moule | pâtisserie | petit déjeuner | petit-déjeuner',
+    ),
+    Emoji('🫔', 'mexicain | nourriture | pamonha | papillote | tamal'),
+    Emoji(
+      '🧆',
+      'boulette | boulettes | falafel | falafels | pois chiches | seitan | soja | viande',
+    ),
+    Emoji('🥚', 'nourriture | œuf'),
+    Emoji(
+      '🫕',
+      'bourguignonne | chocolat | fondue | fromage | plat | poêlon | savoyarde | ski | suisse | Suisse',
+    ),
+    Emoji('🧈', 'beurre | gras | produit laitier'),
+    Emoji('🫖', 'boisson | boisson chaude | infusion | thé | théière'),
+    Emoji(
+      '🧋',
+      'boba | boisson | bubble tea | bulle | lait | paille | perle | thé aux bulles | thé aux perles | thé froid | zenzou',
+    ),
+    Emoji(
+      '🧃',
+      'boisson | briquette de jus | carton | jus | jus de fruits | paille',
+    ),
+    Emoji('🧊', 'cube | froid | glace | glaçon | iceberg'),
   ]),
 
-// ======================================================= Category.TRAVEL
+  // ======================================================= Category.TRAVEL
   CategoryEmoji(Category.TRAVEL, [
-    Emoji(
-      '🗾',
-      'carte | carte du Japon | japon | voyage',
-    ),
+    Emoji('🗾', 'carte | carte du Japon | japon | voyage'),
     Emoji(
       '🏔️',
       'froid | montagne | montagne enneigée | neige | sommet | voyage ',
     ),
-    Emoji(
-      '⛰️',
-      'montagne | nature | sommet | voyage ',
-    ),
-    Emoji(
-      '🌋',
-      'éruption | lave | nature | volcan',
-    ),
-    Emoji(
-      '🗻',
-      'mont Fuji | montagne | nature | sommet | voyage',
-    ),
-    Emoji(
-      '🏕️',
-      'camping | nature | tente avec un sapin | voyage ',
-    ),
-    Emoji(
-      '🏖️',
-      'parasol | plage | plage avec parasol | voyage ',
-    ),
-    Emoji(
-      '🏜️',
-      'désert | voyage ',
-    ),
-    Emoji(
-      '🏝️',
-      'cocotier | île | île déserte | palmier | voyage ',
-    ),
-    Emoji(
-      '🏞️',
-      'nature | parc national | voyage ',
-    ),
-    Emoji(
-      '🏟️',
-      'stade ',
-    ),
-    Emoji(
-      '🏛️',
-      'colonnes | monument | monument classique | voyage ',
-    ),
+    Emoji('⛰️', 'montagne | nature | sommet | voyage '),
+    Emoji('🌋', 'éruption | lave | nature | volcan'),
+    Emoji('🗻', 'mont Fuji | montagne | nature | sommet | voyage'),
+    Emoji('🏕️', 'camping | nature | tente avec un sapin | voyage '),
+    Emoji('🏖️', 'parasol | plage | plage avec parasol | voyage '),
+    Emoji('🏜️', 'désert | voyage '),
+    Emoji('🏝️', 'cocotier | île | île déserte | palmier | voyage '),
+    Emoji('🏞️', 'nature | parc national | voyage '),
+    Emoji('🏟️', 'stade '),
+    Emoji('🏛️', 'colonnes | monument | monument classique | voyage '),
     Emoji(
       '🏗️',
       'chantier | construction | construction d’un bâtiment | grue ',
     ),
-    Emoji(
-      '🏘️',
-      'bâtiment | bâtiments | maison | maisons | pavillons ',
-    ),
-    Emoji(
-      '🏚️',
-      'maison | maison abandonnée ',
-    ),
+    Emoji('🏘️', 'bâtiment | bâtiments | maison | maisons | pavillons '),
+    Emoji('🏚️', 'maison | maison abandonnée '),
     Emoji(
       '🏠',
       'bâtiment | foyer | maison | maison simple | pavillon | résidentiel',
@@ -2569,66 +2710,27 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🏡',
       'foyer | jardin | maison | maison avec jardin | pavillon | résidentiel',
     ),
-    Emoji(
-      '🏢',
-      'bureaux | immeuble | immeuble de bureaux | ville',
-    ),
+    Emoji('🏢', 'bureaux | immeuble | immeuble de bureaux | ville'),
     Emoji(
       '🏣',
       'bâtiment | bureau de poste japonais | Japon | poste | poste japonaise | voyage',
     ),
-    Emoji(
-      '🏤',
-      'bâtiment | bureau de poste | européen | poste',
-    ),
-    Emoji(
-      '🏥',
-      'bâtiment | docteur | hôpital | médecin | urgences',
-    ),
-    Emoji(
-      '🏦',
-      'banque | bâtiment',
-    ),
-    Emoji(
-      '🏨',
-      'bâtiment | hôtel | voyage',
-    ),
-    Emoji(
-      '🏩',
-      'amour | bâtiment | cœur | hôtel | love hotel | voyage',
-    ),
+    Emoji('🏤', 'bâtiment | bureau de poste | européen | poste'),
+    Emoji('🏥', 'bâtiment | docteur | hôpital | médecin | urgences'),
+    Emoji('🏦', 'banque | bâtiment'),
+    Emoji('🏨', 'bâtiment | hôtel | voyage'),
+    Emoji('🏩', 'amour | bâtiment | cœur | hôtel | love hotel | voyage'),
     Emoji(
       '🏪',
       '24h/24 | bâtiment | épicerie | magasin | supérette | supermarché',
     ),
-    Emoji(
-      '🏫',
-      'bâtiment | école',
-    ),
-    Emoji(
-      '🏬',
-      'bâtiment | centre commercial | grand magasin | magasin',
-    ),
-    Emoji(
-      '🏭',
-      'bâtiment | usine',
-    ),
-    Emoji(
-      '🏯',
-      'bâtiment | château | japonais | voyage',
-    ),
-    Emoji(
-      '🏰',
-      'bâtiment | château | européen | voyage',
-    ),
-    Emoji(
-      '💒',
-      'amour | chapelle | cœur | église | mariage',
-    ),
-    Emoji(
-      '🗼',
-      'Japon | Tokyo | tour | tour de Tokyo | voyage',
-    ),
+    Emoji('🏫', 'bâtiment | école'),
+    Emoji('🏬', 'bâtiment | centre commercial | grand magasin | magasin'),
+    Emoji('🏭', 'bâtiment | usine'),
+    Emoji('🏯', 'bâtiment | château | japonais | voyage'),
+    Emoji('🏰', 'bâtiment | château | européen | voyage'),
+    Emoji('💒', 'amour | chapelle | cœur | église | mariage'),
+    Emoji('🗼', 'Japon | Tokyo | tour | tour de Tokyo | voyage'),
     Emoji(
       '🗽',
       'liberté | New York | statue | statue de la liberté | statue de la Liberté | voyage',
@@ -2637,42 +2739,21 @@ const List<CategoryEmoji> emojiSetFrance = [
       '⛪',
       'bâtiment | chapelle | chrétien | croix | église | religion | voyage',
     ),
-    Emoji(
-      '🕌',
-      'islam | mosquée | musulman | musulmane | religion | voyage',
-    ),
+    Emoji('🕌', 'islam | mosquée | musulman | musulmane | religion | voyage'),
     Emoji(
       '🕍',
       'judaïsme | juif | juive | religion | synagogue | temple | voyage',
     ),
-    Emoji(
-      '⛩️',
-      'religion | sanctuaire shinto | shinto | voyage ',
-    ),
+    Emoji('⛩️', 'religion | sanctuaire shinto | shinto | voyage '),
     Emoji(
       '🕋',
       'islam | kaaba | Kaaba | musulman | musulmane | religion | voyage',
     ),
-    Emoji(
-      '⛲',
-      'eau | fontaine',
-    ),
-    Emoji(
-      '⛺',
-      'camping | nature | tente | voyage',
-    ),
-    Emoji(
-      '🌁',
-      'brouillard | brume | voyage',
-    ),
-    Emoji(
-      '🌃',
-      'étoiles | nuit | nuit étoilée | ville | voyage',
-    ),
-    Emoji(
-      '🏙️',
-      'bâtiment | ville | voyage ',
-    ),
+    Emoji('⛲', 'eau | fontaine'),
+    Emoji('⛺', 'camping | nature | tente | voyage'),
+    Emoji('🌁', 'brouillard | brume | voyage'),
+    Emoji('🌃', 'étoiles | nuit | nuit étoilée | ville | voyage'),
+    Emoji('🏙️', 'bâtiment | ville | voyage '),
     Emoji(
       '🌄',
       'lever de soleil | matin | nature | soleil | soleil levant derrière les montagnes | voyage',
@@ -2689,22 +2770,10 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🌇',
       'coucher de soleil | coucher de soleil en ville | crépuscule | soir | soleil | tombée de la nuit | ville | voyage',
     ),
-    Emoji(
-      '🌉',
-      'nuit | pont | pont de nuit',
-    ),
-    Emoji(
-      '🎠',
-      'cheval | cheval de manège | manège',
-    ),
-    Emoji(
-      '🎡',
-      'attractions | grande roue | parc d’attractions | roue',
-    ),
-    Emoji(
-      '🎢',
-      'attractions | montagnes | parc d’attractions | russes',
-    ),
+    Emoji('🌉', 'nuit | pont | pont de nuit'),
+    Emoji('🎠', 'cheval | cheval de manège | manège'),
+    Emoji('🎡', 'attractions | grande roue | parc d’attractions | roue'),
+    Emoji('🎢', 'attractions | montagnes | parc d’attractions | russes'),
     Emoji(
       '🚂',
       'chemin de fer | locomotive | machine à vapeur | moyen de transport | rail | tchou tchou | train | vapeur | voyage',
@@ -2725,10 +2794,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🚆',
       'arrivée | chemin de fer | moyen de transport | rail | train | voyage',
     ),
-    Emoji(
-      '🚇',
-      'métro | moyen de transport',
-    ),
+    Emoji('🚇', 'métro | moyen de transport'),
     Emoji(
       '🚈',
       'métro | métro léger | monorail | moyen de transport | rail | RER',
@@ -2741,10 +2807,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🚊',
       'moyen de transport | RER | tram | tramway | transport | trolley | trolleybus',
     ),
-    Emoji(
-      '🚝',
-      'monorail | moyen de transport | véhicule',
-    ),
+    Emoji('🚝', 'monorail | moyen de transport | véhicule'),
     Emoji(
       '🚞',
       'chemin de fer | moyen de transport | rail | train | train de montagne | voyage | wagon',
@@ -2753,10 +2816,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🚋',
       'moyen de transport | tram | trolleybus | voiture | voyage | wagon de tramway',
     ),
-    Emoji(
-      '🚌',
-      'bus | école | moyen de transport | véhicule',
-    ),
+    Emoji('🚌', 'bus | école | moyen de transport | véhicule'),
     Emoji(
       '🚍',
       'bus | bus de face | bus qui arrive | car | moyen de transport',
@@ -2765,30 +2825,15 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🚎',
       'bus | moyen de transport | tram | tramway | trolley | trolleybus',
     ),
-    Emoji(
-      '🚐',
-      'bus | minibus | moyen de transport | navette | véhicule',
-    ),
-    Emoji(
-      '🚑',
-      'ambulance | urgences | véhicule',
-    ),
-    Emoji(
-      '🚒',
-      'camion de pompier | pin-pon | pompier',
-    ),
-    Emoji(
-      '🚓',
-      'flic | patrouille | police | véhicule | voiture de police',
-    ),
+    Emoji('🚐', 'bus | minibus | moyen de transport | navette | véhicule'),
+    Emoji('🚑', 'ambulance | urgences | véhicule'),
+    Emoji('🚒', 'camion de pompier | pin-pon | pompier'),
+    Emoji('🚓', 'flic | patrouille | police | véhicule | voiture de police'),
     Emoji(
       '🚔',
       'police | véhicule | voiture de police de face | voiture de police qui arrive',
     ),
-    Emoji(
-      '🚕',
-      'moyen de transport | taxi | taxi jaune | uber | véhicule',
-    ),
+    Emoji('🚕', 'moyen de transport | taxi | taxi jaune | uber | véhicule'),
     Emoji(
       '🚖',
       'joe le taxi | new york | taxi | taxi de face | taxi jaune | uber | voiture',
@@ -2809,46 +2854,19 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🚛',
       'camion | moyen de transport | poids lourd | semi | semi-remorque | véhicule',
     ),
-    Emoji(
-      '🚜',
-      'moyen de transport | tracteur | véhicule',
-    ),
+    Emoji('🚜', 'moyen de transport | tracteur | véhicule'),
     Emoji(
       '🏎️',
       'course | course automobile | formule 1 | voiture | voiture de course ',
     ),
-    Emoji(
-      '🏍️',
-      'course | moto ',
-    ),
-    Emoji(
-      '🛵',
-      'scooter',
-    ),
-    Emoji(
-      '🚲',
-      'bicyclette | cyclisme | moyen de transport | vélo | voyage',
-    ),
-    Emoji(
-      '🛴',
-      'trottinette',
-    ),
-    Emoji(
-      '🚏',
-      'arrêt de bus | bus',
-    ),
-    Emoji(
-      '🛤️',
-      'chemin de fer | rail | train | voie ferrée | voyage ',
-    ),
-    Emoji(
-      '⛽',
-      'diesel | essence | gazole | pompe à essence | station',
-    ),
-    Emoji(
-      '🛞',
-      'cercle | pneu | roue | tourner | véhicule | voiture',
-    ),
+    Emoji('🏍️', 'course | moto '),
+    Emoji('🛵', 'scooter'),
+    Emoji('🚲', 'bicyclette | cyclisme | moyen de transport | vélo | voyage'),
+    Emoji('🛴', 'trottinette'),
+    Emoji('🚏', 'arrêt de bus | bus'),
+    Emoji('🛤️', 'chemin de fer | rail | train | voie ferrée | voyage '),
+    Emoji('⛽', 'diesel | essence | gazole | pompe à essence | station'),
+    Emoji('🛞', 'cercle | pneu | roue | tourner | véhicule | voiture'),
     Emoji(
       '🚨',
       'alarme | alerte | gyrophare | lumière | police | sirène | urgences | voiture',
@@ -2861,14 +2879,8 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🚦',
       'carrefour | croisement | feu | feu de circulation | feu tricolore vertical | tricolore',
     ),
-    Emoji(
-      '🚧',
-      'barrière | travaux',
-    ),
-    Emoji(
-      '⚓',
-      'ancre | bateau | outil | voyage',
-    ),
+    Emoji('🚧', 'barrière | travaux'),
+    Emoji('⚓', 'ancre | bateau | outil | voyage'),
     Emoji(
       '⛵',
       'bateau | mer | moyen de transport | plaisance | voilier | voyage | yacht',
@@ -2877,18 +2889,9 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🚤',
       'bateau | été | hors-bord | luxe | moyen de transport | vedette | voyage',
     ),
-    Emoji(
-      '🛳️',
-      'bateau | croisière | paquebot | voyage ',
-    ),
-    Emoji(
-      '⛴️',
-      'bateau | ferry | moyen de transport | voyage ',
-    ),
-    Emoji(
-      '🛥️',
-      'bateau | bateau à moteur ',
-    ),
+    Emoji('🛳️', 'bateau | croisière | paquebot | voyage '),
+    Emoji('⛴️', 'bateau | ferry | moyen de transport | voyage '),
+    Emoji('🛥️', 'bateau | bateau à moteur '),
     Emoji(
       '🚢',
       'bateau | croisière | moyen de transport | navire | paquebot | Titanic | voyage',
@@ -2901,10 +2904,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '✈️',
       'avion | avion en vol | jet | moyen de transport | véhicule | vol | voyage ',
     ),
-    Emoji(
-      '🛩️',
-      'avion | moyen de transport | petit avion | voyage ',
-    ),
+    Emoji('🛩️', 'avion | moyen de transport | petit avion | voyage '),
     Emoji(
       '🛫',
       'avion | avion au décollage | décollage | départ | moyen de transport | voyage',
@@ -2913,210 +2913,248 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🛬',
       'arrivée | atterrissage | avion | avion à l’atterrissage | moyen de transport | voyage',
     ),
-    Emoji(
-      '💺',
-      'chaise | fauteuil | place | siège',
-    ),
-    Emoji(
-      '🚁',
-      'hélico | hélicoptère | moyen de transport | véhicule',
-    ),
-    Emoji(
-      '🚟',
-      'moyen de transport | train | train suspendu | voyage',
-    ),
+    Emoji('💺', 'chaise | fauteuil | place | siège'),
+    Emoji('🚁', 'hélico | hélicoptère | moyen de transport | véhicule'),
+    Emoji('🚟', 'moyen de transport | train | train suspendu | voyage'),
     Emoji(
       '🚠',
       'montagne | moyen de transport | ski | télécabine | téléphérique',
     ),
-    Emoji(
-      '🚡',
-      'moyen de transport | télécabine | tramway | tramway aérien',
-    ),
-    Emoji(
-      '🛰️',
-      'espace | satellite ',
-    ),
-    Emoji(
-      '🚀',
-      'décollage | espace | fusée | moyen de transport | voyage',
-    ),
-    Emoji(
-      '🛸',
-      'alien | extraterrestre | ovni | OVNI | soucoupe volante',
-    ),
-    Emoji(
-      '🌠',
-      'espace | étoile | étoile filante | nuit',
-    ),
-    Emoji(
-      '🌌',
-      'espace | voie lactée',
-    ),
+    Emoji('🚡', 'moyen de transport | télécabine | tramway | tramway aérien'),
+    Emoji('🛰️', 'espace | satellite '),
+    Emoji('🚀', 'décollage | espace | fusée | moyen de transport | voyage'),
+    Emoji('🛸', 'alien | extraterrestre | ovni | OVNI | soucoupe volante'),
+    Emoji('🌠', 'espace | étoile | étoile filante | nuit'),
+    Emoji('🌌', 'espace | voie lactée'),
     Emoji(
       '⛱️',
       'météo | parapluie | parapluie au sol | parasol | parasol sur le sol | plage | pluie | soleil | voyage ',
     ),
-    Emoji(
-      '🎆',
-      '14 juillet | artifice | fête | feu d’artifice',
-    ),
+    Emoji('🎆', '14 juillet | artifice | fête | feu d’artifice'),
     Emoji(
       '🎇',
       '14 juillet | artifice | cierge magique | étincelle | étincelles | fête | feu d’artifice',
     ),
-    Emoji(
-      '🎑',
-      'cérémonie | cérémonie de la lune | lune',
-    ),
-    Emoji(
-      '🗿',
-      'île de Pâques | moai | moaï | monolithe | statue | voyage',
-    ),
-    Emoji(
-      '🛂',
-      'contrôle | contrôle des passeports | passeport',
-    ),
-    Emoji(
-      '🛃',
-      'douane | douanes',
-    ),
+    Emoji('🎑', 'cérémonie | cérémonie de la lune | lune'),
+    Emoji('🗿', 'île de Pâques | moai | moaï | monolithe | statue | voyage'),
+    Emoji('🛂', 'contrôle | contrôle des passeports | passeport'),
+    Emoji('🛃', 'douane | douanes'),
     Emoji(
       '🛄',
       'aéroport | arrivée | avion | bagages | retrait des bagages | valise | voyage',
     ),
+    Emoji('🛅', 'bagages | casier | clé | consigne | valise'),
     Emoji(
-      '🛅',
-      'bagages | casier | clé | consigne | valise',
+      '🛘',
+      'avalanche | catastrophe | coulée de boue | danger | glissement de terrain | montagne | rochers | tremblement de terre',
+    ),
+    Emoji(
+      '🪨',
+      'caillou | dur | lourd | pierre | roc | roche | rocher | solide',
+    ),
+    Emoji('🪵', 'arbre | bois | bûche | bûcheron | rondins | tronc'),
+    Emoji('🛖', 'abri | case | hutte | maison | maisonnette | yourte'),
+    Emoji(
+      '🛕',
+      'bouddhisme | hindou | pagode | religion | stupa | temple | temple bouddhiste',
+    ),
+    Emoji(
+      '🚙',
+      'automobile | conduire | loisirs | moyen de transport | véhicule de loisirs | véhicule utilitaire sport | voiture | voyage',
+    ),
+    Emoji(
+      '🛻',
+      'auto | camion benne | camionnette | pick-up | pickup | plateau | poids lourd | transports | véhicule',
+    ),
+    Emoji(
+      '🦽',
+      'accessibilité | fauteuil roulant | fauteuil roulant manuel | handicap',
+    ),
+    Emoji(
+      '🦼',
+      'accessibilité | fauteuil motorisé | fauteuil roulant | fauteuil roulant motorisé | handicap',
+    ),
+    Emoji('🛺', 'rickshaw | taxi | thaï | tricycle | tuk tuk'),
+    Emoji('🛣️', 'autoroute | route | voyage '),
+    Emoji('🛶', 'bateau | canoë | rame | ramer'),
+    Emoji(
+      '🪂',
+      'chute libre | parachute | parachute ascensionnel | parapente | sensations fortes',
+    ),
+    Emoji(
+      '🪐',
+      'anneaux | planète à anneaux | saturne | saturnien | saturnienne',
     ),
   ]),
 
-// ======================================================= Category.ACTIVITIES
+  // ======================================================= Category.ACTIVITIES
   CategoryEmoji(Category.ACTIVITIES, [
-    Emoji('🧗‍♂️',
-        'alpiniste | escalader | grimper | grimpeur | montagne | personne qui escalade | personne qui grimpe | sport homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🧗‍♀️',
-        'alpiniste | escalader | grimper | grimpeur | montagne | personne qui escalade | personne qui grimpe | sport femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🏇', 'cheval | course de chevaux | course hippique | jockey | sport',
-        hasSkinTone: true),
     Emoji(
-      '⛷️',
-      'neige | ski | skieur | sport ',
+      '🧗‍♂️',
+      'alpiniste | escalader | grimper | grimpeur | montagne | personne qui escalade | personne qui grimpe | sport homme | symbole de l’homme ',
+      hasSkinTone: true,
     ),
     Emoji(
-      '🏂',
-      'homme | neige | ski | snowboard | snowboardeur | sport',
+      '🧗‍♀️',
+      'alpiniste | escalader | grimper | grimpeur | montagne | personne qui escalade | personne qui grimpe | sport femme | symbole de la femme ',
+      hasSkinTone: true,
     ),
-    Emoji('🏌️‍♂️',
-        'balle | golf | golfeur | green | homme | joueur de golf | personne | pga | pitch | sport homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🏌️‍♀️',
-        'balle | golf | golfeur | green | homme | joueur de golf | personne | pga | pitch | sport femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🏄‍♂️',
-        'glisse | homme | mer | océan | personne | personne faisant du surf | plage | planche | sport | surf | vagues homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🏄‍♀️',
-        'glisse | homme | mer | océan | personne | personne faisant du surf | plage | planche | sport | surf | vagues femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🚣‍♂️',
-        'barque | bateau | lac | naviguer | pêche | personne | personne ramant dans une barque | ramer | rameur | rivière | sport homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🚣‍♀️',
-        'barque | bateau | lac | naviguer | pêche | personne | personne ramant dans une barque | ramer | rameur | rivière | sport femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🏊‍♂️',
-        'crawl | eau | exercice | homme | nage | nageur | natation | personne | personne nageant | piscine | sport homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🏊‍♀️',
-        'crawl | eau | exercice | homme | nage | nageur | natation | personne | personne nageant | piscine | sport femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('⛹️‍♂️',
-        'athlétique | ballon | basket-ball | basketteur | dribble | joueur | match | personne | personne avec ballon | rebond | sport homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('⛹️‍♀️',
-        'athlétique | ballon | basket-ball | basketteur | dribble | joueur | match | personne | personne avec ballon | rebond | sport femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🏋️‍♂️',
-        'bodybuilding | entraînement | force | haltérophile | haltérophilie | homme | lever des poids | muscles | personne | poids | sport homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🏋️‍♀️',
-        'bodybuilding | entraînement | force | haltérophile | haltérophilie | homme | lever des poids | muscles | personne | poids | sport femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🚴‍♂️',
-        'course | cycliste | guidon | homme | pédaler | personne | rouler | sport | tour de france | vélo homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🚴‍♀️',
-        'course | cycliste | guidon | homme | pédaler | personne | rouler | sport | tour de france | vélo femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🚵‍♂️',
-        'coureur | cyclisme | grimper | homme en VTT | montagne | personne | personne en VTT | sport | tour de France | vélo | VTT homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🚵‍♀️',
-        'coureur | cyclisme | grimper | homme en VTT | montagne | personne | personne en VTT | sport | tour de France | vélo | VTT femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🤸‍♂️',
-        'agilité | athlète | faire la roue | femme faisant la roue | gymnaste | gymnastique | personne | personne faisant la roue | roue | sport homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🤸‍♀️',
-        'agilité | athlète | faire la roue | femme faisant la roue | gymnaste | gymnastique | personne | personne faisant la roue | roue | sport femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🤼‍♂️',
-        'bataille | lutte | lutteur | lutteurs | personnes | personnes faisant de la lutte | sport homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🤼‍♀️',
-        'bataille | lutte | lutteur | lutteurs | personnes | personnes faisant de la lutte | sport femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🤽‍♂️',
-        'ballon | homme qui joue au water-polo | personne | personne jouant au water-polo | piscine | sport | water-polo homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🤽‍♀️',
-        'ballon | homme qui joue au water-polo | personne | personne jouant au water-polo | piscine | sport | water-polo femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🤾‍♂️',
-        'athlète | ballon | handball | handballeur | lancer | personne | personne jouant au handball | sport homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🤾‍♀️',
-        'athlète | ballon | handball | handballeur | lancer | personne | personne jouant au handball | sport femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🤹‍♂️',
-        'artiste | cirque | gérer | jongler | jongleur | multitâche | personne qui jongle homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🤹‍♀️',
-        'artiste | cirque | gérer | jongler | jongleur | multitâche | personne qui jongle femme | symbole de la femme ',
-        hasSkinTone: true),
-    Emoji('🧘‍♂️',
-        'détendu | femme | lotus | méditation | personne assise en position du lotus | personne dans la posture du lotus | position du lotus | relax | relaxation | tailleur | yoga | zen homme | symbole de l’homme ',
-        hasSkinTone: true),
-    Emoji('🧘‍♀️',
-        'détendu | femme | lotus | méditation | personne assise en position du lotus | personne dans la posture du lotus | position du lotus | relax | relaxation | tailleur | yoga | zen femme | symbole de la femme ',
-        hasSkinTone: true),
     Emoji(
-      '🎪',
-      'chapiteau | cirque',
+      '🏇',
+      'cheval | course de chevaux | course hippique | jockey | sport',
+      hasSkinTone: true,
     ),
+    Emoji('⛷️', 'neige | ski | skieur | sport '),
+    Emoji('🏂', 'homme | neige | ski | snowboard | snowboardeur | sport'),
+    Emoji(
+      '🏌️‍♂️',
+      'balle | golf | golfeur | green | homme | joueur de golf | personne | pga | pitch | sport homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🏌️‍♀️',
+      'balle | golf | golfeur | green | homme | joueur de golf | personne | pga | pitch | sport femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🏄‍♂️',
+      'glisse | homme | mer | océan | personne | personne faisant du surf | plage | planche | sport | surf | vagues homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🏄‍♀️',
+      'glisse | homme | mer | océan | personne | personne faisant du surf | plage | planche | sport | surf | vagues femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🚣‍♂️',
+      'barque | bateau | lac | naviguer | pêche | personne | personne ramant dans une barque | ramer | rameur | rivière | sport homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🚣‍♀️',
+      'barque | bateau | lac | naviguer | pêche | personne | personne ramant dans une barque | ramer | rameur | rivière | sport femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🏊‍♂️',
+      'crawl | eau | exercice | homme | nage | nageur | natation | personne | personne nageant | piscine | sport homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🏊‍♀️',
+      'crawl | eau | exercice | homme | nage | nageur | natation | personne | personne nageant | piscine | sport femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '⛹️‍♂️',
+      'athlétique | ballon | basket-ball | basketteur | dribble | joueur | match | personne | personne avec ballon | rebond | sport homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '⛹️‍♀️',
+      'athlétique | ballon | basket-ball | basketteur | dribble | joueur | match | personne | personne avec ballon | rebond | sport femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🏋️‍♂️',
+      'bodybuilding | entraînement | force | haltérophile | haltérophilie | homme | lever des poids | muscles | personne | poids | sport homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🏋️‍♀️',
+      'bodybuilding | entraînement | force | haltérophile | haltérophilie | homme | lever des poids | muscles | personne | poids | sport femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🚴‍♂️',
+      'course | cycliste | guidon | homme | pédaler | personne | rouler | sport | tour de france | vélo homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🚴‍♀️',
+      'course | cycliste | guidon | homme | pédaler | personne | rouler | sport | tour de france | vélo femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🚵‍♂️',
+      'coureur | cyclisme | grimper | homme en VTT | montagne | personne | personne en VTT | sport | tour de France | vélo | VTT homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🚵‍♀️',
+      'coureur | cyclisme | grimper | homme en VTT | montagne | personne | personne en VTT | sport | tour de France | vélo | VTT femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤸‍♂️',
+      'agilité | athlète | faire la roue | femme faisant la roue | gymnaste | gymnastique | personne | personne faisant la roue | roue | sport homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤸‍♀️',
+      'agilité | athlète | faire la roue | femme faisant la roue | gymnaste | gymnastique | personne | personne faisant la roue | roue | sport femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤼‍♂️',
+      'bataille | lutte | lutteur | lutteurs | personnes | personnes faisant de la lutte | sport homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤼‍♀️',
+      'bataille | lutte | lutteur | lutteurs | personnes | personnes faisant de la lutte | sport femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤽‍♂️',
+      'ballon | homme qui joue au water-polo | personne | personne jouant au water-polo | piscine | sport | water-polo homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤽‍♀️',
+      'ballon | homme qui joue au water-polo | personne | personne jouant au water-polo | piscine | sport | water-polo femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤾‍♂️',
+      'athlète | ballon | handball | handballeur | lancer | personne | personne jouant au handball | sport homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤾‍♀️',
+      'athlète | ballon | handball | handballeur | lancer | personne | personne jouant au handball | sport femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤹‍♂️',
+      'artiste | cirque | gérer | jongler | jongleur | multitâche | personne qui jongle homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🤹‍♀️',
+      'artiste | cirque | gérer | jongler | jongleur | multitâche | personne qui jongle femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧘‍♂️',
+      'détendu | femme | lotus | méditation | personne assise en position du lotus | personne dans la posture du lotus | position du lotus | relax | relaxation | tailleur | yoga | zen homme | symbole de l’homme ',
+      hasSkinTone: true,
+    ),
+    Emoji(
+      '🧘‍♀️',
+      'détendu | femme | lotus | méditation | personne assise en position du lotus | personne dans la posture du lotus | position du lotus | relax | relaxation | tailleur | yoga | zen femme | symbole de la femme ',
+      hasSkinTone: true,
+    ),
+    Emoji('🎪', 'chapiteau | cirque'),
     Emoji(
       '🛹',
       'glisse | longboard | planche à roulettes | roulettes | skate | skateboard',
     ),
-    Emoji(
-      '🎗️',
-      'mémoire | ruban | ruban de mémoire | souvenir ',
-    ),
-    Emoji(
-      '🎟️',
-      'billet d’entrée | place | spectacle ',
-    ),
-    Emoji(
-      '🎫',
-      'billet | place | spectacle',
-    ),
-    Emoji(
-      '🎖️',
-      'médaille | médaille militaire ',
-    ),
+    Emoji('🎗️', 'mémoire | ruban | ruban de mémoire | souvenir '),
+    Emoji('🎟️', 'billet d’entrée | place | spectacle '),
+    Emoji('🎫', 'billet | place | spectacle'),
+    Emoji('🎖️', 'médaille | médaille militaire '),
     Emoji(
       '🏆',
       'champion | championne | coupe | gagner | prix | trophée | victoire',
@@ -3125,118 +3163,52 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🏅',
       'champion | championne | médaille | médaille d’or | médaille sportive | sport | vainqueur | victoire',
     ),
-    Emoji(
-      '🥇',
-      '1er | médaille | médaille d’or | or | premier',
-    ),
-    Emoji(
-      '🥈',
-      '2e | argent | deuxième | médaille | médaille d’argent',
-    ),
-    Emoji(
-      '🥉',
-      '3e | bronze | médaille | médaille de bronze | troisième',
-    ),
-    Emoji(
-      '⚽',
-      'balle | ballon | ballon de football | football | sport',
-    ),
-    Emoji(
-      '⚾',
-      'balle | balle de baseball | baseball | sport',
-    ),
-    Emoji(
-      '🥎',
-      'balle | gant | softball | sports',
-    ),
-    Emoji(
-      '🏀',
-      'ballon | basket | basket-ball | panier | sport',
-    ),
-    Emoji(
-      '🏐',
-      'ballon | jeu | match | sport | volley | volley-ball',
-    ),
-    Emoji(
-      '🏈',
-      'ballon | football américain | sport | Super Bowl',
-    ),
-    Emoji(
-      '🏉',
-      'ballon | rugby | sport',
-    ),
-    Emoji(
-      '🎾',
-      'balle | balle de tennis | sport | tennis',
-    ),
+    Emoji('🥇', '1er | médaille | médaille d’or | or | premier'),
+    Emoji('🥈', '2e | argent | deuxième | médaille | médaille d’argent'),
+    Emoji('🥉', '3e | bronze | médaille | médaille de bronze | troisième'),
+    Emoji('⚽', 'balle | ballon | ballon de football | football | sport'),
+    Emoji('⚾', 'balle | balle de baseball | baseball | sport'),
+    Emoji('🥎', 'balle | gant | softball | sports'),
+    Emoji('🏀', 'ballon | basket | basket-ball | panier | sport'),
+    Emoji('🏐', 'ballon | jeu | match | sport | volley | volley-ball'),
+    Emoji('🏈', 'ballon | football américain | sport | Super Bowl'),
+    Emoji('🏉', 'ballon | rugby | sport'),
+    Emoji('🎾', 'balle | balle de tennis | sport | tennis'),
     Emoji(
       '🥏',
       'discoplane | disque | disque volant | disque-volant | frisbee | sport | ultimate | ultime-passe',
     ),
-    Emoji(
-      '🎳',
-      'boule | bowling | jeu | partie | quilles | sport | strike',
-    ),
+    Emoji('🎳', 'boule | bowling | jeu | partie | quilles | sport | strike'),
     Emoji(
       '🏏',
       'balle | balle de cricket | batte | cricket | jeu | match | sport',
     ),
-    Emoji(
-      '🏑',
-      'balle | crosse | hockey | hockey sur gazon | sport',
-    ),
-    Emoji(
-      '🏒',
-      'crosse | hockey | hockey sur glace | palet | sport',
-    ),
-    Emoji(
-      '🥍',
-      'balle | but | crosse | lacrosse | raquette | sport',
-    ),
+    Emoji('🏑', 'balle | crosse | hockey | hockey sur gazon | sport'),
+    Emoji('🏒', 'crosse | hockey | hockey sur glace | palet | sport'),
+    Emoji('🥍', 'balle | but | crosse | lacrosse | raquette | sport'),
     Emoji(
       '🏓',
       'balle | jeu | partie | ping-pong | raquette | sport | tennis de table',
     ),
-    Emoji(
-      '🏸',
-      'badminton | jeu | match | raquette | sport | volant',
-    ),
+    Emoji('🏸', 'badminton | jeu | match | raquette | sport | volant'),
     Emoji(
       '🪃',
       'aborigène | australie | boomerang | jeu | outil | répercussion | retour',
     ),
-    Emoji(
-      '🥅',
-      'but | cage | filet | sport',
-    ),
-    Emoji(
-      '⛳',
-      'drapeau de golf | golf | sport | trou',
-    ),
-    Emoji(
-      '🪁',
-      'cerf-volant | planer | voler',
-    ),
-    Emoji(
-      '🛝',
-      'aire de jeu | glissade | jouer | toboggan',
-    ),
+    Emoji('🥅', 'but | cage | filet | sport'),
+    Emoji('⛳', 'drapeau de golf | golf | sport | trou'),
+    Emoji('🪁', 'cerf-volant | planer | voler'),
+    Emoji('🛝', 'aire de jeu | glissade | jouer | toboggan'),
     Emoji(
       '🏹',
       'arc | arc et flèche | archer | astrologie | flèche | horoscope | Sagittaire | sport | tir à l’arc | zodiaque',
     ),
+    Emoji('🎣', 'canne à pêche | pêche | pêche à la ligne | sport'),
     Emoji(
-      '🎣',
-      'canne à pêche | pêche | pêche à la ligne | sport',
-    ),
-    Emoji(
-      '🤿 ',
+      '🤿',
       'apnée | masque | masque de plongée | masque et tuba | plongée | plonger | snorkeling | tuba',
     ),
-    Emoji(
-      '🥊',
-      'boxe | gant | gant de boxe | sport',
-    ),
+    Emoji('🥊', 'boxe | gant | gant de boxe | sport'),
     Emoji(
       '🥋',
       'arts martiaux | judo | karaté | kimono | sport | taekwondo | tenue | tenue d’arts martiaux',
@@ -3249,50 +3221,26 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🛼',
       'derby | patin à roulettes | roller | roulette | roulettes | sport',
     ),
-    Emoji(
-      '🛷',
-      'glisser | luge | neige | traîneau',
-    ),
-    Emoji(
-      '⛸️',
-      'glace | patin | patin à glace | patiner | patinoire | sport ',
-    ),
+    Emoji('🛷', 'glisser | luge | neige | traîneau'),
+    Emoji('⛸️', 'glace | patin | patin à glace | patiner | patinoire | sport '),
     Emoji(
       '🥌',
       'curling | granit | jeu | match | partie | pierre | pierre de curling | sport',
     ),
-    Emoji(
-      '🎿',
-      'neige | ski | sport',
-    ),
-    Emoji(
-      '🎯',
-      'cible | dans le mille | fléchettes | jeu',
-    ),
+    Emoji('🎿', 'neige | ski | sport'),
+    Emoji('🎯', 'cible | dans le mille | fléchettes | jeu'),
     Emoji(
       '🎱',
       '8 | billard | boule de billard | boule magique | huit | jeu | pool',
     ),
-    Emoji(
-      '🎮',
-      'jeu vidéo | joystick | manette | playstation | xbox',
-    ),
-    Emoji(
-      '🎰',
-      'casino | jeu | machine à sous',
-    ),
-    Emoji(
-      '🎲',
-      'dé | dés | hasard | jeu',
-    ),
+    Emoji('🎮', 'jeu vidéo | joystick | manette | playstation | xbox'),
+    Emoji('🎰', 'casino | jeu | machine à sous'),
+    Emoji('🎲', 'dé | dés | hasard | jeu'),
     Emoji(
       '🧩',
       'assemblage | énigme | indice | interloqué | pièce de puzzle | pièce manquante | puzzle',
     ),
-    Emoji(
-      '♟️',
-      'duper | échec | pion d’échec | sacrifiable ',
-    ),
+    Emoji('♟️', 'duper | échec | pion d’échec | sacrifiable '),
     Emoji(
       '🎭',
       'acteur | actrice | art | masque | spectacle | spectacle vivant | théâtre',
@@ -3305,62 +3253,65 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🧵',
       'aiguille | bobine | bobine de fil | coudre | couture | ficelle | fil',
     ),
+    Emoji('🧶', 'boule | crochet | fil | laine | pelote | tricot'),
+    Emoji('🎼', 'musique | note | partition'),
+    Emoji('🎤', 'chanter | karaoke | karaoké | micro | microphone | musique'),
+    Emoji('🎧', 'casque | écouteur | écouteurs | musique | son'),
+    Emoji('🎷', 'instrument | musique | saxophone'),
+    Emoji('🎸', 'guitare | guitare électrique | instrument | musique'),
+    Emoji('🎹', 'clavier | instrument | musique | piano | touches'),
+    Emoji('🎺', 'instrument | musique | trompette'),
+    Emoji('🎻', 'instrument | musique | violon'),
+    Emoji('🥁', 'baguette | baguettes | batterie | musique | tambour'),
+    Emoji('🎬', 'action | ça tourne | clap | film'),
     Emoji(
-      '🧶',
-      'boule | crochet | fil | laine | pelote | tricot',
+      '🤺',
+      'épée | escrime | escrimeur | escrimeuse | personne | sport',
+      hasSkinTone: true,
+    ),
+    Emoji('🪀', 'descendre | jouet | monter | osciller | yoyo'),
+    Emoji(
+      '🪄',
+      'abracadabra | baguette magique | magicien | magie | sorcier | sorcière | sort | tour de magie',
     ),
     Emoji(
-      '🎼',
-      'musique | note | partition',
+      '🪅',
+      '5 mai | bonbons | cinco de mayo | confiseries | fête | mexicain | piñata',
     ),
     Emoji(
-      '🎤',
-      'chanter | karaoke | karaoké | micro | microphone | musique',
+      '🪆',
+      'emboîté | empiler | jouet | matriochka | poupée gigogne | poupée russe | poupées russes | russe | russie',
     ),
     Emoji(
-      '🎧',
-      'casque | écouteur | écouteurs | musique | son',
+      '🪡',
+      'aiguille à coudre | broderie | coudre | couture | fil à coudre | points | suture | tailleur',
+    ),
+    Emoji('🪢', 'attacher | corde | entrelacer | lien | nœud | noué | tordre'),
+    Emoji('🪊', 'cuivre | instrument | jazz | musique'),
+    Emoji(
+      '🪗',
+      'accordéon | bandonéon | concert | concertina | instrument | mélodie | musique | piano à bretelles',
+    ),
+    Emoji('🪕', 'banjo | cordes | instrument | instrument à cordes | musique'),
+    Emoji(
+      '🪘',
+      'battement | conga | djembé | instrument | musique | percussions | rythme | tambour',
     ),
     Emoji(
-      '🎷',
-      'instrument | musique | saxophone',
+      '🪇',
+      'cha cha cha | danse | danser | fête | hochet | instrument | maracas | musique | percussion | secouer',
     ),
     Emoji(
-      '🎸',
-      'guitare | guitare électrique | instrument | musique',
+      '🪈',
+      'bois | fanfare | fifre | flûte | flûte à bec | flûtiste | instrument | musique | orchestre | piccolo',
     ),
-    Emoji(
-      '🎹',
-      'clavier | instrument | musique | piano | touches',
-    ),
-    Emoji(
-      '🎺',
-      'instrument | musique | trompette',
-    ),
-    Emoji(
-      '🎻',
-      'instrument | musique | violon',
-    ),
-    Emoji(
-      '🥁',
-      'baguette | baguettes | batterie | musique | tambour',
-    ),
-    Emoji(
-      '🎬',
-      'action | ça tourne | clap | film',
-    ),
+    Emoji('🪉', 'amour | cupidon | harpe | instrument | musique | orchestre'),
   ]),
 
-// ======================================================= Category.OBJECTS
+  // ======================================================= Category.OBJECTS
   CategoryEmoji(Category.OBJECTS, [
-    Emoji(
-      '💌',
-      'amour | cœur | lettre | lettre d’amour | Saint-Valentin',
-    ),
-    Emoji(
-      '🕳️',
-      'trou ',
-    ),
+    Emoji('💌', 'amour | cœur | lettre | lettre d’amour | Saint-Valentin'),
+    Emoji('🕳️', 'trou '),
     Emoji(
       '💣',
       'bande dessinée | BD | bombe | boum | danger | dessin | explosion',
@@ -3377,10 +3328,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🏺',
       'amphore | astrologie | cuisine | grec | Grèce | horoscope | vase | Verseau | zodiaque',
     ),
-    Emoji(
-      '🗺️',
-      'carte | carte du monde | monde | planisphère | voyage ',
-    ),
+    Emoji('🗺️', 'carte | carte du monde | monde | planisphère | voyage '),
     Emoji(
       '🧭',
       'boussole | compas | direction | magnétique | navigation | orientation',
@@ -3393,50 +3341,26 @@ const List<CategoryEmoji> emojiSetFrance = [
       '💈',
       'barbier | coiffeur | coiffure | enseigne | enseigne de barbier | salon',
     ),
-    Emoji(
-      '🛢️',
-      'baril | baril de pétrole | pétrole ',
-    ),
+    Emoji('🛢️', 'baril | baril de pétrole | pétrole '),
     Emoji(
       '🛎️',
       'cloche | cloche de comptoir | clochette | hôtel | réception | sonnette ',
     ),
-    Emoji(
-      '🧳',
-      'bagage | valise | voyage',
-    ),
-    Emoji(
-      '⌛',
-      'chronomètre | minuteur | sable | sablier | temps',
-    ),
+    Emoji('🧳', 'bagage | valise | voyage'),
+    Emoji('⌛', 'chronomètre | minuteur | sable | sablier | temps'),
     Emoji(
       '⏳',
       'attendre | chronomètre | minuteur | sable | sablier | sablier avec sable qui coule | temps',
     ),
-    Emoji(
-      '⌚',
-      'heure | montre',
-    ),
+    Emoji('⌚', 'heure | montre'),
     Emoji(
       '⏰',
       'alarme | attendre | dring | heure | matin | retard | réveil | sonnerie',
     ),
-    Emoji(
-      '⏱️',
-      'chronomètre | heure | temps ',
-    ),
-    Emoji(
-      '⏲️',
-      'heure | horloge | minuteur | temps ',
-    ),
-    Emoji(
-      '🕰️',
-      'horloge | horloge posée | pendule ',
-    ),
-    Emoji(
-      '🌡️',
-      'météo | thermomètre ',
-    ),
+    Emoji('⏱️', 'chronomètre | heure | temps '),
+    Emoji('⏲️', 'heure | horloge | minuteur | temps '),
+    Emoji('🕰️', 'horloge | horloge posée | pendule '),
+    Emoji('🌡️', 'météo | thermomètre '),
     Emoji(
       '⛱️',
       'météo | parapluie | parapluie au sol | parasol | parasol sur le sol | plage | pluie | soleil | voyage ',
@@ -3449,38 +3373,17 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🎈',
       'anniversaire | ballon | ballon de baudruche | ballon gonflable | fête',
     ),
-    Emoji(
-      '🎉',
-      'anniversaire | cotillons | fête | super',
-    ),
-    Emoji(
-      '🎊',
-      'anniversaire | confettis | fête',
-    ),
-    Emoji(
-      '🎎',
-      'festival | Japon | poupées | poupées japonaises',
-    ),
-    Emoji(
-      '🎏',
-      'carpe | fête | koinobori',
-    ),
-    Emoji(
-      '🎐',
-      'carillon | carillon éolien | clochette | fête | vent',
-    ),
-    Emoji(
-      '🪩',
-      'boule à facettes | briller | danse | disco | fête | soirée',
-    ),
+    Emoji('🎉', 'anniversaire | cotillons | fête | super'),
+    Emoji('🎊', 'anniversaire | confettis | fête'),
+    Emoji('🎎', 'festival | Japon | poupées | poupées japonaises'),
+    Emoji('🎏', 'carpe | fête | koinobori'),
+    Emoji('🎐', 'carillon | carillon éolien | clochette | fête | vent'),
+    Emoji('🪩', 'boule à facettes | briller | danse | disco | fête | soirée'),
     Emoji(
       '🧧',
       'argent | bonne chance | cadeau | enveloppe rouge | hóngbāo | lai see',
     ),
-    Emoji(
-      '🎀',
-      'fête | nœud | ruban | ruban rose',
-    ),
+    Emoji('🎀', 'fête | nœud | ruban | ruban rose'),
     Emoji(
       '🎁',
       'anniversaire | cadeau | cadeau emballé | fête | Noël | nœud | surprise',
@@ -3497,14 +3400,8 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🪬',
       'amulette | chance | Fatma | hamsa | khamsa | main de Fatma | Myriam | protection',
     ),
-    Emoji(
-      '🕹️',
-      'jeu | jeu vidéo | joystick | manette de jeu ',
-    ),
-    Emoji(
-      '🧸',
-      'jeu | jouet | nounours | ours | ours en peluche | peluche',
-    ),
+    Emoji('🕹️', 'jeu | jeu vidéo | joystick | manette de jeu '),
+    Emoji('🧸', 'jeu | jouet | nounours | ours | ours en peluche | peluche'),
     Emoji(
       '🖼️',
       'art | cadre avec image | image | musée | peinture | tableau | tableau encadré ',
@@ -3513,10 +3410,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🧵',
       'aiguille | bobine | bobine de fil | coudre | couture | ficelle | fil',
     ),
-    Emoji(
-      '🧶',
-      'boule | crochet | fil | laine | pelote | tricot',
-    ),
+    Emoji('🧶', 'boule | crochet | fil | laine | pelote | tricot'),
     Emoji(
       '🛍️',
       'achats | courses | sac | sacs | sacs de shopping | shopping ',
@@ -3529,18 +3423,12 @@ const List<CategoryEmoji> emojiSetFrance = [
       '💎',
       'argent | bijou | diamant | fiançailles | joyau | mariage | pierre précieuse | romantique',
     ),
-    Emoji(
-      '📯',
-      'cor de facteur | cor postal | facteur | poste',
-    ),
+    Emoji('📯', 'cor de facteur | cor postal | facteur | poste'),
     Emoji(
       '🎙️',
       'chant | enregistrement | micro | micro de studio | microphone | musique | studio ',
     ),
-    Emoji(
-      '🎚️',
-      'curseur | curseur de niveau | musique | niveau ',
-    ),
+    Emoji('🎚️', 'curseur | curseur de niveau | musique | niveau '),
     Emoji(
       '🎛️',
       'boutons | boutons de commande | boutons de contrôle | boutons de réglage | commande | musique | réglages ',
@@ -3549,34 +3437,16 @@ const List<CategoryEmoji> emojiSetFrance = [
       '📻',
       'actualités | communication | loisirs | musique | radio | vidéo',
     ),
-    Emoji(
-      '📱',
-      'communication | smartphone | téléphone | téléphone portable',
-    ),
+    Emoji('📱', 'communication | smartphone | téléphone | téléphone portable'),
     Emoji(
       '📲',
       'appel | appel entrant | communication | recevoir un appel | smartphone | téléphone portable avec une flèche',
     ),
-    Emoji(
-      '☎️',
-      'téléphone | téléphone rouge ',
-    ),
-    Emoji(
-      '📞',
-      'combiné téléphonique | communication | téléphone',
-    ),
-    Emoji(
-      '📟',
-      'bip | bipeur | communication | pager',
-    ),
-    Emoji(
-      '📠',
-      'communication | fax | télécopieur',
-    ),
-    Emoji(
-      '🔋',
-      'pile',
-    ),
+    Emoji('☎️', 'téléphone | téléphone rouge '),
+    Emoji('📞', 'combiné téléphonique | communication | téléphone'),
+    Emoji('📟', 'bip | bipeur | communication | pager'),
+    Emoji('📠', 'communication | fax | télécopieur'),
+    Emoji('🔋', 'pile'),
     Emoji(
       '🪫',
       'batterie | batterie faible | déchargé | électronique | énergie faible | pile faible',
@@ -3585,46 +3455,19 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🔌',
       'branché | câble avec fiche électrique | électricité | prise | prise électrique',
     ),
-    Emoji(
-      '💻',
-      'bureau | ordinateur | ordinateur portable | travail',
-    ),
-    Emoji(
-      '🖥️',
-      'moniteur | ordinateur | ordinateur de bureau ',
-    ),
-    Emoji(
-      '🖨️',
-      'imprimante | imprimer | ordinateur ',
-    ),
-    Emoji(
-      '⌨️',
-      'clavier | informatique | ordinateur ',
-    ),
-    Emoji(
-      '🖱️',
-      'informatique | souris | souris d’ordinateur ',
-    ),
+    Emoji('💻', 'bureau | ordinateur | ordinateur portable | travail'),
+    Emoji('🖥️', 'moniteur | ordinateur | ordinateur de bureau '),
+    Emoji('🖨️', 'imprimante | imprimer | ordinateur '),
+    Emoji('⌨️', 'clavier | informatique | ordinateur '),
+    Emoji('🖱️', 'informatique | souris | souris d’ordinateur '),
     Emoji(
       '🖲️',
       'boule de commande | informatique | ordinateur | souris à boule | trackball ',
     ),
-    Emoji(
-      '💽',
-      'disque | disque d’ordinateur | minidisc',
-    ),
-    Emoji(
-      '💾',
-      'disque | disquette | informatique | ordinateur',
-    ),
-    Emoji(
-      '💿',
-      'blu-ray | CD | disque | DVD',
-    ),
-    Emoji(
-      '📀',
-      'blu-ray | CD | disque | DVD',
-    ),
+    Emoji('💽', 'disque | disque d’ordinateur | minidisc'),
+    Emoji('💾', 'disque | disquette | informatique | ordinateur'),
+    Emoji('💿', 'blu-ray | CD | disque | DVD'),
+    Emoji('📀', 'blu-ray | CD | disque | DVD'),
     Emoji(
       '🧮',
       'abaque | boulier | calcul | calculation | math | mathématiques',
@@ -3633,30 +3476,15 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🎥',
       'caméra | cinéma | film | filmer | réalisateur | réalisatrice | vidéo',
     ),
-    Emoji(
-      '🎞️',
-      'bande | cinéma | film | pellicule ',
-    ),
+    Emoji('🎞️', 'bande | cinéma | film | pellicule '),
     Emoji(
       '📽️',
       'cinéma | film | projecteur | projecteur cinématographique | vidéo ',
     ),
-    Emoji(
-      '📺',
-      'petit écran | télé | téléviseur | télévision | TV',
-    ),
-    Emoji(
-      '📷',
-      'appareil photo | photo | selfie | vidéo',
-    ),
-    Emoji(
-      '📸',
-      'appareil photo | appareil photo avec flash | flash',
-    ),
-    Emoji(
-      '📹',
-      'caméra | caméscope | filmer | vidéo',
-    ),
+    Emoji('📺', 'petit écran | télé | téléviseur | télévision | TV'),
+    Emoji('📷', 'appareil photo | photo | selfie | vidéo'),
+    Emoji('📸', 'appareil photo | appareil photo avec flash | flash'),
+    Emoji('📹', 'caméra | caméscope | filmer | vidéo'),
     Emoji(
       '📼',
       'cassette vidéo | magnétoscope | vhs | vidéocassette | vintage',
@@ -3669,18 +3497,12 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🔎',
       'agrandir | chercher | détective | loupe | loupe droite | loupe orientée à droite | recherche',
     ),
-    Emoji(
-      '🕯️',
-      'bougie | chandelle | lumière ',
-    ),
+    Emoji('🕯️', 'bougie | chandelle | lumière '),
     Emoji(
       '💡',
       'allumer | ampoule | bande dessinée | BD | dessin | idée | lampe | lumière',
     ),
-    Emoji(
-      '🔦',
-      'lampe électrique | lampe torche | lumière | outil | torche',
-    ),
+    Emoji('🔦', 'lampe électrique | lampe torche | lumière | outil | torche'),
     Emoji(
       '🏮',
       'japonais | lampion rouge | lanterne | lumière | restaurant | rouge',
@@ -3695,7 +3517,7 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '📖',
-      'apprendre | bibliothèque | école | enseignement | étudier | lecture | lire | littérature | livre | livre ouvert | manuel scolaire | roman | savoir',
+      'apprendre | bibliothèque | école | enseignement | étudier | lecture | lire | littérature | livre ouvert | manuel scolaire | roman | savoir',
     ),
     Emoji(
       '📗',
@@ -3711,44 +3533,20 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '📚',
-      'apprendre | bibliothèque | école | enseignement | étudier | lecture | lire | littérature | livre | livres | manuels scolaires | roman | savoir',
+      'apprendre | bibliothèque | école | enseignement | étudier | lecture | lire | littérature | livres | manuels scolaires | roman | savoir',
     ),
-    Emoji(
-      '📓',
-      'cahier | carnet | écrire',
-    ),
-    Emoji(
-      '📃',
-      'document | page | page enroulée',
-    ),
-    Emoji(
-      '📜',
-      'papier | parchemin',
-    ),
-    Emoji(
-      '📄',
-      'document | page',
-    ),
+    Emoji('📓', 'cahier | carnet | écrire'),
+    Emoji('📃', 'document | page | page enroulée'),
+    Emoji('📜', 'papier | parchemin'),
+    Emoji('📄', 'document | page'),
     Emoji(
       '📰',
       'actualités | communication | gros titres | journal | presse | une',
     ),
-    Emoji(
-      '🗞️',
-      'actualités | journal | journal roulé | presse ',
-    ),
-    Emoji(
-      '📑',
-      'marque | marqueur | onglets | signet | signets',
-    ),
-    Emoji(
-      '🔖',
-      'marque-page | marqueur | signet',
-    ),
-    Emoji(
-      '🏷️',
-      'étiquette ',
-    ),
+    Emoji('🗞️', 'actualités | journal | journal roulé | presse '),
+    Emoji('📑', 'marque | marqueur | onglets | signet | signets'),
+    Emoji('🔖', 'marque-page | marqueur | signet'),
+    Emoji('🏷️', 'étiquette '),
     Emoji(
       '💰',
       'argent | avare | banque | dollar | parier | payer | sac | sac d’argent | sac plein d’argent',
@@ -3773,10 +3571,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '💸',
       'ailes | argent | billet | billet avec des ailes | billet de banque | dollars | payer',
     ),
-    Emoji(
-      '💳',
-      'argent | bancaire | banque | carte | carte de crédit | payer',
-    ),
+    Emoji('💳', 'argent | bancaire | banque | carte | carte de crédit | payer'),
     Emoji(
       '🪪',
       'carte d’identité | justificatif | papiers | permis de conduire | pièce d’identité | sécurité',
@@ -3789,10 +3584,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '✉️',
       'courrier électronique | e-mail | enveloppe | lettre | message ',
     ),
-    Emoji(
-      '📧',
-      'courriel | courrier électronique | e-mail | lettre | message',
-    ),
+    Emoji('📧', 'courriel | courrier électronique | e-mail | lettre | message'),
     Emoji(
       '📨',
       'courriel | courrier | courrier électronique | e-mail | enveloppe | envoyer | lettre | message | message électronique | message reçu | recevoir',
@@ -3809,10 +3601,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '📥',
       'boîte de réception | courriel | courrier électronique | e-mail | flèche | lettre | message | message électronique | recevoir',
     ),
-    Emoji(
-      '📦',
-      'boîte | colis | livraison | paquet',
-    ),
+    Emoji('📦', 'boîte | colis | livraison | paquet'),
     Emoji(
       '📫',
       'boîte aux lettres | boîte aux lettres fermée drapeau levé | courrier',
@@ -3829,46 +3618,19 @@ const List<CategoryEmoji> emojiSetFrance = [
       '📭',
       'boîte aux lettres | boîte aux lettres ouverte drapeau baissé | courrier',
     ),
-    Emoji(
-      '📮',
-      'boîte aux lettres | courrier | poste',
-    ),
+    Emoji('📮', 'boîte aux lettres | courrier | poste'),
     Emoji(
       '🗳️',
       'a voté | bulletin de vote | urne | urne électorale | urne électorale avec un bulletin | voter ',
     ),
-    Emoji(
-      '✏️',
-      'crayon | crayon à papier | gomme | mine ',
-    ),
-    Emoji(
-      '✒️',
-      'écrire | stylo | stylo plume noir ',
-    ),
-    Emoji(
-      '🖋️',
-      'écrire | stylo | stylo plume ',
-    ),
-    Emoji(
-      '🖊️',
-      'écrire | stylo | stylo bille | stylo-bille ',
-    ),
-    Emoji(
-      '🖌️',
-      'peinture | pinceau ',
-    ),
-    Emoji(
-      '🖍️',
-      'crayon pastel | pastel | rouge ',
-    ),
-    Emoji(
-      '📝',
-      'bloc-notes | crayon | écrire | mémo',
-    ),
-    Emoji(
-      '📁',
-      'dossier | fichier | répertoire',
-    ),
+    Emoji('✏️', 'crayon | crayon à papier | gomme | mine '),
+    Emoji('✒️', 'écrire | stylo | stylo plume noir '),
+    Emoji('🖋️', 'écrire | stylo | stylo plume '),
+    Emoji('🖊️', 'écrire | stylo | stylo bille | stylo-bille '),
+    Emoji('🖌️', 'peinture | pinceau '),
+    Emoji('🖍️', 'crayon pastel | pastel | rouge '),
+    Emoji('📝', 'bloc-notes | crayon | écrire | mémo'),
+    Emoji('📁', 'dossier | fichier | répertoire'),
     Emoji(
       '📂',
       'dossier | dossier ouvert | ouvrir | ouvrir le dossier | répertoire',
@@ -3877,14 +3639,8 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🗂️',
       'classement | classeur | index | intercalaire | intercalaires ',
     ),
-    Emoji(
-      '📅',
-      'calendrier | date',
-    ),
-    Emoji(
-      '📆',
-      'agenda | calendrier | date | éphéméride | planning',
-    ),
+    Emoji('📅', 'calendrier | date'),
+    Emoji('📆', 'agenda | calendrier | date | éphéméride | planning'),
     Emoji(
       '🗒️',
       'bloc-notes à spirale | bloc-notes à spirales | cahier | notes ',
@@ -3905,62 +3661,23 @@ const List<CategoryEmoji> emojiSetFrance = [
       '📉',
       'baisse | bas | chute | données | graphique | graphique en baisse | négatif | tendance',
     ),
-    Emoji(
-      '📊',
-      'données | graphique | graphiques à barres',
-    ),
-    Emoji(
-      '📋',
-      'fournitures | liste | porte-bloc | presse-papiers',
-    ),
-    Emoji(
-      '📌',
-      'fournitures | punaise',
-    ),
-    Emoji(
-      '📍',
-      'carte | emplacement | épingle | fournitures | punaise ronde',
-    ),
-    Emoji(
-      '📎',
-      'fournitures | trombone',
-    ),
-    Emoji(
-      '🖇️',
-      'fournitures | trombones ',
-    ),
-    Emoji(
-      '📏',
-      'fournitures | mathématiques | règle | règle plate',
-    ),
-    Emoji(
-      '📐',
-      'équerre | fournitures | mathématiques',
-    ),
-    Emoji(
-      '✂️',
-      'ciseaux | couper | découper | fournitures | papier ',
-    ),
-    Emoji(
-      '🗃️',
-      'boîte à dossiers | classeur | dossier ',
-    ),
+    Emoji('📊', 'données | graphique | graphiques à barres'),
+    Emoji('📋', 'fournitures | liste | porte-bloc | presse-papiers'),
+    Emoji('📌', 'fournitures | punaise'),
+    Emoji('📍', 'carte | emplacement | épingle | fournitures | punaise ronde'),
+    Emoji('📎', 'fournitures | trombone'),
+    Emoji('🖇️', 'fournitures | trombones '),
+    Emoji('📏', 'fournitures | mathématiques | règle | règle plate'),
+    Emoji('📐', 'équerre | fournitures | mathématiques'),
+    Emoji('✂️', 'ciseaux | couper | découper | fournitures | papier '),
+    Emoji('🗃️', 'boîte à dossiers | classeur | dossier '),
     Emoji(
       '🗄️',
       'classement | classer | classeur | dossier | meuble | meuble à dossiers ',
     ),
-    Emoji(
-      '🗑️',
-      'corbeille | corbeille à papiers | poubelle ',
-    ),
-    Emoji(
-      '🔒',
-      'cadenas | cadenas fermé | privé | verrouillé | verrouiller',
-    ),
-    Emoji(
-      '🔓',
-      'cadenas | déverrouiller | ouvert | ouvrir',
-    ),
+    Emoji('🗑️', 'corbeille | corbeille à papiers | poubelle '),
+    Emoji('🔒', 'cadenas | cadenas fermé | privé | verrouillé | verrouiller'),
+    Emoji('🔓', 'cadenas | déverrouiller | ouvert | ouvrir'),
     Emoji(
       '🔏',
       'cadenas avec un stylo plume | cadenas fermé avec stylo | confidentiel | privé | stylo plume | verrouillé',
@@ -3969,22 +3686,13 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🔐',
       'cadenas | cadenas avec une clé | cadenas fermé avec clé | clé | fermé | privé | sécurisé | verrouillé',
     ),
-    Emoji(
-      '🔑',
-      'clé | mot de passe | ouvrir | serrure',
-    ),
+    Emoji('🔑', 'clé | mot de passe | ouvrir | serrure'),
     Emoji(
       '🗝️',
       'clé | clé ancienne | fermer | indice | serrure | verrouiller ',
     ),
-    Emoji(
-      '🔨',
-      'marteau | outil | réparer | travaux',
-    ),
-    Emoji(
-      '⛏️',
-      'mine | outil | pioche ',
-    ),
+    Emoji('🔨', 'marteau | outil | réparer | travaux'),
+    Emoji('⛏️', 'mine | outil | pioche '),
     Emoji(
       '⚒️',
       'burin | marteau | marteau et burin | marteau et pioche | outil | outils | pioche ',
@@ -3993,38 +3701,17 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🛠️',
       'clé | clé à molette | marteau | marteau et clé à molette | outil | outils ',
     ),
-    Emoji(
-      '🔪',
-      'arme | chef | couteau | couteau de cuisine | cuisine | outil',
-    ),
-    Emoji(
-      '🗡️',
-      'arme | couteau | dague | poignard ',
-    ),
-    Emoji(
-      '⚔️',
-      'arme | armes | croisées | épées ',
-    ),
+    Emoji('🔪', 'arme | chef | couteau | couteau de cuisine | cuisine | outil'),
+    Emoji('🗡️', 'arme | couteau | dague | poignard '),
+    Emoji('⚔️', 'arme | armes | croisées | épées '),
     Emoji(
       '🔫',
       'arme | arme à feu | flingue | pistolet | pistolet à eau | revolver',
     ),
-    Emoji(
-      '🛡️',
-      'arme | bouclier ',
-    ),
-    Emoji(
-      '🔧',
-      'clé | clé à molette | outil | travaux',
-    ),
-    Emoji(
-      '🔩',
-      'boulon | écrou | outil | travaux | vis | vis et écrou',
-    ),
-    Emoji(
-      '⚙️',
-      'engrenage | outil | roue dentée ',
-    ),
+    Emoji('🛡️', 'arme | bouclier '),
+    Emoji('🔧', 'clé | clé à molette | outil | travaux'),
+    Emoji('🔩', 'boulon | écrou | outil | travaux | vis | vis et écrou'),
+    Emoji('⚙️', 'engrenage | outil | roue dentée '),
     Emoji(
       '🗜️',
       'compresser | comprimer | outil | serre-joint | serre-joints ',
@@ -4033,14 +3720,8 @@ const List<CategoryEmoji> emojiSetFrance = [
       '⚖️',
       'astrologie | balance | balance à poids | horoscope | justice | poids | zodiaque ',
     ),
-    Emoji(
-      '🔗',
-      'chaîne | chaînons | maillons | mousqueton',
-    ),
-    Emoji(
-      '⛓️',
-      'chaîne | chaînes ',
-    ),
+    Emoji('🔗', 'chaîne | chaînons | maillons | mousqueton'),
+    Emoji('⛓️', 'chaîne | chaînes '),
     Emoji(
       '🧰',
       'boîte à outils | caisse à outils | coffre | mécanique | mécano | outil | outils',
@@ -4049,10 +3730,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🧲',
       'aimant | aimanter | attirer | attraction | fer à cheval | magnet | magnétique | positif négatif',
     ),
-    Emoji(
-      '⚗️',
-      'alambic | chimie | outil ',
-    ),
+    Emoji('⚗️', 'alambic | chimie | outil '),
     Emoji(
       '🧪',
       'chimie | chimiste | expérience | expérimentation | labo | laboratoire | réaction | science | sciences | tube à essai',
@@ -4065,18 +3743,12 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🧬',
       'adn | biologie | biologiste | évolution | gène | génétique | science | vie',
     ),
-    Emoji(
-      '🔬',
-      'expérience | laboratoire | microscope | outil | science',
-    ),
+    Emoji('🔬', 'expérience | laboratoire | microscope | outil | science'),
     Emoji(
       '🩻',
       'cage thoracique | docteur | médical | os | radiographie | rayons X | squelette',
     ),
-    Emoji(
-      '🔭',
-      'astronomie | espace | outil | planètes | science | télescope',
-    ),
+    Emoji('🔭', 'astronomie | espace | outil | planètes | science | télescope'),
     Emoji(
       '📡',
       'antenne | antenne parabolique | parabole | satellite | science',
@@ -4089,30 +3761,12 @@ const List<CategoryEmoji> emojiSetFrance = [
       '💊',
       'docteur | gélule | malade | médecine | médicament | pilule | vitamines',
     ),
-    Emoji(
-      '🚪',
-      'placard | porte | porte d’entrée',
-    ),
-    Emoji(
-      '🛏️',
-      'dormir | hôtel | lit ',
-    ),
-    Emoji(
-      '🛋️',
-      'canapé | canapé avec une lampe | canapé et lampe | lampe ',
-    ),
-    Emoji(
-      '🚽',
-      'cabinets | toilettes | WC',
-    ),
-    Emoji(
-      '🚿',
-      'douche | eau | pommeau de douche',
-    ),
-    Emoji(
-      '🛁',
-      'baignoire | bain | mousse',
-    ),
+    Emoji('🚪', 'placard | porte | porte d’entrée'),
+    Emoji('🛏️', 'dormir | hôtel | lit '),
+    Emoji('🛋️', 'canapé | canapé avec une lampe | canapé et lampe | lampe '),
+    Emoji('🚽', 'cabinets | toilettes | WC'),
+    Emoji('🚿', 'douche | eau | pommeau de douche'),
+    Emoji('🛁', 'baignoire | bain | mousse'),
     Emoji(
       '🧴',
       'après-shampoing | bouteille de lotion | crème hydratante | crème pour le corps | crème solaire | flacon | hydratant | lotion | shampoing | shampooing',
@@ -4141,29 +3795,102 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🧽',
       'absorbante | absorbe | éponge | laver | nettoyage | nettoyer | poreuse | savonner',
     ),
-    Emoji(
-      '🧯',
-      'chaud | éteindre | extincteur | feu | fire | incendie',
-    ),
+    Emoji('🧯', 'chaud | éteindre | extincteur | feu | fire | incendie'),
     Emoji(
       '🚬',
       'cigarette | cigarette allumée | fumer | fumeur | signe Fumeur',
     ),
+    Emoji('⚰️', 'cercueil | enterrement | mort | obsèques | vampire '),
+    Emoji('⚱️', 'cendres | mort | obsèques | urne | urne funéraire '),
+    Emoji('🚰', 'eau | eau du robinet | eau potable | robinet'),
     Emoji(
-      '⚰️',
-      'cercueil | enterrement | mort | obsèques | vampire ',
+      '🪔',
+      'ārtī | Diwali | diya | fête inde | huile | lampe | lampe à beurre | lampe inde',
+    ),
+    Emoji('📒', 'cahier | carnet de compte | classeur | grand livre'),
+    Emoji(
+      '🪙',
+      'argent | euro | fortune | métal | or | pièce | pièce de monnaie | riche | sou | trésor',
     ),
     Emoji(
-      '⚱️',
-      'cendres | mort | obsèques | urne | urne funéraire ',
+      '🪎',
+      'argent | argenterie | bijoux | butin | objets de valeur | or | pierre précieuse | richesse',
     ),
     Emoji(
-      '🚰',
-      'eau | eau du robinet | eau potable | robinet',
+      '💹',
+      'banque | courbe avec yen en hausse | croissance | devise | graphique | hausse | marché | monnaie | tendance | yen',
+    ),
+    Emoji('🪓', 'bois | bûcheron | fendre | hache | hachette'),
+    Emoji('🪚', 'bois | outil | scie | scie à bois | scie égoïne | scier'),
+    Emoji('🪛', 'outil | outillage | tournevis | vis'),
+    Emoji(
+      '🦯',
+      'accessibilité | aveugle | canne blanche | déficient visuel | malvoyant',
+    ),
+    Emoji(
+      '⛓️‍💥',
+      'chaîne | chaînes bande dessinée | BD | bombe | boum | collision | détonation | étincelles | explosion ',
+    ),
+    Emoji(
+      '🪝',
+      'accrocher | appâter | attraper | capitaine | crochet | ferrer | hameçon | hameçonner',
+    ),
+    Emoji(
+      '🪜',
+      'ascension | barreau | échelle | échelon | escabeau | grimper | monter',
+    ),
+    Emoji('🪏', 'bêche | creuser | pelle | trou'),
+    Emoji(
+      '🩸',
+      'don du sang | goutte de sang | médecine | menstruation | menstruations | règles | sang',
+    ),
+    Emoji(
+      '🩹',
+      'bandage | bobo | médecine | pansement | premiers secours | sparadrap',
+    ),
+    Emoji(
+      '🩺',
+      'cœur | diagnostic | docteur | médecin | médecine | poumons | stéthoscope',
+    ),
+    Emoji(
+      '🛗',
+      'accessibilité | ascenseur | descente | monte-charge | monte-personnes | montée',
+    ),
+    Emoji(
+      '🪞',
+      'beauté | glace | image | maquillage | miroir | psyché | reflet',
+    ),
+    Emoji(
+      '🪟',
+      'air frais | cadre | carreaux | fenêtre | ouverture | transparent | vitre | vue',
+    ),
+    Emoji('🪑', 'assis | chaise | siège'),
+    Emoji(
+      '🪠',
+      'bouché | déboucheur | dégorgement | outil | plombier | succion | toilettes | ventouse',
+    ),
+    Emoji(
+      '🪤',
+      'apât | appât | fromage | leurre | piège | piège à souris | rat | tapette | tapette à souris',
+    ),
+    Emoji('🪒', 'coupant | lame | raser | rasoir | tranchant'),
+    Emoji('🪣', 'conteneur | plage | seau'),
+    Emoji(
+      '🪥',
+      'brosse | brosse à dents | brosser les dents | dentaire | dents | hygiène | laver | laver les dents | salle de bain',
+    ),
+    Emoji('🛒', 'caddie | chariot | courses | panier | shopping | supermarché'),
+    Emoji(
+      '🪦',
+      'cimetière | enterrement | funérailles | mémorial | mort | pierre tombale | RIP | sépulture | stèle | tombe',
+    ),
+    Emoji(
+      '🪧',
+      'affiche | écriteau | grève | manifestation | pancarte | panneau | protestation | signe',
     ),
   ]),
 
-// ======================================================= Category.SYMBOLS
+  // ======================================================= Category.SYMBOLS
   CategoryEmoji(Category.SYMBOLS, [
     Emoji(
       '💘',
@@ -4173,10 +3900,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '💝',
       'amour | anniversaire | cœur | cœur avec ruban | ruban | Saint-Valentin | sentiment',
     ),
-    Emoji(
-      '💖',
-      'amour | cœur | cœur étincelant | étincelles | sentiment',
-    ),
+    Emoji('💖', 'amour | cœur | cœur étincelant | étincelles | sentiment'),
     Emoji(
       '💗',
       'amour | cœur | cœur battant | cœur grandissant | cœur qui bat | pulsations | sentiment',
@@ -4207,40 +3931,16 @@ const List<CategoryEmoji> emojiSetFrance = [
     ),
     Emoji(
       '❤️‍🔥',
-      'amour | cœur | rouge | sentiment | feu | enflammé',
+      'amour | cœur | cœur rouge | sentiment allumer | brûler | chaud | feu | flamme | fournaise | incendie ',
     ),
-    Emoji(
-      '❤️',
-      'amour | cœur | cœur rouge | sentiment ',
-    ),
-    Emoji(
-      '🧡',
-      'coeur orange | cœur orange | orange',
-    ),
-    Emoji(
-      '💛',
-      'amour | cœur | cœur jaune | sentiment',
-    ),
-    Emoji(
-      '💚',
-      'amour | cœur | sentiment | vert',
-    ),
-    Emoji(
-      '💙',
-      'amour | cœur | cœur bleu | sentiment',
-    ),
-    Emoji(
-      '💜',
-      'amour | cœur | sentiment | violet',
-    ),
-    Emoji(
-      '🖤',
-      'cœur | noir',
-    ),
-    Emoji(
-      '💯',
-      '100 | cent | cent points | score',
-    ),
+    Emoji('❤️', 'amour | cœur | cœur rouge | sentiment '),
+    Emoji('🧡', 'coeur orange | cœur orange | orange'),
+    Emoji('💛', 'amour | cœur | cœur jaune | sentiment'),
+    Emoji('💚', 'amour | cœur | sentiment | vert'),
+    Emoji('💙', 'amour | cœur | cœur bleu | sentiment'),
+    Emoji('💜', 'amour | cœur | sentiment | violet'),
+    Emoji('🖤', 'cœur | noir'),
+    Emoji('💯', '100 | cent | cent points | score'),
     Emoji(
       '💢',
       'bande dessinée | BD | colère | dessin | furieux | symbole de colère',
@@ -4265,22 +3965,13 @@ const List<CategoryEmoji> emojiSetFrance = [
       '💤',
       'bande dessinée | BD | bonne nuit | dormir | endormi | fatigué | ronfler | zzz',
     ),
-    Emoji(
-      '💮',
-      'fleur | fleur blanche',
-    ),
-    Emoji(
-      '♨️',
-      'chaud | source | sources chaudes | vapeur ',
-    ),
+    Emoji('💮', 'fleur | fleur blanche'),
+    Emoji('♨️', 'chaud | source | sources chaudes | vapeur '),
     Emoji(
       '💈',
       'barbier | coiffeur | coiffure | enseigne | enseigne de barbier | salon',
     ),
-    Emoji(
-      '🛑',
-      'octogonal | panneau | signe | stop',
-    ),
+    Emoji('🛑', 'octogonal | panneau | signe | stop'),
     Emoji(
       '🕛',
       '0 h | 12 h | heure | horloge | midi | midi pile | midi/minuit | minuit | minuit pile',
@@ -4289,74 +3980,47 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🕧',
       '00 h 30 | 12 h 30 | heure | horloge | midi et demi | midi/minuit et demie | minuit et demi',
     ),
-    Emoji(
-      '🕐',
-      '1 h | 13 h | heure | horloge | treize heures | une heure',
-    ),
+    Emoji('🕐', '1 h | 13 h | heure | horloge | treize heures | une heure'),
     Emoji(
       '🕜',
       '1 h 30 | 13 h 30 | heure | horloge | treize heures trente | une heure et demie',
     ),
-    Emoji(
-      '🕑',
-      '14 h | 2 h | deux heures | heure | horloge | quatorze heures',
-    ),
+    Emoji('🕑', '14 h | 2 h | deux heures | heure | horloge | quatorze heures'),
     Emoji(
       '🕝',
       '14 h 30 | 2 h 30 | deux heures et demie | heure | horloge | quatorze heures trente',
     ),
-    Emoji(
-      '🕒',
-      '15 h | 3 h | heure | horloge | quinze heures | trois heures',
-    ),
+    Emoji('🕒', '15 h | 3 h | heure | horloge | quinze heures | trois heures'),
     Emoji(
       '🕞',
       '15 h 30 | 3 h 30 | heure | horloge | quinze heures trente | trois heures et demie',
     ),
-    Emoji(
-      '🕓',
-      '16 h | 4 h | quatre heures | seize heures',
-    ),
+    Emoji('🕓', '16 h | 4 h | quatre heures | seize heures'),
     Emoji(
       '🕟',
       '16 h 30 | 4 h 30 | heure | horloge | quatre heures et demie | seize heures trente',
     ),
-    Emoji(
-      '🕔',
-      '17 h | 5 h | cinq heures | dix-sept heures | heure | horloge',
-    ),
+    Emoji('🕔', '17 h | 5 h | cinq heures | dix-sept heures | heure | horloge'),
     Emoji(
       '🕠',
       '17 h 30 | 5 h 30 | cinq heures et demie | dix-sept heures trente | heure | horloge',
     ),
-    Emoji(
-      '🕕',
-      '18 h | 6 h | dix-huit heures | heure | horloge | six heures',
-    ),
+    Emoji('🕕', '18 h | 6 h | dix-huit heures | heure | horloge | six heures'),
     Emoji(
       '🕡',
       '18 h 30 | 6 h 30 | dix-huit heures trente | heure | horloge | six heures et demie',
     ),
-    Emoji(
-      '🕖',
-      '19 h | 7 h | dix-neuf heures | heure | horloge | sept heures',
-    ),
+    Emoji('🕖', '19 h | 7 h | dix-neuf heures | heure | horloge | sept heures'),
     Emoji(
       '🕢',
       '19 h 30 | 7 h 30 | dix-neuf heures trente | heure | horloge | sept heures et demie',
     ),
-    Emoji(
-      '🕗',
-      '20 h | 8 h | heure | horloge | huit heures | vingt heures',
-    ),
+    Emoji('🕗', '20 h | 8 h | heure | horloge | huit heures | vingt heures'),
     Emoji(
       '🕣',
       '20 h 30 | 8 h 30 | heure | horloge | huit heures et demie | vingt heures trente',
     ),
-    Emoji(
-      '🕘',
-      '21 h | 9 h | neuf heures',
-    ),
+    Emoji('🕘', '21 h | 9 h | neuf heures'),
     Emoji(
       '🕤',
       '21 h 30 | 9 h 30 | heure | horloge | neuf heures et demie | vingt et une heures trente',
@@ -4377,34 +4041,16 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🕦',
       '11 h 30 | 23 h 30 | heure | horloge | onze heures et demie | vingt-trois heures trente',
     ),
-    Emoji(
-      '🌀',
-      'cyclone | spirale | tourbillon | typhon | vertige',
-    ),
-    Emoji(
-      '♠️',
-      'carte | couleur | jeu | pique ',
-    ),
-    Emoji(
-      '♥️',
-      'cartes à jouer | cœur | cœur cartes | couleur | jeu | rouge ',
-    ),
-    Emoji(
-      '♦️',
-      'carreau | carreaux | carte | couleur | jeu ',
-    ),
+    Emoji('🌀', 'cyclone | spirale | tourbillon | typhon | vertige'),
+    Emoji('♠️', 'carte | couleur | jeu | pique '),
+    Emoji('♥️', 'cartes à jouer | cœur | cœur cartes | couleur | jeu | rouge '),
+    Emoji('♦️', 'carreau | carreaux | carte | couleur | jeu '),
     Emoji(
       '♣️',
       'cartes à jouer | couleur | jeu | noir | trèfle | trèfle cartes ',
     ),
-    Emoji(
-      '🃏',
-      'carte Joker | cartes à jouer | jeu | Joker',
-    ),
-    Emoji(
-      '🀄',
-      'dragon rouge mahjong | jeu | mah-jong | mahjong | rouge',
-    ),
+    Emoji('🃏', 'carte Joker | cartes à jouer | jeu | Joker'),
+    Emoji('🀄', 'dragon rouge mahjong | jeu | mah-jong | mahjong | rouge'),
     Emoji(
       '🎴',
       'carte | carte à jouer | fleur | fleurs | japonais | jeu | jeu des fleurs',
@@ -4429,42 +4075,18 @@ const List<CategoryEmoji> emojiSetFrance = [
       '📢',
       'communication | fort | haut-parleur | mégaphone | message | son',
     ),
-    Emoji(
-      '📣',
-      'encourager | hourra | manifestation | mégaphone | porte-voix',
-    ),
-    Emoji(
-      '📯',
-      'cor de facteur | cor postal | facteur | poste',
-    ),
-    Emoji(
-      '🔔',
-      'cloche | clochette | sonner',
-    ),
-    Emoji(
-      '🔕',
-      'alarme désactivée | barrée | cloche | silence',
-    ),
-    Emoji(
-      '🎵',
-      'musique | note | note de musique',
-    ),
-    Emoji(
-      '🎶',
-      'musique | note | notes | notes de musique | partition',
-    ),
+    Emoji('📣', 'encourager | hourra | manifestation | mégaphone | porte-voix'),
+    Emoji('📯', 'cor de facteur | cor postal | facteur | poste'),
+    Emoji('🔔', 'cloche | clochette | sonner'),
+    Emoji('🔕', 'alarme désactivée | barrée | cloche | silence'),
+    Emoji('🎵', 'musique | note | note de musique'),
+    Emoji('🎶', 'musique | note | notes | notes de musique | partition'),
     Emoji(
       '🏧',
       'argent | banque | dab | distributeur | distributeur automatiques de billets | distributeur de billets | guichet automatique | retrait',
     ),
-    Emoji(
-      '🚮',
-      'corbeille | déchets | icône Poubelle | jeter | poubelle',
-    ),
-    Emoji(
-      '🚰',
-      'eau | eau du robinet | eau potable | robinet',
-    ),
+    Emoji('🚮', 'corbeille | déchets | icône Poubelle | jeter | poubelle'),
+    Emoji('🚰', 'eau | eau du robinet | eau potable | robinet'),
     Emoji(
       '♿',
       'accès | accès handicapés | fauteuil roulant | mobilité réduite | symbole Accès handicapés',
@@ -4481,22 +4103,10 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🚺',
       'femme | symbole Femme | symbole Toilettes femmes | toilettes | WC',
     ),
-    Emoji(
-      '🚻',
-      'panneau Toilettes | toilettes | WC',
-    ),
-    Emoji(
-      '🚼',
-      'bébé | espace de change | symbole Bébé',
-    ),
-    Emoji(
-      '🚾',
-      'toilettes | WC',
-    ),
-    Emoji(
-      '⚠️',
-      'attention | avertissement | symbole d’avertissement ',
-    ),
+    Emoji('🚻', 'panneau Toilettes | toilettes | WC'),
+    Emoji('🚼', 'bébé | espace de change | symbole Bébé'),
+    Emoji('🚾', 'toilettes | WC'),
+    Emoji('⚠️', 'attention | avertissement | symbole d’avertissement '),
     Emoji(
       '🚸',
       'circulation | école | enfants | piétons | traversée d’enfants',
@@ -4525,78 +4135,30 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🚱',
       'eau | eau non potable | imbuvable | interdiction | interdit | ne pas boire',
     ),
-    Emoji(
-      '🚷',
-      'interdiction | interdit | interdit aux piétons',
-    ),
+    Emoji('🚷', 'interdiction | interdit | interdit aux piétons'),
     Emoji(
       '🔞',
       '18 ans et plus | dix-huit | interdiction | interdit | interdit aux mineurs | interdit aux moins de dix-huit ans | limite d’âge | majorité | mineur',
     ),
-    Emoji(
-      '☢️',
-      'radioactif | radioactivité | symbole ',
-    ),
-    Emoji(
-      '☣️',
-      'danger | danger biologique | symbole ',
-    ),
-    Emoji(
-      '⬆️',
-      'direction | flèche | flèche haut | nord | sens ',
-    ),
-    Emoji(
-      '↗️',
-      'direction | flèche | flèche haut droite | nord-est | sens ',
-    ),
-    Emoji(
-      '➡️',
-      'direction | droite | est | flèche | sens ',
-    ),
-    Emoji(
-      '↘️',
-      'direction | flèche | flèche bas droite | sens | sud-est ',
-    ),
-    Emoji(
-      '⬇️',
-      'direction | flèche | flèche bas | sens | sud ',
-    ),
-    Emoji(
-      '↙️',
-      'direction | flèche | flèche bas gauche | sens | sud-ouest ',
-    ),
-    Emoji(
-      '⬅️',
-      'direction | flèche | flèche gauche | ouest | sens ',
-    ),
-    Emoji(
-      '↖️',
-      'direction | flèche | flèche haut gauche | nord-ouest | sens ',
-    ),
-    Emoji(
-      '↕️',
-      'flèche | flèche dans les deux sens | flèche haut bas ',
-    ),
-    Emoji(
-      '↔️',
-      'flèche | flèche gauche droite ',
-    ),
-    Emoji(
-      '↩️',
-      'flèche | flèche courbe gauche ',
-    ),
-    Emoji(
-      '↪️',
-      'flèche | flèche courbe droite ',
-    ),
+    Emoji('☢️', 'radioactif | radioactivité | symbole '),
+    Emoji('☣️', 'danger | danger biologique | symbole '),
+    Emoji('⬆️', 'direction | flèche | flèche haut | nord | sens '),
+    Emoji('↗️', 'direction | flèche | flèche haut droite | nord-est | sens '),
+    Emoji('➡️', 'direction | droite | est | flèche | sens '),
+    Emoji('↘️', 'direction | flèche | flèche bas droite | sens | sud-est '),
+    Emoji('⬇️', 'direction | flèche | flèche bas | sens | sud '),
+    Emoji('↙️', 'direction | flèche | flèche bas gauche | sens | sud-ouest '),
+    Emoji('⬅️', 'direction | flèche | flèche gauche | ouest | sens '),
+    Emoji('↖️', 'direction | flèche | flèche haut gauche | nord-ouest | sens '),
+    Emoji('↕️', 'flèche | flèche dans les deux sens | flèche haut bas '),
+    Emoji('↔️', 'flèche | flèche gauche droite '),
+    Emoji('↩️', 'flèche | flèche courbe gauche '),
+    Emoji('↪️', 'flèche | flèche courbe droite '),
     Emoji(
       '⤴️',
       'flèche | flèche courbe haut | flèche courbe vers la droite et le haut ',
     ),
-    Emoji(
-      '⤵️',
-      'bas | flèche | flèche courbe bas ',
-    ),
+    Emoji('⤵️', 'bas | flèche | flèche courbe bas '),
     Emoji(
       '🔃',
       'actualiser | flèche | flèches dans le sens horaire | sens des aiguilles d’une montre | sens horaire | symbole Recharger',
@@ -4605,38 +4167,17 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🔄',
       'actualiser | flèche | flèches | flèches dans le sens antihoraire | retour | sens antihoraire | sens contraire des aiguilles d’une montre | sens horaire inverse | sens inverse des aiguilles d’une montre',
     ),
-    Emoji(
-      '🔙',
-      'flèche | flèche vers la gauche | retour',
-    ),
-    Emoji(
-      '🔚',
-      'fin | flèche | flèche vers la gauche',
-    ),
+    Emoji('🔙', 'flèche | flèche vers la gauche | retour'),
+    Emoji('🔚', 'fin | flèche | flèche vers la gauche'),
     Emoji(
       '🔛',
       'activé | droite et gauche | flèche | flèche dans les deux sens',
     ),
-    Emoji(
-      '🔜',
-      'bientôt | flèche',
-    ),
-    Emoji(
-      '🔝',
-      'flèche | flèche En haut | flèche vers le haut | haut',
-    ),
-    Emoji(
-      '🛐',
-      'culte | lieu de culte | prier | religion',
-    ),
-    Emoji(
-      '⚛️',
-      'athée | atome | symbole de l’atome ',
-    ),
-    Emoji(
-      '🕉️',
-      'hindou | om | religion ',
-    ),
+    Emoji('🔜', 'bientôt | flèche'),
+    Emoji('🔝', 'flèche | flèche En haut | flèche vers le haut | haut'),
+    Emoji('🛐', 'culte | lieu de culte | prier | religion'),
+    Emoji('⚛️', 'athée | atome | symbole de l’atome '),
+    Emoji('🕉️', 'hindou | om | religion '),
     Emoji(
       '✡️',
       'David | étoile | étoile de David | judaïsme | juif | Juif | juive | religion ',
@@ -4645,26 +4186,14 @@ const List<CategoryEmoji> emojiSetFrance = [
       '☸️',
       'bouddhisme | bouddhiste | dharma | religion | roue | roue de dharma | roue du Dharma ',
     ),
-    Emoji(
-      '☯️',
-      'complémentaire | religion | tao | taoïsme | yang | yin ',
-    ),
-    Emoji(
-      '✝️',
-      'chrétien | chrétienne | croix | croix latine | religion ',
-    ),
-    Emoji(
-      '☦️',
-      'chrétien | chrétienne | croix | croix orthodoxe | religion ',
-    ),
+    Emoji('☯️', 'complémentaire | religion | tao | taoïsme | yang | yin '),
+    Emoji('✝️', 'chrétien | chrétienne | croix | croix latine | religion '),
+    Emoji('☦️', 'chrétien | chrétienne | croix | croix orthodoxe | religion '),
     Emoji(
       '☪️',
       'étoile | islam | lune | lune et étoile | musulman | musulmane | ramadan | religion ',
     ),
-    Emoji(
-      '☮️',
-      'paix | paix et amour | peace and love | symbole de paix ',
-    ),
+    Emoji('☮️', 'paix | paix et amour | peace and love | symbole de paix '),
     Emoji(
       '🕎',
       'candélabre | chandelier | chandelier à sept branches | Hanoucca | Hanoukka | judaïsme | juif | juive | menora | menorah | religion',
@@ -4673,58 +4202,25 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🔯',
       'chance | étoile | étoile à 6 branches | judaïsme | juif | juive',
     ),
-    Emoji(
-      '♈',
-      'astrologie | Bélier | horoscope | zodiaque',
-    ),
-    Emoji(
-      '♉',
-      'astrologie | horoscope | taureau | Taureau | zodiaque',
-    ),
-    Emoji(
-      '♊',
-      'astrologie | gémeaux | Gémeaux | horoscope | zodiaque',
-    ),
-    Emoji(
-      '♋',
-      'astrologie | cancer | Cancer | crabe | horoscope | zodiaque',
-    ),
-    Emoji(
-      '♌',
-      'astrologie | horoscope | lion | Lion | zodiaque',
-    ),
-    Emoji(
-      '♍',
-      'astrologie | horoscope | vierge | Vierge | zodiaque',
-    ),
+    Emoji('♈', 'astrologie | Bélier | horoscope | zodiaque'),
+    Emoji('♉', 'astrologie | horoscope | taureau | Taureau | zodiaque'),
+    Emoji('♊', 'astrologie | gémeaux | Gémeaux | horoscope | zodiaque'),
+    Emoji('♋', 'astrologie | cancer | Cancer | crabe | horoscope | zodiaque'),
+    Emoji('♌', 'astrologie | horoscope | lion | Lion | zodiaque'),
+    Emoji('♍', 'astrologie | horoscope | vierge | Vierge | zodiaque'),
     Emoji(
       '♎',
       'astrologie | balance | Balance | horoscope | justice | zodiaque',
     ),
-    Emoji(
-      '♏',
-      'astrologie | horoscope | Scorpion | zodiaque',
-    ),
-    Emoji(
-      '♐',
-      'astrologie | horoscope | sagittaire | Sagittaire | zodiaque',
-    ),
+    Emoji('♏', 'astrologie | horoscope | Scorpion | zodiaque'),
+    Emoji('♐', 'astrologie | horoscope | sagittaire | Sagittaire | zodiaque'),
     Emoji(
       '♑',
       'astrologie | capricorne | Capricorne | chèvre | horoscope | zodiaque',
     ),
-    Emoji(
-      '♒',
-      'astrologie | eau | horoscope | verseau | Verseau | zodiaque',
-    ),
-    Emoji(
-      '♓',
-      'astrologie | horoscope | poissons | Poissons | zodiaque',
-    ),
-    Emoji(
-      '⛎',
-      'ophiuchus | Ophiuchus | serpent | serpentaire | zodiaque',
-    ),
+    Emoji('♒', 'astrologie | eau | horoscope | verseau | Verseau | zodiaque'),
+    Emoji('♓', 'astrologie | horoscope | poissons | Poissons | zodiaque'),
+    Emoji('⛎', 'ophiuchus | Ophiuchus | serpent | serpentaire | zodiaque'),
     Emoji(
       '🔀',
       'bouton lecture aléatoire | flèche | flèches croisées | lecture aléatoire',
@@ -4745,42 +4241,24 @@ const List<CategoryEmoji> emojiSetFrance = [
       '⏩',
       'avance | avance rapide | bouton | bouton avance rapide | double flèche | flèche Avance rapide',
     ),
-    Emoji(
-      '◀️',
-      'bouton retour | flèche | gauche | retour | triangle ',
-    ),
+    Emoji('◀️', 'bouton retour | flèche | gauche | retour | triangle '),
     Emoji(
       '⏪',
       'bouton | bouton retour rapide | double flèche | flèche | flèche Retour rapide | retour | retour rapide',
     ),
-    Emoji(
-      '🔼',
-      'bouton haut | flèche | haut | petit triangle haut',
-    ),
+    Emoji('🔼', 'bouton haut | flèche | haut | petit triangle haut'),
     Emoji(
       '⏫',
       'double flèche vers le haut | flèche double | flèche vers le haut | haut | rapide',
     ),
-    Emoji(
-      '🔽',
-      'bas | bouton bas | flèche | petit triangle bas',
-    ),
+    Emoji('🔽', 'bas | bouton bas | flèche | petit triangle bas'),
     Emoji(
       '⏬',
       'bas | double flèche vers le bas | flèche double | flèche vers le bas | rapide',
     ),
-    Emoji(
-      '⏹️',
-      'bouton stop | carré | stop ',
-    ),
-    Emoji(
-      '⏏️',
-      'bouton éjecter | éjecter ',
-    ),
-    Emoji(
-      '🎦',
-      'caméra | cinéma | film',
-    ),
+    Emoji('⏹️', 'bouton stop | carré | stop '),
+    Emoji('⏏️', 'bouton éjecter | éjecter '),
+    Emoji('🎦', 'caméra | cinéma | film'),
     Emoji(
       '🔅',
       'brillance | lumière | luminosité | luminosité faible | soleil',
@@ -4797,34 +4275,16 @@ const List<CategoryEmoji> emojiSetFrance = [
       '📳',
       'communication | mode vibreur | portable | téléphone | vibreur',
     ),
-    Emoji(
-      '📴',
-      'éteindre | portable | téléphone | téléphone éteint',
-    ),
-    Emoji(
-      '♾️',
-      'éternité | illimité | infini | universel ',
-    ),
-    Emoji(
-      '♻️',
-      'recyclage | symbole Recyclage ',
-    ),
-    Emoji(
-      '🔱',
-      'ancre | bateau | fourche | mer | Poséidon | trident',
-    ),
-    Emoji(
-      '📛',
-      'badge | badge nominatif | nom',
-    ),
+    Emoji('📴', 'éteindre | portable | téléphone | téléphone éteint'),
+    Emoji('♾️', 'éternité | illimité | infini | universel '),
+    Emoji('♻️', 'recyclage | symbole Recyclage '),
+    Emoji('🔱', 'ancre | bateau | fourche | mer | Poséidon | trident'),
+    Emoji('📛', 'badge | badge nominatif | nom'),
     Emoji(
       '🔰',
       'chevron | chevron jaune et vert | débutant | symbole japonais | symbole japonais de débutant',
     ),
-    Emoji(
-      '⭕',
-      '0 | anneau | cercle | gros cercle | o | O | rouge',
-    ),
+    Emoji('⭕', '0 | anneau | cercle | gros cercle | o | O | rouge'),
     Emoji(
       '✅',
       '✓ | bouton coché | carré | coche | coche blanche | marque | OK | oui | sélection | terminé | voilà',
@@ -4841,10 +4301,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '❌',
       '× | annuler | croix | croix rouge | multiplication | multiplier | x',
     ),
-    Emoji(
-      '❎',
-      '× | bouton croix | croix | multiplier | vert | x',
-    ),
+    Emoji('❎', '× | bouton croix | croix | multiplier | vert | x'),
     Emoji(
       '➕',
       '+ | addition | ajouter | arithmétique | mathématiques | plus | signe plus | signe Plus | somme',
@@ -4861,34 +4318,16 @@ const List<CategoryEmoji> emojiSetFrance = [
       '✖️',
       '* | × | annuler | croix noire | multiplication | multiplier | non | signe multiplier | x ',
     ),
-    Emoji(
-      '🟰',
-      'égal | égalité | mathématiques | réponse | signe égal gras',
-    ),
-    Emoji(
-      '➰',
-      'boucle | bouclette',
-    ),
-    Emoji(
-      '➿',
-      'boucle | double boucle',
-    ),
-    Emoji(
-      '〽️',
-      'alternance | symbole ',
-    ),
+    Emoji('🟰', 'égal | égalité | mathématiques | réponse | signe égal gras'),
+    Emoji('➰', 'boucle | bouclette'),
+    Emoji('➿', 'boucle | double boucle'),
+    Emoji('〽️', 'alternance | symbole '),
     Emoji(
       '✳️',
       '* | astérique | astérique huit branches | astérisque | astérisque huit branches | étoile | huit ',
     ),
-    Emoji(
-      '✴️',
-      '* | astérisque | étoile | étoile huit branches | huit ',
-    ),
-    Emoji(
-      '❇️',
-      '* | briller | éclat | étinceler | étincelle | scintiller ',
-    ),
+    Emoji('✴️', '* | astérisque | étoile | étoile huit branches | huit '),
+    Emoji('❇️', '* | briller | éclat | étinceler | étincelle | scintiller '),
     Emoji(
       '‼️',
       '! | !! | double point d’exclamation | exclamation | point | ponctuation | surprise ',
@@ -4917,62 +4356,20 @@ const List<CategoryEmoji> emojiSetFrance = [
       '©️',
       '© | c | copyright | droits d’auteur | propriété intellectuelle | symbole copyright | symbole Copyright ',
     ),
-    Emoji(
-      '®️',
-      '® | marque commerciale | marque déposée | r ',
-    ),
-    Emoji(
-      '™️',
-      'marque commerciale déposée | marque déposée | TM ',
-    ),
-    Emoji(
-      '#️⃣',
-      'Keycap Number Sign',
-    ),
-    Emoji(
-      '0️⃣',
-      'Keycap Digit Zero',
-    ),
-    Emoji(
-      '1️⃣',
-      'Keycap Digit One',
-    ),
-    Emoji(
-      '2️⃣',
-      'Keycap Digit Two',
-    ),
-    Emoji(
-      '3️⃣',
-      'Keycap Digit Three',
-    ),
-    Emoji(
-      '4️⃣',
-      'Keycap Digit Four',
-    ),
-    Emoji(
-      '5️⃣',
-      'Keycap Digit Five',
-    ),
-    Emoji(
-      '6️⃣',
-      'Keycap Digit Six',
-    ),
-    Emoji(
-      '7️⃣',
-      'Keycap Digit Seven',
-    ),
-    Emoji(
-      '8️⃣',
-      'Keycap Digit Eight',
-    ),
-    Emoji(
-      '9️⃣',
-      'Keycap Digit Nine',
-    ),
-    Emoji(
-      '🔟',
-      'Keycap: 10',
-    ),
+    Emoji('®️', '® | marque commerciale | marque déposée | r '),
+    Emoji('™️', 'marque commerciale déposée | marque déposée | TM '),
+    Emoji('#️⃣', 'Keycap Number Sign'),
+    Emoji('0️⃣', '0 | touches | zéro '),
+    Emoji('1️⃣', '1 | touches | un '),
+    Emoji('2️⃣', '2 | deux | touches '),
+    Emoji('3️⃣', '3 | touches | trois '),
+    Emoji('4️⃣', '4 | quatre | touches '),
+    Emoji('5️⃣', '5 | cinq | touches '),
+    Emoji('6️⃣', '6 | six | touches '),
+    Emoji('7️⃣', '7 | sept | touches '),
+    Emoji('8️⃣', '8 | huit | touches '),
+    Emoji('9️⃣', '9 | neuf | touches '),
+    Emoji('🔟', 'Keycap: 10'),
     Emoji(
       '🔠',
       'ABCD | alphabet latin | lettres | lettres latines | majuscules | saisie | saisie en lettres majuscules',
@@ -4981,86 +4378,35 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🔡',
       'abcd | alphabet latin | lettre | lettres | lettres latines | minuscules | saisie | saisie de lettres minuscules',
     ),
-    Emoji(
-      '🔢',
-      '1234 | chiffres | saisie | saisie de chiffres',
-    ),
-    Emoji(
-      '🔣',
-      'saisie | saisie de symboles | symboles',
-    ),
+    Emoji('🔢', '1234 | chiffres | saisie | saisie de chiffres'),
+    Emoji('🔣', 'saisie | saisie de symboles | symboles'),
     Emoji(
       '🔤',
       'abc | alphabet | alphabet latin | lettres | saisie | saisie de lettres',
     ),
-    Emoji(
-      '🅰️',
-      'A | groupe sanguin | groupe sanguin A ',
-    ),
-    Emoji(
-      '🆎',
-      'AB | groupe sanguin | groupe sanguin AB',
-    ),
-    Emoji(
-      '🅱️',
-      'B | groupe sanguin | groupe sanguin B ',
-    ),
-    Emoji(
-      '🆑',
-      'bouton Effacer | CL | effacer | icône Effacer',
-    ),
-    Emoji(
-      '🆒',
-      'bouton Cool | cool | icône Cool',
-    ),
-    Emoji(
-      '🆓',
-      'bouton Gratuit | gratuit | icône Gratuit',
-    ),
+    Emoji('🅰️', 'A | groupe sanguin | groupe sanguin A '),
+    Emoji('🆎', 'AB | groupe sanguin | groupe sanguin AB'),
+    Emoji('🅱️', 'B | groupe sanguin | groupe sanguin B '),
+    Emoji('🆑', 'bouton Effacer | CL | effacer | icône Effacer'),
+    Emoji('🆒', 'bouton Cool | cool | icône Cool'),
+    Emoji('🆓', 'bouton Gratuit | gratuit | icône Gratuit'),
     Emoji(
       'ℹ️',
       'guichet d’informations | i | informations | source d’informations ',
     ),
-    Emoji(
-      '🆔',
-      'bouton | icône Identifiant | ID | identifiant',
-    ),
-    Emoji(
-      'Ⓜ️',
-      'cercle | m | m encerclé ',
-    ),
-    Emoji(
-      '🆕',
-      'bouton Nouveau | icône Nouveau | nouveau | nouveauté',
-    ),
-    Emoji(
-      '🆖',
-      'bouton NG | bouton Pas bien | interdit | mauvais | NG',
-    ),
-    Emoji(
-      '🅾️',
-      'groupe sanguin | groupe sanguin O | O ',
-    ),
-    Emoji(
-      '🆗',
-      'bouton OK | icône OK | OK',
-    ),
-    Emoji(
-      '🅿️',
-      'bouton | P | panneau parking | parking ',
-    ),
-    Emoji(
-      '🆘',
-      'à l’aide | au secours | bouton SOS | icône SOS | SOS',
-    ),
+    Emoji('🆔', 'bouton | icône Identifiant | ID | identifiant'),
+    Emoji('Ⓜ️', 'cercle | m | m encerclé '),
+    Emoji('🆕', 'bouton Nouveau | icône Nouveau | nouveau | nouveauté'),
+    Emoji('🆖', 'bouton NG | bouton Pas bien | interdit | mauvais | NG'),
+    Emoji('🅾️', 'groupe sanguin | groupe sanguin O | O '),
+    Emoji('🆗', 'bouton OK | icône OK | OK'),
+    Emoji('🅿️', 'bouton | P | panneau parking | parking '),
+    Emoji('🆘', 'à l’aide | au secours | bouton SOS | icône SOS | SOS'),
     Emoji(
       '🆙',
       'bouton Vers le haut | icône Nouveauté | nouveau | nouveauté | up',
     ),
-    Emoji(
-      '🆚',
-      'bouton VS | contre | icône Contre | versus | vs',
-    ),
+    Emoji('🆚', 'bouton VS | contre | icône Contre | versus | vs'),
     Emoji(
       '🈁',
       'bouton ici en japonais | ici | idéogramme | idéogramme katakana ici | japonais',
@@ -5077,10 +4423,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🈶',
       'bouton pas gratuit en japonais | idéogramme | japonais | pas gratuit | payant',
     ),
-    Emoji(
-      '🈯',
-      'bouton réservé en japonais | idéogramme | japonais | réservé',
-    ),
+    Emoji('🈯', 'bouton réservé en japonais | idéogramme | japonais | réservé'),
     Emoji(
       '🉐',
       'bonne affaire | bouton bonne affaire en japonais | idéogramme | idéogramme avantage | japonais',
@@ -5089,10 +4432,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🈹',
       'bouton réduction en japonais | idéogramme | japonais | rabais | réduction',
     ),
-    Emoji(
-      '🈚',
-      'bouton gratuit en japonais | gratuit | idéogramme | japonais',
-    ),
+    Emoji('🈚', 'bouton gratuit en japonais | gratuit | idéogramme | japonais'),
     Emoji(
       '🈲',
       'bouton interdit en japonais | idéogramme | idéogramme interdit | japonais',
@@ -5117,10 +4457,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '㊗️',
       'bouton félicitations en japonais | félicitations | idéogramme | japonais ',
     ),
-    Emoji(
-      '㊙️',
-      'bouton secret en japonais | idéogramme | japonais | secret ',
-    ),
+    Emoji('㊙️', 'bouton secret en japonais | idéogramme | japonais | secret '),
     Emoji(
       '🈺',
       'bouton ouvert pour affaires en japonais | idéogramme | japonais | ouvert | ouvert pour affaires',
@@ -5149,10 +4486,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '⬛',
       'carré | forme | forme géométrique | géométrie | grand carré noir',
     ),
-    Emoji(
-      '⬜',
-      'carré | forme | géométrie | grand carré blanc',
-    ),
+    Emoji('⬜', 'carré | forme | géométrie | grand carré blanc'),
     Emoji(
       '◼️',
       'carré | carré moyen noir | forme | forme géométrique | géométrie ',
@@ -5161,14 +4495,8 @@ const List<CategoryEmoji> emojiSetFrance = [
       '◻️',
       'carré | carré moyen blanc | forme | forme géométrique | géométrie ',
     ),
-    Emoji(
-      '◾',
-      'carré | carré petit moyen noir | forme | géométrie',
-    ),
-    Emoji(
-      '◽',
-      'carré | carré petit moyen blanc | forme | géométrie',
-    ),
+    Emoji('◾', 'carré | carré petit moyen noir | forme | géométrie'),
+    Emoji('◽', 'carré | carré petit moyen blanc | forme | géométrie'),
     Emoji(
       '▪️',
       'carré | forme | forme géométrique | géométrie | petit carré noir ',
@@ -5189,10 +4517,7 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🔸',
       'forme géométrique | géométrie | losange | petit losange orange',
     ),
-    Emoji(
-      '🔹',
-      'forme géométrique | géométrie | losange | petit losange bleu',
-    ),
+    Emoji('🔹', 'forme géométrique | géométrie | losange | petit losange bleu'),
     Emoji(
       '🔺',
       'flèche | forme géométrique | géométrie | rouge | triangle haut | triangle rouge pointant vers le haut | triangle rouge pointé vers le haut',
@@ -5205,17 +4530,106 @@ const List<CategoryEmoji> emojiSetFrance = [
       '💠',
       'bande dessinée | BD | dessin | diamant | diamant avec un point | géométrie | géométrique | intérieur',
     ),
+    Emoji('🔳', 'bouton | carré | carré blanc | forme | géométrie'),
+    Emoji('🔲', 'bouton | carré | carré noir | forme | géométrie'),
     Emoji(
-      '🔳',
-      'bouton | carré | carré blanc | forme | géométrie',
+      '❤️‍🩹',
+      'amour | cœur | cœur rouge | sentiment bandage | bobo | médecine | pansement | premiers secours | sparadrap ',
     ),
     Emoji(
-      '🔲',
-      'bouton | carré | carré noir | forme | géométrie',
+      '🩷',
+      '143 | adorable | aimer | amour | cœur | émotion | jtm | mignon | rose',
     ),
+    Emoji(
+      '🩵',
+      '143 | aimer | amour | bleu ciel | bleu clair | cœur bleu clair | cyan | émotion | jtm | mignon | spécial',
+    ),
+    Emoji('🤎', 'brun | cœur | marron'),
+    Emoji(
+      '🩶',
+      '143 | amour | ardoise | argent | argenté | cœur | émotion | gris | jtm | spécial',
+    ),
+    Emoji('🤍', 'blanc | cœur'),
+    Emoji(
+      '🗨️',
+      'bulle | bulle à gauche | bulle de parole gauche | dialogue | gauche ',
+    ),
+    Emoji(
+      '📵',
+      'interdiction | interdit | portable | téléphone | téléphones portables interdits',
+    ),
+    Emoji(
+      '🪯',
+      'deg tegh fateh | foi | khalsa | khanda | religion | sikh | sikhisme',
+    ),
+    Emoji(
+      '⏭️',
+      'bouton piste suivante | bouton suivant | double flèche | piste suivante | scène suivante | suivant | triangle ',
+    ),
+    Emoji('⏯️', 'bouton lecture/pause | flèche | lecture | pause | triangle '),
+    Emoji(
+      '⏮️',
+      'bouton piste précédente | bouton précédent | flèche | piste précédente | précédent | scène précédente | triangle ',
+    ),
+    Emoji('⏸️', 'bouton pause | pause '),
+    Emoji(
+      '⏺️',
+      'bouton enregistrer | cercle | enregistrement | enregistrer | point blanc ',
+    ),
+    Emoji(
+      '🛜',
+      'connexion | haut débit | hotspot | internet | ordinateur | réseau | routeur | sans fil | smartphone | Wi-Fi | wifi | wlan',
+    ),
+    Emoji('♀️', 'femme | symbole de la femme '),
+    Emoji('♂️', 'homme | symbole de l’homme '),
+    Emoji('⚧️', 'symbole de la communauté transgenre | transgenre '),
+    Emoji(
+      '〰️',
+      'ligne ondulée | ponctuation | tiret | trait d’union ondulé | vague ',
+    ),
+    Emoji(
+      '💱',
+      'argent | banque | change | conversion | conversion de devise | devise',
+    ),
+    Emoji('💲', 'argent | devise | dollar | espèces | payer | symbole dollar'),
+    Emoji('⚕️', 'caducée | docteur | Esculape | médecine | personnel '),
+    Emoji(
+      '⚜️',
+      'blason | fleur de lis | fleur de lys | reine | roi | royauté française ',
+    ),
+    Emoji('🫟', 'éclaboussure | holi | peinture | tache'),
+    Emoji('*️⃣', 'Keycap: *'),
+    Emoji(
+      '🟠',
+      'cercle | disque orange | forme géométrique | géométrie | orange | rond',
+    ),
+    Emoji(
+      '🟡',
+      'cercle | disque jaune | forme géométrique | géométrie | jaune | rond',
+    ),
+    Emoji(
+      '🟢',
+      'cercle | disque vert | forme géométrique | géométrie | rond | vert',
+    ),
+    Emoji(
+      '🟣',
+      'cercle | disque violet | forme géométrique | géométrie | rond | violet',
+    ),
+    Emoji(
+      '🟤',
+      'brun | cercle | disque brun | disque marron | forme géométrique | géométrie | marron | rond',
+    ),
+    Emoji('🟥', 'carré | forme géométrique | géométrie | rouge'),
+    Emoji('🟧', 'carré | forme géométrique | géométrie | orange'),
+    Emoji('🟨', 'carré | forme géométrique | géométrie | jaune'),
+    Emoji('🟩', 'carré | forme géométrique | géométrie | vert'),
+    Emoji('🟦', 'bleu | carré | forme géométrique | géométrie'),
+    Emoji('🟪', 'carré | forme géométrique | géométrie | violet'),
+    Emoji('🟫', 'carré | carré brun | forme géométrique | géométrie | marron'),
+    Emoji('🔘', 'bouton | forme | géométrie | géométrique | radio | rond'),
   ]),
 
-// ======================================================= Category.FLAGS
+  // ======================================================= Category.FLAGS
   CategoryEmoji(Category.FLAGS, [
     Emoji(
       '🏁',
@@ -5225,21 +4639,12 @@ const List<CategoryEmoji> emojiSetFrance = [
       '🚩',
       'drapeau | drapeau rouge | drapeau triangulaire | fanion | golf',
     ),
-    Emoji(
-      '🎌',
-      'drapeaux | drapeaux croisés | japonais',
-    ),
-    Emoji(
-      '🏴',
-      'drapeau | drapeau noir | drapeau qui flotte au vent',
-    ),
-    Emoji(
-      '🏳️',
-      'drapeau | drapeau blanc | drapeau qui flotte au vent ',
-    ),
+    Emoji('🎌', 'drapeaux | drapeaux croisés | japonais'),
+    Emoji('🏴', 'drapeau | drapeau noir | drapeau qui flotte au vent'),
+    Emoji('🏳️', 'drapeau | drapeau blanc | drapeau qui flotte au vent '),
     Emoji(
       '🏳️‍🌈',
-      'drapeau | drapeau blanc | drapeau qui flotte au vent arc-en-ciel | bisexuel | bisexuelle | gay | Gay Pride | homosexuel | homosexuelle | lesbienne | LGBT | LGBTQ | LGBTQIA | météo | nature | orgueil | pluie | trans | transgenre ',
+      'drapeau | drapeau blanc | drapeau qui flotte au vent arc-en-ciel | bisexuelle | Gay Pride | homosexuelle | lesbienne | LGBTQIA | météo | nature | pluie | transgenre ',
     ),
     Emoji(
       '🏳️‍⚧️',
@@ -6280,6 +5685,22 @@ const List<CategoryEmoji> emojiSetFrance = [
     Emoji(
       '🇿🇼',
       'Flag: Zimbabwe | Zimbabwe',
+    ),
+    Emoji(
+      '🇨🇶',
+      'Flag: Sark | Sark',
+    ),
+    Emoji(
+      '🏴󠁧󠁢󠁥󠁮󠁧󠁿',
+      'Flag: England | England',
+    ),
+    Emoji(
+      '🏴󠁧󠁢󠁳󠁣󠁴󠁿',
+      'Flag: Scotland | Scotland',
+    ),
+    Emoji(
+      '🏴󠁧󠁢󠁷󠁬󠁳󠁿',
+      'Flag: Wales | Wales',
     ),
   ]),
 ];

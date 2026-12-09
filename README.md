@@ -72,13 +72,13 @@ EmojiPicker(
 
 All examples can be found [here](https://github.com/Fintasys/emoji_picker_flutter/tree/master/example/lib)
 
-1. Default (Some Emoji might not be displayed correctly e.g. Frowning Face 🚨 Will be fixed with 3.17)
+1. Default
 
-   <img src="https://raw.githubusercontent.com/Fintasys/emoji_picker_flutter/41c3e6d2cfe69375e263f42cfe06dbad7936bde1/screenshot/example_default_android.png" width="300">
+   <img src="https://raw.githubusercontent.com/Fintasys/emoji_picker_flutter/version-2.0/screenshot/example_custom_font_android.png" width="300">
 
 2. Custom Font (Display all emoji correctly in the style of the font, additional ~15mb e.g. with Google Fonts) - Might causes performance issues on iOS (see [issue 205](https://github.com/Fintasys/emoji_picker_flutter/issues/205))
 
-   <img src="https://raw.githubusercontent.com/Fintasys/emoji_picker_flutter/version-2.0/screenshot/example_custom_font_android.png" width="300"> <img src="https://raw.githubusercontent.com/Fintasys/emoji_picker_flutter/version-2.0/screenshot/example_custom_font_android_2.png" width="300">
+   <img src="https://raw.githubusercontent.com/Fintasys/emoji_picker_flutter/version-2.0/screenshot/example_custom_font_android_2.png" width="300">
 
 3. WhatsApp like customization
 
@@ -93,7 +93,7 @@ All examples can be found [here](https://github.com/Fintasys/emoji_picker_flutte
 | height                     | Height of Emoji Picker (set to `null` to make widget unconstrained)                                                                             | 256                           |
 | viewOrderConfig            | The exact order in which category view, emoji view and bottom bar appear                                                                        | const ViewOrderConfig()       |
 | checkPlatformCompatibility | Whether to filter out glyphs that platform cannot render with the default font (Android).                                                       | true                          |
-| emojiSet                   | Custom emoji set, can be built based on `defaultEmojiSet` provided by the library.                                                              | null                          |
+| emojiSet                   | Function returning the emoji set for `locale`. Use `getEmojiSetFromAllLocales` for all languages (see Localization).                            | getEnglishEmojiSet            |
 | emojiTextStyle             | Text style to apply to individual emoji icons. Can be used to define custom emoji font either with GoogleFonts library or bundled with the app. | null                          |
 | customBackspaceIcon        | Custom Icon for Backspace button                                                                                                                | null                          |
 | customSearchIcon           | Custom Icon for Search button                                                                                                                   | null                          |
@@ -121,11 +121,26 @@ All examples can be found [here](https://github.com/Fintasys/emoji_picker_flutte
 
 ## SkinTone Config
 
-| property              | description                                                  | default      |
-| --------------------- | ------------------------------------------------------------ | ------------ |
-| enableSkinTones       | Enable feature to select a skin tone of certain emoji's      | true         |
-| dialogBackgroundColor | The background color of the skin tone dialog                 | Colors.white |
-| indicatorColor        | Color of the small triangle next to multiple skin tone emoji | Colors.grey  |
+| property              | description                                                          | default      |
+| --------------------- | -------------------------------------------------------------------- | ------------ |
+| enabled               | Enable feature to select a skin tone of certain emoji's              | true         |
+| dialogBackgroundColor | The background color of the skin tone dialog                         | Colors.white |
+| indicatorColor        | Color of the small triangle next to multiple skin tone emoji         | Colors.grey  |
+| rememberSkinTone      | Remember the last selected skin tone and re-apply it as the default  | false        |
+
+### Remembering a chosen skin tone
+
+By default the grid, recents and search render the base (default) glyph. Set
+`rememberSkinTone: true` to have the picker persist the last tone chosen via the
+long-press picker (stored in `SharedPreferences`) and re-apply it as the default
+for every skin-tone-capable emoji on the next launch. Selecting the base
+(no-tone) glyph clears the remembered tone.
+
+```dart
+SkinToneConfig(
+  rememberSkinTone: true,
+),
+```
 
 ## Category View Config
 
@@ -231,20 +246,23 @@ Each component can also be completely customized individually:
 
 ## Localization
 
-The package currently supports following languages: ar, de, en, es, fr, hi, id, it, ja, nl, pt, ru, uk, zh.
-In order to let the EmojiPicker choose the right language you need to pass the locale to the config:
+The package bundles the following languages: ar, de, en, es, fr, hi, id, it, ja, nl, pt, ru, uk, zh.
+
+By default the EmojiPicker only uses the English emoji set (`getEnglishEmojiSet`), so only English is compiled into your app. To pick the language from `locale` automatically, opt in to all bundled languages with `getEmojiSetFromAllLocales`:
 
 ```dart
 Config(
     locale: const Locale("ja"),
+    emojiSet: getEmojiSetFromAllLocales,
 )
 ```
 
-In case you want to support additional languages, you need to create a copy of a emoji set file (see /lib/locales), translate it (optional use `/automation/create_emoji_set.sh` to help you) and adjust the config for `emojiSet`:
+`getEmojiSetFromAllLocales` references every bundled language, so all of them end up in your app (about 2 MB). To keep the app small, provide your own function that returns only the languages you need. Emoji sets that are not referenced anywhere are tree-shaken from release builds (English is always included, since the picker falls back to it):
 
 ```dart
 EmojiPicker(
     config: Config(
+         locale: const Locale("ja"),
          emojiSet: _getEmojiLocale,
     ),
 )
@@ -261,6 +279,8 @@ List<CategoryEmoji> _getEmojiLocale(Locale locale) {
 }
 ```
 
+In case you want to support additional languages, you need to create a copy of a emoji set file (see /lib/locales), translate it (optional use `/automation/create_emoji_set.sh` to help you) and return it from your `emojiSet` function as shown above.
+
 Example for using `/automation/create_emoji_set.sh` for generating translation in terminal:
 
 1. Fork the repository and open the directory from your terminal
@@ -270,17 +290,8 @@ Example for using `/automation/create_emoji_set.sh` for generating translation i
 cd automation && ./create_emoji_set.sh pt Portuguese
 ```
 
-Feel free to create an issue if you think a specific language should be supported by default. We keep the languages limited for now to avoid the package size growing unnecesserily large.
+Feel free to create an issue if you think a specific language should be supported by default.
 
-In case you want to support only a single language you can just return the same EmojiSet for all locales.
-
-```
-List<CategoryEmoji> _getEmojiLocale(String locale) {
-    return emojiSetEnglish;
-}
-```
-
-Using a single EmojiSet will reduce the package size by about 2 MB.
 If you prefer to use the old EmojiSet (version 3 and below), you can return `defaultEmojiSet`.
 
 ## EmojiPickerController
@@ -347,6 +358,25 @@ final textSpans = EmojiPickerUtils().setEmojiTextStyle('text', emojiStyle: style
 EmojiPickerUtils().clearRecentEmojis(key: key);
 
 ```
+
+### Search in the selected language and English
+
+English keywords can optionally be searched alongside the selected locale:
+
+```dart
+Config(
+  locale: const Locale('de'),
+  emojiSet: getEmojiSetFromAllLocales, // or your own function returning emojiSetGerman
+  searchViewConfig: const SearchViewConfig(includeEnglishKeywords: true),
+)
+```
+
+For example, `Herz` and `heart` both find heart emojis in German. Results keep
+localized metadata and are limited to the active emoji set, including custom
+sets and platform compatibility filtering. The option defaults to `false`.
+Custom search views extending `SearchViewState` use it through
+`onTextInputChanged`. For direct calls, pass `includeEnglishKeywords: true` to
+`EmojiPickerUtils().searchEmoji`.
 
 ## Feel free to contribute to this package!! 🙇‍♂️
 

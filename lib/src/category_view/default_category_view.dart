@@ -1,5 +1,5 @@
 import 'package:emoji_picker_flutter/emoji_picker_flutter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Default category view
 class DefaultCategoryView extends CategoryView {
@@ -39,7 +39,7 @@ class DefaultCategoryViewState extends CategoryViewState {
     );
   }
 
-  Widget _buildExtraTab(extraTab) {
+  Widget _buildExtraTab(CategoryExtraTab? extraTab) {
     if (extraTab == CategoryExtraTab.BACKSPACE) {
       return BackspaceButton(
         widget.config,

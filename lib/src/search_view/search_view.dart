@@ -1,16 +1,12 @@
 import 'package:emoji_picker_flutter/emoji_picker_flutter.dart';
-import 'package:flutter/material.dart';
+import 'package:emoji_picker_flutter/src/emoji_picker_internal_utils.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Template class for custom implementation
 /// Inhert this class to create your own search view
 abstract class SearchView extends StatefulWidget {
   /// Constructor
-  const SearchView(
-    this.config,
-    this.state,
-    this.showEmojiView, {
-    super.key,
-  });
+  const SearchView(this.config, this.state, this.showEmojiView, {super.key});
 
   /// Config for customizations
   final Config config;
@@ -29,36 +25,77 @@ class SearchViewState<T extends SearchView> extends State<T>
   /// Emoji picker utils
   final utils = EmojiPickerUtils();
 
+  /// Internal utils, used for the cache-backed synchronous fast-path when
+  /// loading recent emojis (the public [utils] returns a `Future`).
+  final _internalUtils = EmojiPickerInternalUtils();
+
   /// Focus node for textfield
   final focusNode = FocusNode();
 
   /// Search results
   final results = List<Emoji>.empty(growable: true);
 
+  /// Last remembered skin tone, applied to skin-tone-capable emoji for display
+  /// and selection when [SkinToneConfig.rememberSkinTone] is enabled.
+  String? _rememberedSkinTone;
+
   @override
   void initState() {
+    super.initState();
+    _loadRememberedSkinTone();
     WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
       // Auto focus textfield
       FocusScope.of(context).requestFocus(focusNode);
       // Load recent emojis initially
-      utils.getRecentEmojis().then(
-            (value) => setState(
-              () => _updateResults(value.map((e) => e.emoji).toList()),
-            ),
-          );
+      final futureOrRecent = _internalUtils.getRecentEmojis();
+      if (futureOrRecent is List<RecentEmoji>) {
+        setState(
+          () => _updateResults(futureOrRecent.map((e) => e.emoji).toList()),
+        );
+      } else {
+        futureOrRecent.then((value) {
+          if (!mounted) return;
+          setState(() => _updateResults(value.map((e) => e.emoji).toList()));
+        });
+      }
     });
-    super.initState();
+  }
+
+  @override
+  void dispose() {
+    focusNode.dispose();
+    super.dispose();
+  }
+
+  void _loadRememberedSkinTone() {
+    if (!widget.config.skinToneConfig.rememberSkinTone) {
+      return;
+    }
+    utils.getRememberedSkinTone().then((tone) {
+      if (!mounted || tone == null) {
+        return;
+      }
+      setState(() => _rememberedSkinTone = tone);
+    });
   }
 
   /// On text input changed callback
   void onTextInputChanged(String text) {
     links.clear();
     results.clear();
-    utils.searchEmoji(text, widget.state.categoryEmoji).then(
-          (value) => setState(
-            () => _updateResults(value),
-          ),
-        );
+    utils
+        .searchEmoji(
+          text,
+          widget.state.categoryEmoji,
+          checkPlatformCompatibility: widget.config.checkPlatformCompatibility,
+          includeEnglishKeywords:
+              widget.config.searchViewConfig.includeEnglishKeywords,
+        )
+        .then((value) {
+          if (!mounted) return;
+          setState(() => _updateResults(value));
+        });
   }
 
   void _updateResults(List<Emoji> emojis) {
@@ -66,44 +103,72 @@ class SearchViewState<T extends SearchView> extends State<T>
       ..clear()
       ..addAll(emojis);
     results.asMap().entries.forEach((e) {
-      links[e.value.emoji] = LayerLink();
+      final displayEmoji = utils.applyDisplaySkinTone(
+        e.value,
+        widget.config.skinToneConfig,
+        _rememberedSkinTone,
+      );
+      links[displayEmoji.emoji] = LayerLink();
     });
   }
 
   /// Build emoji cell
   Widget buildEmoji(Emoji emoji, double emojiSize, double emojiBoxSize) {
+    // Apply a remembered skin tone for display and selection.
+    // Falls back to the base glyph when no tone is remembered.
+    final displayEmoji = utils.applyDisplaySkinTone(
+      emoji,
+      widget.config.skinToneConfig,
+      _rememberedSkinTone,
+    );
     return addSkinToneTargetIfAvailable(
-      hasSkinTone: emoji.hasSkinTone,
-      linkKey: emoji.emoji,
+      hasSkinTone: displayEmoji.hasSkinTone,
+      linkKey: displayEmoji.emoji,
       child: EmojiCell.fromConfig(
-        emoji: emoji,
+        emoji: displayEmoji,
         emojiSize: emojiSize,
         emojiBoxSize: emojiBoxSize,
         onEmojiSelected: widget.state.onEmojiSelected,
         config: widget.config,
         onSkinToneDialogRequested:
             (emojiBoxPosition, emoji, emojiSize, category) {
-          closeSkinToneOverlay();
-          if (!emoji.hasSkinTone || !widget.config.skinToneConfig.enabled) {
-            return;
-          }
-          showSkinToneOverlay(
-            emojiBoxPosition,
-            emoji,
-            emojiSize,
-            null, // Todo: check if we can provide the category
-            widget.config,
-            _onSkinTonedEmojiSelected,
-            links[emoji.emoji]!,
-          );
-        },
+              closeSkinToneOverlay();
+              if (!emoji.hasSkinTone || !widget.config.skinToneConfig.enabled) {
+                return;
+              }
+              showSkinToneOverlay(
+                emojiBoxPosition,
+                emoji,
+                emojiSize,
+                null, // Todo: check if we can provide the category
+                widget.config,
+                _onSkinTonedEmojiSelected,
+                links[emoji.emoji]!,
+              );
+            },
       ),
     );
   }
 
   void _onSkinTonedEmojiSelected(Category? category, Emoji emoji) {
+    _rememberSkinToneIfEnabled(emoji);
     widget.state.onEmojiSelected(category, emoji);
     closeSkinToneOverlay();
+  }
+
+  /// Persists and re-applies the skin tone of the selected [emoji] when
+  /// [SkinToneConfig.rememberSkinTone] is enabled. Selecting a
+  /// skin-tone-capable base glyph (no modifier) clears the remembered tone.
+  void _rememberSkinToneIfEnabled(Emoji emoji) {
+    if (!widget.config.skinToneConfig.rememberSkinTone || !emoji.hasSkinTone) {
+      return;
+    }
+    final tone = utils.extractSkinTone(emoji);
+    if (tone == _rememberedSkinTone) {
+      return;
+    }
+    utils.setRememberedSkinTone(tone);
+    setState(() => _rememberedSkinTone = tone);
   }
 
   @override
